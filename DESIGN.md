@@ -183,7 +183,7 @@ The desktop header is `94px` high. The introduction uses two columns (`1.04fr 1f
 Case pages prioritize reading. The narrative sits beside a `220px` sticky contents column with an `8%` gap; metadata uses four columns. Image covers use `object-fit: contain`, galleries keep full-width images, and decision rows pair a short title with a longer explanation.
 
 - At `1100px` and below, the introduction, navigation gaps and section spacing compress; the case contents column becomes `160px` with a `5%` gap.
-- At `760px` and below, navigation becomes an in-flow dropdown below the header, major grids stack, metadata becomes two columns and the case contents become a wrapping row. The header becomes `76px`. Section spacing uses `section-mobile`; work images all use the `1.4` ratio.
+- At `760px` and below, navigation becomes a dropdown anchored below the header, major grids stack, metadata becomes two columns and the case contents become a wrapping row. The header becomes `76px`. Section spacing uses `section-mobile`; work images all use the `1.4` ratio.
 - Mobile title sizing, an ordered copy-then-portrait flow and a two-column action row preserve a clear reading sequence. The final mobile portrait stage is `340px` high. The inherited gutter never drops below `22px`.
 - At `360px` and below, display and section type step down again; skills become a single column. At `1650px` and above, the hero settles at its full desktop height and maximum name size.
 
