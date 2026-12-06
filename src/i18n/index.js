@@ -1,6 +1,7 @@
 import en from './en.js';
 import ru from './ru.js';
-import { projects, profile } from '../content.js';
+import data from '../data/portfolio.json' with { type: 'json' };
+import { profile } from '../content.js';
 
 export const locales = { en, ru };
 export const languageCodes = Object.keys(locales);
@@ -15,20 +16,20 @@ export function projectCount(count, lang) {
 export function getContent(lang) {
   const t = locales[lang];
   if (!t) throw new Error(`Unsupported language: ${lang}`);
-  return {
-    t,
-    profile: { ...profile, name: t.name },
-    projects: projects.map(project => {
-      const copy = t.projects[project.slug];
-      if (!copy) throw new Error(`Missing ${lang} project: ${project.slug}`);
-      return {
-        ...project,
-        ...copy,
-        category: project.category,
-        categoryLabel: t.categories[project.category],
-        images: project.images.map((image, i) => ({ ...image, ...copy.images[i] })),
-        links: project.links.map((link, i) => ({ ...link, label: copy.links[i] }))
-      };
-    })
-  };
+  const records = localize(data.records, lang).map(record => ({ ...record, categoryLabel: t.categories[record.category] }));
+  const projects = localize(data.cases, lang).map(project => {
+    const works = project.recordIds.map(id => records.find(record => record.id === id));
+    const cover = works.find(record => record.id === project.coverRecordId) || works[0];
+    return { ...project, records: works, cover: cover.images[0], categoryLabel: project.categories.map(category => t.categories[category]).join(' / ') };
+  });
+  return { t, profile: { ...profile, name: t.name }, projects, records, favorites: records.filter(record => record.favorite) };
+}
+
+function localize(value, lang) {
+  if (Array.isArray(value)) return value.map(item => localize(item, lang));
+  if (value && typeof value === 'object') {
+    if ('en' in value && 'ru' in value) return value[lang];
+    return Object.fromEntries(Object.entries(value).map(([key, item]) => [key, localize(item, lang)]));
+  }
+  return value;
 }

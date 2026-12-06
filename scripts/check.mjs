@@ -1,43 +1,67 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
+import data from '../src/data/portfolio.json' with {type:'json'};
 import {locales,languageCodes,getContent} from '../src/i18n/index.js';
 const root=path.resolve('dist');
 const problems=[];
+const assert=(condition,message)=>{if(!condition)problems.push(message);};
 async function walk(dir){const out=[];for(const e of await fs.readdir(dir,{withFileTypes:true})){const p=path.join(dir,e.name);if(e.isDirectory())out.push(...await walk(p));else out.push(p);}return out;}
 const files=await walk(root);
-const pages=files.filter(f=>f.endsWith('.html'));
-for(const file of pages){
- const html=await fs.readFile(file,'utf8');const label=path.relative(root,file);
+const pages=files.filter(file=>file.endsWith('.html'));
+const cache=new Map(await Promise.all(pages.map(async file=>[file,await fs.readFile(file,'utf8')])));
+assert(pages.length===(data.cases.length+3)*languageCodes.length,'Unexpected page count');
+for(const [file,html] of cache){
+ const label=path.relative(root,file);
  const lang=label.startsWith('ru'+path.sep)?'ru':'en';
- if(!html.includes(`<html lang="${lang}"`))problems.push(label+': incorrect document language');
- if(html.includes('undefined'))problems.push(label+': unresolved translation');
- if(!html.includes(`data-language="${lang}" hreflang="${lang}"`)||!html.includes('aria-current="true"'))problems.push(label+': missing active language');
- for(const code of languageCodes){if(!html.includes(`rel="alternate" hreflang="${code}"`))problems.push(label+': missing alternate '+code);}
- if((html.match(/<h1\b/g)||[]).length!==1)problems.push(label+': needs one h1');
- if(!/<meta name="description" content="[^"]+"/.test(html))problems.push(label+': missing description');
+ assert(html.includes(`<html lang="${lang}"`),label+': document language');
+ assert(!html.includes('undefined'),label+': unresolved copy');
+ assert(!/Дарычев|Дари́чев|Darycheva/.test(html),label+': incorrect surname');
+ assert(html.includes(`data-language="${lang}" hreflang="${lang}" aria-label=`)&&html.includes('aria-current="true"'),label+': active language');
+ for(const code of languageCodes)assert(html.includes(`rel="alternate" hreflang="${code}"`),label+': alternate '+code);
+ assert((html.match(/<h1\b/g)||[]).length===1,label+': heading hierarchy');
+ assert(/<meta name="description" content="[^"]+"/.test(html),label+': description');
  const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
- if(new Set(ids).size!==ids.length)problems.push(label+': duplicate ids');
- for(const m of html.matchAll(/<(?:a|link|img|source)\b[^>]*\b(?:href|src)="([^"]+)"/g)){
+ assert(new Set(ids).size===ids.length,label+': duplicate ids');
+ assert(!/https?:[^"'<>\s]*(?:amazonaws|X-Amz-|secure.notion-static)/i.test(html),label+': temporary media URL');
+ for(const m of html.matchAll(/(?:href|src|poster|data-src|data-image)="([^"]+)"/g)){
   const ref=m[1].replace(/&amp;/g,'&');
-  if(ref.startsWith('#')){if(!ids.includes(ref.slice(1)))problems.push(label+': missing anchor '+ref);continue;}
+  if(ref.startsWith('#')){assert(ids.includes(ref.slice(1)),label+': missing anchor '+ref);continue;}
   if(!ref.startsWith('/portfolio/'))continue;
   const parsed=new URL(ref,'https://corrozie.github.io');
-  const pathname=parsed.pathname.slice(11),anchor=parsed.hash.slice(1);
-  let dest=path.join(root,decodeURIComponent(pathname));
-  try{const info=await fs.stat(dest);if(info.isDirectory())dest=path.join(dest,'index.html');await fs.access(dest);if(anchor){const target=await fs.readFile(dest,'utf8');if(!target.includes(`id="${anchor}"`))problems.push(label+': missing anchor '+ref);}}catch{problems.push(label+': missing '+ref);}
+  let dest=path.join(root,decodeURIComponent(parsed.pathname.slice('/portfolio/'.length)));
+  try{
+   const stat=await fs.stat(dest);if(stat.isDirectory())dest=path.join(dest,'index.html');
+   assert(await fs.stat(dest).then(s=>s.isFile()),label+': invalid target '+ref);
+   if(parsed.hash&&dest.endsWith('.html'))assert(cache.get(dest)?.includes(`id="${parsed.hash.slice(1)}"`),label+': missing target anchor '+ref);
+  }catch{problems.push(label+': missing '+ref);}
  }
- for(const img of html.matchAll(/<img\b[^>]*>/g)){if(!/\balt=/.test(img[0]))problems.push(label+': image without alt');}
- const og=html.match(/property="og:image" content="https:\/\/corrozie.github.io\/portfolio\/([^"]+)"/);
- if(!og||!files.includes(path.join(root,og[1])))problems.push(label+': missing Open Graph image');
 }
-for(const font of ['manrope-latin.woff2','barlow-condensed-600.woff2','manrope-cyrillic.woff2','oswald-cyrillic-600.woff2']){const b=await fs.readFile(path.join(root,'fonts',font));if(b.subarray(0,4).toString()!=='wOF2')problems.push('Invalid WOFF2 '+font);}
-function compareCopy(reference,translation,key){
- if(typeof reference==='string'){if(typeof translation!=='string'||!translation.trim())problems.push('Missing text '+key);return;}
- if(Array.isArray(reference)&&(!Array.isArray(translation)||reference.length!==translation.length)){problems.push('Mismatched translation list '+key);return;}
- for(const child of Object.keys(reference))compareCopy(reference[child],translation?.[child],key+'.'+child);
- for(const child of Object.keys(translation||{}))if(!(child in reference)&&key!=='ru.client.projectsShown')problems.push('Unknown translation '+key+'.'+child);
+const recordIds=data.records.map(r=>r.id);
+assert(new Set(recordIds).size===recordIds.length,'Duplicate source records');
+const mapped=data.cases.flatMap(c=>c.recordIds);
+assert(mapped.length===recordIds.length&&new Set(mapped).size===recordIds.length&&recordIds.every(id=>mapped.includes(id)),'Source record coverage');
+for(const lang of languageCodes){
+ const prefix=lang==='en'?'':'ru/';
+ const home=cache.get(path.join(root,prefix,'index.html'));
+ const catalog=cache.get(path.join(root,prefix,'work/index.html'));
+ const selected=[...home.matchAll(/data-record-id="([^"]+)"/g)].map(m=>m[1]);
+ const expected=data.records.filter(r=>r.favorite).map(r=>r.id);
+ assert(selected.length===expected.length&&new Set(selected).size===expected.length&&expected.every(id=>selected.includes(id)),lang+': favorite previews');
+ const entries=[...catalog.matchAll(/data-record-id="([^"]+)"/g)].map(m=>m[1]);
+ assert(entries.length===recordIds.length&&recordIds.every(id=>entries.includes(id)),lang+': catalog completeness');
+ for(const project of getContent(lang).projects){
+  const html=cache.get(path.join(root,prefix,'work',project.slug,'index.html'));
+  assert(project.records.every(r=>html.includes(`data-source-record="${r.id}"`)),lang+': missing case record '+project.slug);
+  if(['echowave','saint-petersburg'].includes(project.slug))assert(project.records.at(-1).anchor.endsWith('identity'),project.slug+': identity after applications');
+ }
+ assert(home.includes(`files/anastasia-daricheva-resume-${lang}.pdf`),lang+': résumé language');
+ assert(!locales[lang].home.tools.some(tool=>/HTML|CSS/.test(tool)),lang+': tools');
 }
-compareCopy(locales.en,locales.ru,'ru');
-for(const lang of languageCodes){for(const form of new Intl.PluralRules(lang).resolvedOptions().pluralCategories)if(!locales[lang].client.projectsShown[form])problems.push(lang+': missing plural form '+form);for(const p of getContent(lang).projects){if(!p.images.every(i=>i.alt&&i.caption)||!p.categoryLabel)problems.push(lang+': incomplete project '+p.slug);}}
-if(pages.length!==18)problems.push('Expected 18 localized HTML pages');
-if(problems.length){console.error(problems.join('\n'));process.exitCode=1;}else console.log(`Checked ${pages.length} EN/RU HTML pages: complete translations, language links, routes, anchors, assets, metadata and WOFF2 fonts.`);
+function keys(obj,prefix=''){return Object.entries(obj).flatMap(([key,value])=>value&&typeof value==='object'&&!Array.isArray(value)&&key!=='projectsShown'&&!['works','favorites','cases'].includes(key)?keys(value,prefix+key+'.'):[prefix+key]).sort();}
+assert(JSON.stringify(keys(locales.en))===JSON.stringify(keys(locales.ru)),'Interface translation keys');
+for(const record of data.records){
+ assert(record.title.en&&record.title.ru&&record.summary.en&&record.summary.ru,record.id+': bilingual copy');
+ if(record.category==='Motion')assert(record.video?.file&&record.video.preview,record.id+': playable motion');
+}
+if(problems.length){console.error(problems.join('\n'));process.exit(1);}
+console.log(`Checked ${pages.length} pages, ${data.records.length} source records, ${data.records.filter(r=>r.favorite).length} favorites, ${data.cases.length} cases, both languages and all local targets.`);

@@ -1,0 +1,4359 @@
+{
+  "records": [
+    {
+      "id": "3d2309bba77f809a97eac59081372314",
+      "sourceUrl": "https://app.notion.com/p/3d2309bba77f809a97eac59081372314",
+      "title": {
+        "en": "Autonomous taxi monitoring",
+        "ru": "Мониторинг беспилотного такси"
+      },
+      "category": "UX/UI",
+      "tags": [
+        "2026",
+        "Figma",
+        "Web",
+        "Prototype"
+      ],
+      "year": "2026",
+      "favorite": true,
+      "favoriteOrder": 0,
+      "caseSlug": "taxi-monitoring",
+      "anchor": "taxi-monitoring",
+      "summary": {
+        "en": "A desktop interface for fleet status, priority incidents and monitoring decisions.",
+        "ru": "Desktop-интерфейс для контроля автопарка, приоритетных инцидентов и решений инженера."
+      },
+      "images": [
+        {
+          "file": "v2/taxi-monitoring-01.webp",
+          "small": "v2/taxi-monitoring-01-small.webp",
+          "width": 1440,
+          "height": 802,
+          "alt": {
+            "en": "Autonomous taxi monitoring — Project visual",
+            "ru": "Мониторинг беспилотного такси — Визуальный результат"
+          },
+          "caption": {
+            "en": "Project visual",
+            "ru": "Визуальный результат"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        }
+      ],
+      "links": [
+        {
+          "href": "https://www.figma.com/design/OJoqbMgdNAFqsKMRll6glN/%D0%98%D0%BD%D1%82%D0%B5%D1%80%D1%84%D0%B5%D0%B9%D1%81-%D0%9C%D0%BE%D0%BD%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%BD%D0%B3%D0%B0-%D0%B1%D0%B5%D1%81%D0%BF%D0%B8%D0%BB%D0%BE%D1%82%D0%BD%D0%BE%D0%B3%D0%BE-%D1%82%D0%B0%D0%BA%D1%81%D0%B8--%D0%97%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D0%A2-%D0%91%D0%B0%D0%BD%D0%BA-?node-id=0-1&t=DvNHMtt76dteSCNe-1",
+          "label": {
+            "en": "Open Figma design",
+            "ru": "Открыть дизайн в Figma"
+          }
+        }
+      ]
+    },
+    {
+      "id": "6f5309bba77f831ca5a0815886749baa",
+      "sourceUrl": "https://app.notion.com/p/6f5309bba77f831ca5a0815886749baa",
+      "title": {
+        "en": "Prolitkult literary journal",
+        "ru": "Литературный журнал «Пролиткульт»"
+      },
+      "category": "UX/UI",
+      "tags": [
+        "2024",
+        "Figma",
+        "Web",
+        "Prototype",
+        "Redesign"
+      ],
+      "year": "2024",
+      "favorite": true,
+      "favoriteOrder": 1,
+      "caseSlug": "prolitkult",
+      "anchor": "prolitkult",
+      "summary": {
+        "en": "Typography, composition and a shared visual system for a team hackathon redesign.",
+        "ru": "Типографика, композиция и единая визуальная система редизайна в командном хакатоне."
+      },
+      "images": [
+        {
+          "file": "v2/prolitkult-01.webp",
+          "small": "v2/prolitkult-01-small.webp",
+          "width": 1920,
+          "height": 1080,
+          "alt": {
+            "en": "Prolitkult literary journal — Project visual",
+            "ru": "Литературный журнал «Пролиткульт» — Визуальный результат"
+          },
+          "caption": {
+            "en": "Project visual",
+            "ru": "Визуальный результат"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        }
+      ],
+      "links": [
+        {
+          "href": "https://www.figma.com/design/0KudTrxGHEIFM6JqrTzoVy/%D0%A1%D0%B0%D0%B9%D1%82-%D0%BB%D0%B8%D1%82%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%BD%D0%BE%D0%B3%D0%BE-%D0%B6%D1%83%D1%80%D0%BD%D0%B0%D0%BB%D0%B0?node-id=0-1&t=LkACV4ZQIxiIng7x-1",
+          "label": {
+            "en": "Open Figma design",
+            "ru": "Открыть дизайн в Figma"
+          }
+        }
+      ]
+    },
+    {
+      "id": "739309bba77f832390c081b46c5c3125",
+      "sourceUrl": "https://app.notion.com/p/739309bba77f832390c081b46c5c3125",
+      "title": {
+        "en": "Atletour sports travel",
+        "ru": "Спортивные туры «Атлетур»"
+      },
+      "category": "UX/UI",
+      "tags": [
+        "2024",
+        "Figma",
+        "Web",
+        "Prototype",
+        "Adaptive"
+      ],
+      "year": "2024",
+      "favorite": true,
+      "favoriteOrder": 2,
+      "caseSlug": "atletour",
+      "anchor": "atletour",
+      "summary": {
+        "en": "A responsive travel landing page with a UI kit and guidelines.",
+        "ru": "Адаптивный лендинг спортивных туров с UI-китом и гайдлайном."
+      },
+      "images": [
+        {
+          "file": "v2/atletour-01.webp",
+          "small": "v2/atletour-01-small.webp",
+          "width": 1920,
+          "height": 1080,
+          "alt": {
+            "en": "Atletour sports travel — Project visual",
+            "ru": "Спортивные туры «Атлетур» — Визуальный результат"
+          },
+          "caption": {
+            "en": "Project visual",
+            "ru": "Визуальный результат"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        }
+      ],
+      "links": [
+        {
+          "href": "https://www.figma.com/design/mv8emjvQENNc3bKhC2ngkf/%D0%9B%D0%B5%D0%BD%D0%B4%D0%B8%D0%BD%D0%B3-%D1%81%D0%BF%D0%BE%D1%80%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B3%D0%BE-%D1%82%D1%83%D1%80%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D1%81%D1%82%D0%B2%D0%B0?node-id=0-1&t=tEBQvFur4FUlj5hk-1",
+          "label": {
+            "en": "Open Figma design",
+            "ru": "Открыть дизайн в Figma"
+          }
+        }
+      ]
+    },
+    {
+      "id": "350309bba77f80178a29cddcecc175f2",
+      "sourceUrl": "https://app.notion.com/p/350309bba77f80178a29cddcecc175f2",
+      "title": {
+        "en": "Subscription form",
+        "ru": "Форма подписки"
+      },
+      "category": "UX/UI",
+      "tags": [
+        "2025",
+        "Figma",
+        "Web",
+        "Prototype"
+      ],
+      "year": "2025",
+      "favorite": false,
+      "favoriteOrder": null,
+      "caseSlug": "subscription-form",
+      "anchor": "subscription-form",
+      "summary": {
+        "en": "A subscription form interface created as an internship test assignment.",
+        "ru": "Интерфейс формы подписки, созданный в рамках тестового задания для стажировки."
+      },
+      "images": [
+        {
+          "file": "v2/subscription-form-01.webp",
+          "small": "v2/subscription-form-01-small.webp",
+          "width": 1920,
+          "height": 1162,
+          "alt": {
+            "en": "Subscription form — Project visual",
+            "ru": "Форма подписки — Визуальный результат"
+          },
+          "caption": {
+            "en": "Project visual",
+            "ru": "Визуальный результат"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        }
+      ],
+      "links": [
+        {
+          "href": "https://www.figma.com/design/sHwBYCQyRo8tbwKGKnY3RC/%D0%9A%D0%B5%D0%B9%D1%81-%D1%84%D0%BE%D1%80%D0%BC%D0%B0-%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D0%BA%D0%B8.-UX-UI?node-id=1-60&t=Q9RG9pjOdqt78u5q-1",
+          "label": {
+            "en": "Open Figma design",
+            "ru": "Открыть дизайн в Figma"
+          }
+        }
+      ]
+    },
+    {
+      "id": "350309bba77f80229b17d2509926c231",
+      "sourceUrl": "https://app.notion.com/p/350309bba77f80229b17d2509926c231",
+      "title": {
+        "en": "EchoWave — totes & T-shirts",
+        "ru": "EchoWave — шоперы и футболки"
+      },
+      "category": "Printing",
+      "tags": [
+        "2026",
+        "Photoshop",
+        "Mockup",
+        "Branding"
+      ],
+      "year": "2026",
+      "favorite": true,
+      "favoriteOrder": 7,
+      "caseSlug": "echowave",
+      "anchor": "echowave-merch",
+      "summary": {
+        "en": "Music label typography and graphics applied to textile merchandise mockups.",
+        "ru": "Типографика и графика музыкального лейбла в мокапах текстильного мерча."
+      },
+      "images": [
+        {
+          "file": "v2/echowave-merch-01.webp",
+          "small": "v2/echowave-merch-01-small.webp",
+          "width": 2000,
+          "height": 1500,
+          "alt": {
+            "en": "EchoWave — totes & T-shirts — Tote bag mockup",
+            "ru": "EchoWave — шоперы и футболки — Мокап шопера"
+          },
+          "caption": {
+            "en": "Tote bag mockup",
+            "ru": "Мокап шопера"
+          },
+          "kind": "mockup",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/echowave-merch-02.webp",
+          "small": "v2/echowave-merch-02-small.webp",
+          "width": 2000,
+          "height": 1500,
+          "alt": {
+            "en": "EchoWave — totes & T-shirts — Tote bag mockup",
+            "ru": "EchoWave — шоперы и футболки — Мокап шопера"
+          },
+          "caption": {
+            "en": "Tote bag mockup",
+            "ru": "Мокап шопера"
+          },
+          "kind": "mockup",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/echowave-merch-03.webp",
+          "small": "v2/echowave-merch-03-small.webp",
+          "width": 2000,
+          "height": 1290,
+          "alt": {
+            "en": "EchoWave — totes & T-shirts — T-shirt mockup",
+            "ru": "EchoWave — шоперы и футболки — Мокап футболки"
+          },
+          "caption": {
+            "en": "T-shirt mockup",
+            "ru": "Мокап футболки"
+          },
+          "kind": "mockup",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/echowave-merch-04.webp",
+          "small": "v2/echowave-merch-04-small.webp",
+          "width": 2000,
+          "height": 1290,
+          "alt": {
+            "en": "EchoWave — totes & T-shirts — T-shirt mockup",
+            "ru": "EchoWave — шоперы и футболки — Мокап футболки"
+          },
+          "caption": {
+            "en": "T-shirt mockup",
+            "ru": "Мокап футболки"
+          },
+          "kind": "mockup",
+          "fit": "contain"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "834309bba77f82ab8356815da7ef217c",
+      "sourceUrl": "https://app.notion.com/p/834309bba77f82ab8356815da7ef217c",
+      "title": {
+        "en": "EchoWave — wristbands & business card",
+        "ru": "EchoWave — браслеты и визитка"
+      },
+      "category": "Printing",
+      "tags": [
+        "2026",
+        "Photoshop",
+        "Mockup",
+        "Branding"
+      ],
+      "year": "2026",
+      "favorite": true,
+      "favoriteOrder": 8,
+      "caseSlug": "echowave",
+      "anchor": "echowave-print",
+      "summary": {
+        "en": "Small-format print applications of the EchoWave identity.",
+        "ru": "Малоформатные печатные носители айдентики EchoWave."
+      },
+      "images": [
+        {
+          "file": "v2/echowave-print-01.webp",
+          "small": "v2/echowave-print-01-small.webp",
+          "width": 2000,
+          "height": 1600,
+          "alt": {
+            "en": "EchoWave — wristbands & business card — Wristbands — mockup",
+            "ru": "EchoWave — браслеты и визитка — Браслеты — мокап"
+          },
+          "caption": {
+            "en": "Wristbands — mockup",
+            "ru": "Браслеты — мокап"
+          },
+          "kind": "mockup",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/echowave-print-02.webp",
+          "small": "v2/echowave-print-02-small.webp",
+          "width": 2000,
+          "height": 1500,
+          "alt": {
+            "en": "EchoWave — wristbands & business card — Business card — mockup",
+            "ru": "EchoWave — браслеты и визитка — Визитка — мокап"
+          },
+          "caption": {
+            "en": "Business card — mockup",
+            "ru": "Визитка — мокап"
+          },
+          "kind": "mockup",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/echowave-print-03.webp",
+          "small": "v2/echowave-print-03-small.webp",
+          "width": 1063,
+          "height": 591,
+          "alt": {
+            "en": "EchoWave — wristbands & business card — Business card — front",
+            "ru": "EchoWave — браслеты и визитка — Визитка — лицевая сторона"
+          },
+          "caption": {
+            "en": "Business card — front",
+            "ru": "Визитка — лицевая сторона"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/echowave-print-04.webp",
+          "small": "v2/echowave-print-04-small.webp",
+          "width": 1063,
+          "height": 591,
+          "alt": {
+            "en": "EchoWave — wristbands & business card — Business card — back",
+            "ru": "EchoWave — браслеты и визитка — Визитка — оборотная сторона"
+          },
+          "caption": {
+            "en": "Business card — back",
+            "ru": "Визитка — оборотная сторона"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "350309bba77f8007a912c63ff5d89d7b",
+      "sourceUrl": "https://app.notion.com/p/350309bba77f8007a912c63ff5d89d7b",
+      "title": {
+        "en": "EchoWave — billboard & poster",
+        "ru": "EchoWave — билборд и постер"
+      },
+      "category": "Printing",
+      "tags": [
+        "2026",
+        "Photoshop",
+        "Mockup",
+        "Branding"
+      ],
+      "year": "2026",
+      "favorite": true,
+      "favoriteOrder": 9,
+      "caseSlug": "echowave",
+      "anchor": "echowave-outdoor",
+      "summary": {
+        "en": "The music label's graphite and violet identity at outdoor scale.",
+        "ru": "Графитово-фиолетовая айдентика музыкального лейбла в наружной рекламе."
+      },
+      "images": [
+        {
+          "file": "v2/echowave-outdoor-01.webp",
+          "small": "v2/echowave-outdoor-01-small.webp",
+          "width": 2000,
+          "height": 1334,
+          "alt": {
+            "en": "EchoWave — billboard & poster — Banner application — mockup",
+            "ru": "EchoWave — билборд и постер — Баннер — мокап"
+          },
+          "caption": {
+            "en": "Banner application — mockup",
+            "ru": "Баннер — мокап"
+          },
+          "kind": "mockup",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/echowave-outdoor-02.webp",
+          "small": "v2/echowave-outdoor-02-small.webp",
+          "width": 2000,
+          "height": 1125,
+          "alt": {
+            "en": "EchoWave — billboard & poster — Poster artwork — mockup",
+            "ru": "EchoWave — билборд и постер — Постер — мокап"
+          },
+          "caption": {
+            "en": "Poster artwork — mockup",
+            "ru": "Постер — мокап"
+          },
+          "kind": "mockup",
+          "fit": "contain"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "aa5309bba77f8372bc5901658c123da6",
+      "sourceUrl": "https://app.notion.com/p/aa5309bba77f8372bc5901658c123da6",
+      "title": {
+        "en": "EchoWave — logo",
+        "ru": "EchoWave — логотип"
+      },
+      "category": "Digital",
+      "tags": [
+        "2026",
+        "Figma",
+        "Logo"
+      ],
+      "year": "2026",
+      "favorite": true,
+      "favoriteOrder": 17,
+      "caseSlug": "echowave",
+      "anchor": "echowave-logo",
+      "summary": {
+        "en": "A logo connecting the label's name with a waveform and continuous musical movement.",
+        "ru": "Логотип, связывающий название лейбла со звуковой волной и непрерывным движением музыки."
+      },
+      "images": [
+        {
+          "file": "v2/echowave-logo-01.webp",
+          "small": "v2/echowave-logo-01-small.webp",
+          "width": 1142,
+          "height": 402,
+          "alt": {
+            "en": "EchoWave — logo — Logo version",
+            "ru": "EchoWave — логотип — Версия логотипа"
+          },
+          "caption": {
+            "en": "Logo version",
+            "ru": "Версия логотипа"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/echowave-logo-02.webp",
+          "small": "v2/echowave-logo-02-small.webp",
+          "width": 1142,
+          "height": 402,
+          "alt": {
+            "en": "EchoWave — logo — Logo version",
+            "ru": "EchoWave — логотип — Версия логотипа"
+          },
+          "caption": {
+            "en": "Logo version",
+            "ru": "Версия логотипа"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/echowave-logo-03.webp",
+          "small": "v2/echowave-logo-03-small.webp",
+          "width": 2000,
+          "height": 1333,
+          "alt": {
+            "en": "EchoWave — logo — Signage mockup",
+            "ru": "EchoWave — логотип — Мокап вывески"
+          },
+          "caption": {
+            "en": "Signage mockup",
+            "ru": "Мокап вывески"
+          },
+          "kind": "mockup",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/echowave-logo-04.webp",
+          "small": "v2/echowave-logo-04-small.webp",
+          "width": 1845,
+          "height": 1884,
+          "alt": {
+            "en": "EchoWave — logo — Project visual 4",
+            "ru": "EchoWave — логотип — Визуальный результат 4"
+          },
+          "caption": {
+            "en": "Project visual 4",
+            "ru": "Визуальный результат 4"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/echowave-logo-05.webp",
+          "small": "v2/echowave-logo-05-small.webp",
+          "width": 1845,
+          "height": 1884,
+          "alt": {
+            "en": "EchoWave — logo — Project visual 5",
+            "ru": "EchoWave — логотип — Визуальный результат 5"
+          },
+          "caption": {
+            "en": "Project visual 5",
+            "ru": "Визуальный результат 5"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "350309bba77f809496f8eab5391361de",
+      "sourceUrl": "https://app.notion.com/p/350309bba77f809496f8eab5391361de",
+      "title": {
+        "en": "EchoWave — visual identity",
+        "ru": "EchoWave — айдентика"
+      },
+      "category": "Digital",
+      "tags": [
+        "2026",
+        "Figma",
+        "Logo",
+        "Branding"
+      ],
+      "year": "2026",
+      "favorite": false,
+      "favoriteOrder": null,
+      "caseSlug": "echowave",
+      "anchor": "echowave-identity",
+      "summary": {
+        "en": "A music label concept shaped by minimalism, digital graphics and music as art.",
+        "ru": "Концепция музыкального лейбла на основе минимализма, цифровой графики и музыки как искусства."
+      },
+      "images": [
+        {
+          "file": "v2/echowave-identity-01.webp",
+          "small": "v2/echowave-identity-01-small.webp",
+          "width": 2000,
+          "height": 1417,
+          "alt": {
+            "en": "EchoWave — visual identity — Identity system",
+            "ru": "EchoWave — айдентика — Система айдентики"
+          },
+          "caption": {
+            "en": "Identity system",
+            "ru": "Система айдентики"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "350309bba77f807b80a8c17dc1587993",
+      "sourceUrl": "https://app.notion.com/p/350309bba77f807b80a8c17dc1587993",
+      "title": {
+        "en": "Saint Petersburg — poster series",
+        "ru": "Санкт-Петербург — серия постеров"
+      },
+      "category": "Printing",
+      "tags": [
+        "2026",
+        "Photoshop",
+        "Illustrator",
+        "Mockup",
+        "Branding",
+        "Poster"
+      ],
+      "year": "2026",
+      "favorite": true,
+      "favoriteOrder": 4,
+      "caseSlug": "saint-petersburg",
+      "anchor": "saint-petersburg-posters",
+      "summary": {
+        "en": "City architecture translated into a poster series about art, water and light.",
+        "ru": "Архитектура города в серии постеров об искусстве, воде и свете."
+      },
+      "images": [
+        {
+          "file": "v2/saint-petersburg-posters-01.webp",
+          "small": "v2/saint-petersburg-posters-01-small.webp",
+          "width": 1672,
+          "height": 941,
+          "alt": {
+            "en": "Saint Petersburg — poster series — Poster series mockup",
+            "ru": "Санкт-Петербург — серия постеров — Мокап серии постеров"
+          },
+          "caption": {
+            "en": "Poster series mockup",
+            "ru": "Мокап серии постеров"
+          },
+          "kind": "mockup",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/saint-petersburg-posters-02.webp",
+          "small": "v2/saint-petersburg-posters-02-small.webp",
+          "width": 2000,
+          "height": 1667,
+          "alt": {
+            "en": "Saint Petersburg — poster series — Poster artwork — mockup",
+            "ru": "Санкт-Петербург — серия постеров — Постер — мокап"
+          },
+          "caption": {
+            "en": "Poster artwork — mockup",
+            "ru": "Постер — мокап"
+          },
+          "kind": "mockup",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/saint-petersburg-posters-03.webp",
+          "small": "v2/saint-petersburg-posters-03-small.webp",
+          "width": 2000,
+          "height": 1667,
+          "alt": {
+            "en": "Saint Petersburg — poster series — Poster artwork — mockup",
+            "ru": "Санкт-Петербург — серия постеров — Постер — мокап"
+          },
+          "caption": {
+            "en": "Poster artwork — mockup",
+            "ru": "Постер — мокап"
+          },
+          "kind": "mockup",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/saint-petersburg-posters-04.webp",
+          "small": "v2/saint-petersburg-posters-04-small.webp",
+          "width": 2000,
+          "height": 1125,
+          "alt": {
+            "en": "Saint Petersburg — poster series — Poster artwork — mockup",
+            "ru": "Санкт-Петербург — серия постеров — Постер — мокап"
+          },
+          "caption": {
+            "en": "Poster artwork — mockup",
+            "ru": "Постер — мокап"
+          },
+          "kind": "mockup",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/saint-petersburg-posters-05.webp",
+          "small": "v2/saint-petersburg-posters-05-small.webp",
+          "width": 2000,
+          "height": 1414,
+          "alt": {
+            "en": "Saint Petersburg — poster series — Poster artwork",
+            "ru": "Санкт-Петербург — серия постеров — Постер"
+          },
+          "caption": {
+            "en": "Poster artwork",
+            "ru": "Постер"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/saint-petersburg-posters-06.webp",
+          "small": "v2/saint-petersburg-posters-06-small.webp",
+          "width": 2000,
+          "height": 1414,
+          "alt": {
+            "en": "Saint Petersburg — poster series — Poster artwork",
+            "ru": "Санкт-Петербург — серия постеров — Постер"
+          },
+          "caption": {
+            "en": "Poster artwork",
+            "ru": "Постер"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/saint-petersburg-posters-07.webp",
+          "small": "v2/saint-petersburg-posters-07-small.webp",
+          "width": 2000,
+          "height": 2829,
+          "alt": {
+            "en": "Saint Petersburg — poster series — Poster artwork",
+            "ru": "Санкт-Петербург — серия постеров — Постер"
+          },
+          "caption": {
+            "en": "Poster artwork",
+            "ru": "Постер"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "350309bba77f800baec9f372df782cc8",
+      "sourceUrl": "https://app.notion.com/p/350309bba77f800baec9f372df782cc8",
+      "title": {
+        "en": "Saint Petersburg — notebooks",
+        "ru": "Санкт-Петербург — блокноты"
+      },
+      "category": "Printing",
+      "tags": [
+        "2026",
+        "Photoshop",
+        "Illustrator",
+        "Mockup",
+        "Branding"
+      ],
+      "year": "2026",
+      "favorite": true,
+      "favoriteOrder": 5,
+      "caseSlug": "saint-petersburg",
+      "anchor": "saint-petersburg-notebooks",
+      "summary": {
+        "en": "A notebook series extending the city's architectural graphic language.",
+        "ru": "Серия блокнотов, продолжающая архитектурный графический язык города."
+      },
+      "images": [
+        {
+          "file": "v2/saint-petersburg-notebooks-01.webp",
+          "small": "v2/saint-petersburg-notebooks-01-small.webp",
+          "width": 1672,
+          "height": 941,
+          "alt": {
+            "en": "Saint Petersburg — notebooks — Notebook collection mockup",
+            "ru": "Санкт-Петербург — блокноты — Мокап серии блокнотов"
+          },
+          "caption": {
+            "en": "Notebook collection mockup",
+            "ru": "Мокап серии блокнотов"
+          },
+          "kind": "mockup",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/saint-petersburg-notebooks-02.webp",
+          "small": "v2/saint-petersburg-notebooks-02-small.webp",
+          "width": 2000,
+          "height": 1500,
+          "alt": {
+            "en": "Saint Petersburg — notebooks — Notebook application — mockup",
+            "ru": "Санкт-Петербург — блокноты — Блокнот — мокап"
+          },
+          "caption": {
+            "en": "Notebook application — mockup",
+            "ru": "Блокнот — мокап"
+          },
+          "kind": "mockup",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/saint-petersburg-notebooks-03.webp",
+          "small": "v2/saint-petersburg-notebooks-03-small.webp",
+          "width": 2000,
+          "height": 1500,
+          "alt": {
+            "en": "Saint Petersburg — notebooks — Notebook application — mockup",
+            "ru": "Санкт-Петербург — блокноты — Блокнот — мокап"
+          },
+          "caption": {
+            "en": "Notebook application — mockup",
+            "ru": "Блокнот — мокап"
+          },
+          "kind": "mockup",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/saint-petersburg-notebooks-04.webp",
+          "small": "v2/saint-petersburg-notebooks-04-small.webp",
+          "width": 2000,
+          "height": 1500,
+          "alt": {
+            "en": "Saint Petersburg — notebooks — Notebook application — mockup",
+            "ru": "Санкт-Петербург — блокноты — Блокнот — мокап"
+          },
+          "caption": {
+            "en": "Notebook application — mockup",
+            "ru": "Блокнот — мокап"
+          },
+          "kind": "mockup",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/saint-petersburg-notebooks-05.webp",
+          "small": "v2/saint-petersburg-notebooks-05-small.webp",
+          "width": 2000,
+          "height": 1850,
+          "alt": {
+            "en": "Saint Petersburg — notebooks — Notebook application",
+            "ru": "Санкт-Петербург — блокноты — Блокнот"
+          },
+          "caption": {
+            "en": "Notebook application",
+            "ru": "Блокнот"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/saint-petersburg-notebooks-06.webp",
+          "small": "v2/saint-petersburg-notebooks-06-small.webp",
+          "width": 2000,
+          "height": 1850,
+          "alt": {
+            "en": "Saint Petersburg — notebooks — Notebook application",
+            "ru": "Санкт-Петербург — блокноты — Блокнот"
+          },
+          "caption": {
+            "en": "Notebook application",
+            "ru": "Блокнот"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/saint-petersburg-notebooks-07.webp",
+          "small": "v2/saint-petersburg-notebooks-07-small.webp",
+          "width": 2000,
+          "height": 1850,
+          "alt": {
+            "en": "Saint Petersburg — notebooks — Notebook application",
+            "ru": "Санкт-Петербург — блокноты — Блокнот"
+          },
+          "caption": {
+            "en": "Notebook application",
+            "ru": "Блокнот"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "350309bba77f806cb5a5d8f0c785aba7",
+      "sourceUrl": "https://app.notion.com/p/350309bba77f806cb5a5d8f0c785aba7",
+      "title": {
+        "en": "Flowers of the White Nights",
+        "ru": "«Цветы белых ночей»"
+      },
+      "category": "Printing",
+      "tags": [
+        "2026",
+        "Photoshop",
+        "Illustrator",
+        "Mockup",
+        "Branding"
+      ],
+      "year": "2026",
+      "favorite": true,
+      "favoriteOrder": 6,
+      "caseSlug": "saint-petersburg",
+      "anchor": "white-nights-flowers",
+      "summary": {
+        "en": "Textile merchandise with lily ornaments inspired by Saint Petersburg decorative painting.",
+        "ru": "Текстильный мерч с орнаментами лилии, вдохновлёнными петербургской росписью."
+      },
+      "images": [
+        {
+          "file": "v2/white-nights-flowers-01.webp",
+          "small": "v2/white-nights-flowers-01-small.webp",
+          "width": 1672,
+          "height": 941,
+          "alt": {
+            "en": "Flowers of the White Nights — Textile collection mockup",
+            "ru": "«Цветы белых ночей» — Мокап текстильной коллекции"
+          },
+          "caption": {
+            "en": "Textile collection mockup",
+            "ru": "Мокап текстильной коллекции"
+          },
+          "kind": "mockup",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/white-nights-flowers-02.webp",
+          "small": "v2/white-nights-flowers-02-small.webp",
+          "width": 2000,
+          "height": 1500,
+          "alt": {
+            "en": "Flowers of the White Nights — Tote bag mockup",
+            "ru": "«Цветы белых ночей» — Мокап шопера"
+          },
+          "caption": {
+            "en": "Tote bag mockup",
+            "ru": "Мокап шопера"
+          },
+          "kind": "mockup",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/white-nights-flowers-03.webp",
+          "small": "v2/white-nights-flowers-03-small.webp",
+          "width": 2000,
+          "height": 1290,
+          "alt": {
+            "en": "Flowers of the White Nights — T-shirt mockup",
+            "ru": "«Цветы белых ночей» — Мокап футболки"
+          },
+          "caption": {
+            "en": "T-shirt mockup",
+            "ru": "Мокап футболки"
+          },
+          "kind": "mockup",
+          "fit": "contain"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "350309bba77f8079acd4e9d0976b762b",
+      "sourceUrl": "https://app.notion.com/p/350309bba77f8079acd4e9d0976b762b",
+      "title": {
+        "en": "Saint Petersburg — tourism identity",
+        "ru": "Санкт-Петербург — туристическая айдентика"
+      },
+      "category": "Digital",
+      "tags": [
+        "2026",
+        "Figma",
+        "Logo",
+        "Branding"
+      ],
+      "year": "2026",
+      "favorite": false,
+      "favoriteOrder": null,
+      "caseSlug": "saint-petersburg",
+      "anchor": "saint-petersburg-identity",
+      "summary": {
+        "en": "An academic tourism identity concept connecting architecture, typography and decorative motifs.",
+        "ru": "Учебная концепция туристической айдентики, объединяющая архитектуру, типографику и декоративные мотивы."
+      },
+      "images": [
+        {
+          "file": "v2/saint-petersburg-identity-01.webp",
+          "small": "v2/saint-petersburg-identity-01-small.webp",
+          "width": 2000,
+          "height": 1318,
+          "alt": {
+            "en": "Saint Petersburg — tourism identity — Identity system",
+            "ru": "Санкт-Петербург — туристическая айдентика — Система айдентики"
+          },
+          "caption": {
+            "en": "Identity system",
+            "ru": "Система айдентики"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "350309bba77f8016805ff1e4568d921f",
+      "sourceUrl": "https://app.notion.com/p/350309bba77f8016805ff1e4568d921f",
+      "title": {
+        "en": "The Final Glorious Evolution",
+        "ru": "The Final Glorious Evolution"
+      },
+      "category": "Digital",
+      "tags": [
+        "2025",
+        "Photoshop",
+        "Poster"
+      ],
+      "year": "2025",
+      "favorite": true,
+      "favoriteOrder": 15,
+      "caseSlug": "glorious-evolution",
+      "anchor": "glorious-evolution",
+      "summary": {
+        "en": "A digital poster and collage inspired by Arcane.",
+        "ru": "Цифровой постер и коллаж по мотивам Arcane."
+      },
+      "images": [
+        {
+          "file": "v2/glorious-evolution-01.webp",
+          "small": "v2/glorious-evolution-01-small.webp",
+          "width": 1920,
+          "height": 1080,
+          "alt": {
+            "en": "The Final Glorious Evolution — Project visual 1",
+            "ru": "The Final Glorious Evolution — Визуальный результат 1"
+          },
+          "caption": {
+            "en": "Project visual 1",
+            "ru": "Визуальный результат 1"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/glorious-evolution-02.webp",
+          "small": "v2/glorious-evolution-02-small.webp",
+          "width": 736,
+          "height": 1040,
+          "alt": {
+            "en": "The Final Glorious Evolution — Poster artwork",
+            "ru": "The Final Glorious Evolution — Постер"
+          },
+          "caption": {
+            "en": "Poster artwork",
+            "ru": "Постер"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "350309bba77f80db8917e2a08654e604",
+      "sourceUrl": "https://app.notion.com/p/350309bba77f80db8917e2a08654e604",
+      "title": {
+        "en": "I'm an Excellent Shot",
+        "ru": "I'm an Excellent Shot"
+      },
+      "category": "Digital",
+      "tags": [
+        "2025",
+        "Photoshop",
+        "Poster"
+      ],
+      "year": "2025",
+      "favorite": true,
+      "favoriteOrder": 16,
+      "caseSlug": "excellent-shot",
+      "anchor": "excellent-shot",
+      "summary": {
+        "en": "An Arcane-inspired digital poster made in Photoshop.",
+        "ru": "Цифровой постер по мотивам Arcane, созданный в Photoshop."
+      },
+      "images": [
+        {
+          "file": "v2/excellent-shot-01.webp",
+          "small": "v2/excellent-shot-01-small.webp",
+          "width": 736,
+          "height": 485,
+          "alt": {
+            "en": "I'm an Excellent Shot — Poster artwork",
+            "ru": "I'm an Excellent Shot — Постер"
+          },
+          "caption": {
+            "en": "Poster artwork",
+            "ru": "Постер"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "350309bba77f80a0b21ad79349b986ed",
+      "sourceUrl": "https://app.notion.com/p/350309bba77f80a0b21ad79349b986ed",
+      "title": {
+        "en": "Departing the Body",
+        "ru": "Departing the Body"
+      },
+      "category": "Digital",
+      "tags": [
+        "2025",
+        "Photoshop",
+        "Poster"
+      ],
+      "year": "2025",
+      "favorite": true,
+      "favoriteOrder": 12,
+      "caseSlug": "departing-the-body",
+      "anchor": "departing-the-body",
+      "summary": {
+        "en": "A digital poster inspired by Deftones' album Private Music.",
+        "ru": "Цифровой постер, вдохновлённый альбомом Deftones «Private Music»."
+      },
+      "images": [
+        {
+          "file": "v2/departing-the-body-01.webp",
+          "small": "v2/departing-the-body-01-small.webp",
+          "width": 2000,
+          "height": 2829,
+          "alt": {
+            "en": "Departing the Body — Poster artwork",
+            "ru": "Departing the Body — Постер"
+          },
+          "caption": {
+            "en": "Poster artwork",
+            "ru": "Постер"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "350309bba77f809ea3ffeab1d55c5f3e",
+      "sourceUrl": "https://app.notion.com/p/350309bba77f809ea3ffeab1d55c5f3e",
+      "title": {
+        "en": "Collapse",
+        "ru": "Collapse"
+      },
+      "category": "Digital",
+      "tags": [
+        "2025",
+        "Photoshop",
+        "Poster"
+      ],
+      "year": "2025",
+      "favorite": false,
+      "favoriteOrder": null,
+      "caseSlug": "collapse",
+      "anchor": "collapse",
+      "summary": {
+        "en": "A digital poster study made in Photoshop.",
+        "ru": "Исследование цифрового постера в Photoshop."
+      },
+      "images": [
+        {
+          "file": "v2/collapse-01.webp",
+          "small": "v2/collapse-01-small.webp",
+          "width": 2000,
+          "height": 2500,
+          "alt": {
+            "en": "Collapse — Poster artwork",
+            "ru": "Collapse — Постер"
+          },
+          "caption": {
+            "en": "Poster artwork",
+            "ru": "Постер"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "350309bba77f8087b15af924c5df7cf0",
+      "sourceUrl": "https://app.notion.com/p/350309bba77f8087b15af924c5df7cf0",
+      "title": {
+        "en": "Neurohub",
+        "ru": "Нейрохаб"
+      },
+      "category": "Digital",
+      "tags": [
+        "2025",
+        "Photoshop",
+        "Poster"
+      ],
+      "year": "2025",
+      "favorite": false,
+      "favoriteOrder": null,
+      "caseSlug": "neurohub",
+      "anchor": "neurohub",
+      "summary": {
+        "en": "A digital promotional poster study made in Photoshop.",
+        "ru": "Цифровой рекламный постер в Photoshop."
+      },
+      "images": [
+        {
+          "file": "v2/neurohub-01.webp",
+          "small": "v2/neurohub-01-small.webp",
+          "width": 1920,
+          "height": 1080,
+          "alt": {
+            "en": "Neurohub — Poster artwork",
+            "ru": "Нейрохаб — Постер"
+          },
+          "caption": {
+            "en": "Poster artwork",
+            "ru": "Постер"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "350309bba77f80ceb7e2fd2223cdd786",
+      "sourceUrl": "https://app.notion.com/p/350309bba77f80ceb7e2fd2223cdd786",
+      "title": {
+        "en": "Evgeny Schwartz",
+        "ru": "Евгений Шварц"
+      },
+      "category": "Digital",
+      "tags": [
+        "2024",
+        "Figma",
+        "Poster"
+      ],
+      "year": "2024",
+      "favorite": false,
+      "favoriteOrder": null,
+      "caseSlug": "evgeny-schwartz",
+      "anchor": "evgeny-schwartz",
+      "summary": {
+        "en": "A typographic digital poster created in Figma.",
+        "ru": "Типографический цифровой постер, созданный в Figma."
+      },
+      "images": [
+        {
+          "file": "v2/evgeny-schwartz-01.webp",
+          "small": "v2/evgeny-schwartz-01-small.webp",
+          "width": 2000,
+          "height": 2500,
+          "alt": {
+            "en": "Evgeny Schwartz — Poster artwork",
+            "ru": "Евгений Шварц — Постер"
+          },
+          "caption": {
+            "en": "Poster artwork",
+            "ru": "Постер"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "350309bba77f8054b215fa6ce95bce0b",
+      "sourceUrl": "https://app.notion.com/p/350309bba77f8054b215fa6ce95bce0b",
+      "title": {
+        "en": "Headphones — product infographics",
+        "ru": "Наушники — инфографика"
+      },
+      "category": "Digital",
+      "tags": [
+        "2026",
+        "Photoshop",
+        "Infographics"
+      ],
+      "year": "2026",
+      "favorite": false,
+      "favoriteOrder": null,
+      "caseSlug": "headphones-infographics",
+      "anchor": "headphones-infographics",
+      "summary": {
+        "en": "A product cover and a supporting series of headphone infographics.",
+        "ru": "Обложка товара и серия информационных слайдов для наушников."
+      },
+      "images": [
+        {
+          "file": "v2/headphones-infographics-01.webp",
+          "small": "v2/headphones-infographics-01-small.webp",
+          "width": 900,
+          "height": 1200,
+          "alt": {
+            "en": "Headphones — product infographics — Product infographic",
+            "ru": "Наушники — инфографика — Инфографика товара"
+          },
+          "caption": {
+            "en": "Product infographic",
+            "ru": "Инфографика товара"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/headphones-infographics-02.webp",
+          "small": "v2/headphones-infographics-02-small.webp",
+          "width": 900,
+          "height": 1200,
+          "alt": {
+            "en": "Headphones — product infographics — Product infographic",
+            "ru": "Наушники — инфографика — Инфографика товара"
+          },
+          "caption": {
+            "en": "Product infographic",
+            "ru": "Инфографика товара"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/headphones-infographics-03.webp",
+          "small": "v2/headphones-infographics-03-small.webp",
+          "width": 900,
+          "height": 1200,
+          "alt": {
+            "en": "Headphones — product infographics — Product infographic",
+            "ru": "Наушники — инфографика — Инфографика товара"
+          },
+          "caption": {
+            "en": "Product infographic",
+            "ru": "Инфографика товара"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "350309bba77f80d793dce5bf12e15c31",
+      "sourceUrl": "https://app.notion.com/p/350309bba77f80d793dce5bf12e15c31",
+      "title": {
+        "en": "Aroma spray — product card",
+        "ru": "Аромаспрей — карточка товара"
+      },
+      "category": "Digital",
+      "tags": [
+        "2026",
+        "Photoshop",
+        "Infographics"
+      ],
+      "year": "2026",
+      "favorite": false,
+      "favoriteOrder": null,
+      "caseSlug": "aroma-spray",
+      "anchor": "aroma-spray",
+      "summary": {
+        "en": "A product infographic layout made in Photoshop.",
+        "ru": "Макет инфографики для карточки товара в Photoshop."
+      },
+      "images": [
+        {
+          "file": "v2/aroma-spray-01.webp",
+          "small": "v2/aroma-spray-01-small.webp",
+          "width": 1024,
+          "height": 1536,
+          "alt": {
+            "en": "Aroma spray — product card — Project visual",
+            "ru": "Аромаспрей — карточка товара — Визуальный результат"
+          },
+          "caption": {
+            "en": "Project visual",
+            "ru": "Визуальный результат"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "350309bba77f80d9ba51f4a2026fc986",
+      "sourceUrl": "https://app.notion.com/p/350309bba77f80d9ba51f4a2026fc986",
+      "title": {
+        "en": "Game presentation",
+        "ru": "Презентация игры"
+      },
+      "category": "Digital",
+      "tags": [
+        "2024",
+        "Figma",
+        "Presentation"
+      ],
+      "year": "2024",
+      "favorite": false,
+      "favoriteOrder": null,
+      "caseSlug": "game-presentation",
+      "anchor": "game-presentation",
+      "summary": {
+        "en": "A course project presentation for a developed game.",
+        "ru": "Презентация разработанной игры в рамках курсовой работы."
+      },
+      "images": [
+        {
+          "file": "v2/game-presentation-01.webp",
+          "small": "v2/game-presentation-01-small.webp",
+          "width": 1327,
+          "height": 746,
+          "alt": {
+            "en": "Game presentation — Project visual",
+            "ru": "Презентация игры — Визуальный результат"
+          },
+          "caption": {
+            "en": "Project visual",
+            "ru": "Визуальный результат"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/game-presentation-slide-01.webp",
+          "small": "v2/game-presentation-slide-01-small.webp",
+          "width": 1600,
+          "height": 900,
+          "sourceDocumentPage": 1,
+          "alt": {
+            "en": "The Maze of Lost Souls — Project title",
+            "ru": "The Maze of Lost Souls — Название проекта"
+          },
+          "caption": {
+            "en": "Slide 1 — Project title",
+            "ru": "Слайд 1 — Название проекта"
+          },
+          "kind": "slide",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/game-presentation-slide-02.webp",
+          "small": "v2/game-presentation-slide-02-small.webp",
+          "width": 1600,
+          "height": 900,
+          "sourceDocumentPage": 2,
+          "alt": {
+            "en": "The Maze of Lost Souls — About the game",
+            "ru": "The Maze of Lost Souls — Об игре"
+          },
+          "caption": {
+            "en": "Slide 2 — About the game",
+            "ru": "Слайд 2 — Об игре"
+          },
+          "kind": "slide",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/game-presentation-slide-03.webp",
+          "small": "v2/game-presentation-slide-03-small.webp",
+          "width": 1600,
+          "height": 900,
+          "sourceDocumentPage": 3,
+          "alt": {
+            "en": "The Maze of Lost Souls — Story",
+            "ru": "The Maze of Lost Souls — Предыстория"
+          },
+          "caption": {
+            "en": "Slide 3 — Story",
+            "ru": "Слайд 3 — Предыстория"
+          },
+          "kind": "slide",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/game-presentation-slide-04.webp",
+          "small": "v2/game-presentation-slide-04-small.webp",
+          "width": 1600,
+          "height": 900,
+          "sourceDocumentPage": 4,
+          "alt": {
+            "en": "The Maze of Lost Souls — Menu and interface",
+            "ru": "The Maze of Lost Souls — Меню и интерфейс"
+          },
+          "caption": {
+            "en": "Slide 4 — Menu and interface",
+            "ru": "Слайд 4 — Меню и интерфейс"
+          },
+          "kind": "slide",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/game-presentation-slide-05.webp",
+          "small": "v2/game-presentation-slide-05-small.webp",
+          "width": 1600,
+          "height": 900,
+          "sourceDocumentPage": 5,
+          "alt": {
+            "en": "The Maze of Lost Souls — Gameplay and outcomes",
+            "ru": "The Maze of Lost Souls — Игровой процесс и исходы"
+          },
+          "caption": {
+            "en": "Slide 5 — Gameplay and outcomes",
+            "ru": "Слайд 5 — Игровой процесс и исходы"
+          },
+          "kind": "slide",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/game-presentation-slide-06.webp",
+          "small": "v2/game-presentation-slide-06-small.webp",
+          "width": 1600,
+          "height": 900,
+          "sourceDocumentPage": 6,
+          "alt": {
+            "en": "The Maze of Lost Souls — Mechanics and animation",
+            "ru": "The Maze of Lost Souls — Механики и анимация"
+          },
+          "caption": {
+            "en": "Slide 6 — Mechanics and animation",
+            "ru": "Слайд 6 — Механики и анимация"
+          },
+          "kind": "slide",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/game-presentation-slide-07.webp",
+          "small": "v2/game-presentation-slide-07-small.webp",
+          "width": 1600,
+          "height": 900,
+          "sourceDocumentPage": 7,
+          "alt": {
+            "en": "The Maze of Lost Souls — Visual direction",
+            "ru": "The Maze of Lost Souls — Визуальное направление"
+          },
+          "caption": {
+            "en": "Slide 7 — Visual direction",
+            "ru": "Слайд 7 — Визуальное направление"
+          },
+          "kind": "slide",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/game-presentation-slide-08.webp",
+          "small": "v2/game-presentation-slide-08-small.webp",
+          "width": 1600,
+          "height": 900,
+          "sourceDocumentPage": 8,
+          "alt": {
+            "en": "The Maze of Lost Souls — Models and textures",
+            "ru": "The Maze of Lost Souls — Модели и текстуры"
+          },
+          "caption": {
+            "en": "Slide 8 — Models and textures",
+            "ru": "Слайд 8 — Модели и текстуры"
+          },
+          "kind": "slide",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/game-presentation-slide-09.webp",
+          "small": "v2/game-presentation-slide-09-small.webp",
+          "width": 1600,
+          "height": 900,
+          "sourceDocumentPage": 9,
+          "alt": {
+            "en": "The Maze of Lost Souls — Sound and music",
+            "ru": "The Maze of Lost Souls — Звук и музыка"
+          },
+          "caption": {
+            "en": "Slide 9 — Sound and music",
+            "ru": "Слайд 9 — Звук и музыка"
+          },
+          "kind": "slide",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/game-presentation-slide-10.webp",
+          "small": "v2/game-presentation-slide-10-small.webp",
+          "width": 1600,
+          "height": 900,
+          "sourceDocumentPage": 10,
+          "alt": {
+            "en": "The Maze of Lost Souls — Conclusion",
+            "ru": "The Maze of Lost Souls — Вывод"
+          },
+          "caption": {
+            "en": "Slide 10 — Conclusion",
+            "ru": "Слайд 10 — Вывод"
+          },
+          "kind": "slide",
+          "fit": "contain"
+        }
+      ],
+      "links": [
+        {
+          "href": "https://drive.google.com/file/d/1XrOmnmPxfIxCfK_u6nB06YHHqluJdBYi/view?usp=drive_link",
+          "label": {
+            "en": "Open original file",
+            "ru": "Открыть исходный материал"
+          }
+        }
+      ]
+    },
+    {
+      "id": "350309bba77f8082b530e469f2707529",
+      "sourceUrl": "https://app.notion.com/p/350309bba77f8082b530e469f2707529",
+      "title": {
+        "en": "What is engagement?",
+        "ru": "Что такое вовлечённость?"
+      },
+      "category": "Digital",
+      "tags": [
+        "2025",
+        "Figma",
+        "Presentation"
+      ],
+      "year": "2025",
+      "favorite": false,
+      "favoriteOrder": null,
+      "caseSlug": "engagement-presentation",
+      "anchor": "engagement-presentation",
+      "summary": {
+        "en": "A presentation created as an internship test assignment.",
+        "ru": "Презентация, созданная в рамках тестового задания для стажировки."
+      },
+      "images": [
+        {
+          "file": "v2/engagement-presentation-01.webp",
+          "small": "v2/engagement-presentation-01-small.webp",
+          "width": 1920,
+          "height": 1080,
+          "alt": {
+            "en": "What is engagement? — Project visual",
+            "ru": "Что такое вовлечённость? — Визуальный результат"
+          },
+          "caption": {
+            "en": "Project visual",
+            "ru": "Визуальный результат"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/engagement-presentation-slide-01.webp",
+          "small": "v2/engagement-presentation-slide-01-small.webp",
+          "width": 1600,
+          "height": 900,
+          "sourceDocumentPage": 1,
+          "alt": {
+            "en": "What is engagement? — Title slide",
+            "ru": "Что такое вовлечённость? — Титульный слайд"
+          },
+          "caption": {
+            "en": "Slide 1 — Title slide",
+            "ru": "Слайд 1 — Титульный слайд"
+          },
+          "kind": "slide",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/engagement-presentation-slide-02.webp",
+          "small": "v2/engagement-presentation-slide-02-small.webp",
+          "width": 1600,
+          "height": 900,
+          "sourceDocumentPage": 2,
+          "alt": {
+            "en": "What is engagement? — Metrics section",
+            "ru": "Что такое вовлечённость? — Раздел метрик"
+          },
+          "caption": {
+            "en": "Slide 2 — Metrics section",
+            "ru": "Слайд 2 — Раздел метрик"
+          },
+          "kind": "slide",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/engagement-presentation-slide-03.webp",
+          "small": "v2/engagement-presentation-slide-03-small.webp",
+          "width": 1600,
+          "height": 900,
+          "sourceDocumentPage": 3,
+          "alt": {
+            "en": "What is engagement? — Engagement definition",
+            "ru": "Что такое вовлечённость? — Определение вовлечённости"
+          },
+          "caption": {
+            "en": "Slide 3 — Engagement definition",
+            "ru": "Слайд 3 — Определение вовлечённости"
+          },
+          "kind": "slide",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/engagement-presentation-slide-04.webp",
+          "small": "v2/engagement-presentation-slide-04-small.webp",
+          "width": 1600,
+          "height": 900,
+          "sourceDocumentPage": 4,
+          "alt": {
+            "en": "What is engagement? — Engagement factors",
+            "ru": "Что такое вовлечённость? — Факторы вовлечённости"
+          },
+          "caption": {
+            "en": "Slide 4 — Engagement factors",
+            "ru": "Слайд 4 — Факторы вовлечённости"
+          },
+          "kind": "slide",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/engagement-presentation-slide-05.webp",
+          "small": "v2/engagement-presentation-slide-05-small.webp",
+          "width": 1600,
+          "height": 900,
+          "sourceDocumentPage": 5,
+          "alt": {
+            "en": "What is engagement? — Indicator layouts",
+            "ru": "Что такое вовлечённость? — Оформление показателей"
+          },
+          "caption": {
+            "en": "Slide 5 — Indicator layouts",
+            "ru": "Слайд 5 — Оформление показателей"
+          },
+          "kind": "slide",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/engagement-presentation-slide-06.webp",
+          "small": "v2/engagement-presentation-slide-06-small.webp",
+          "width": 1600,
+          "height": 900,
+          "sourceDocumentPage": 6,
+          "alt": {
+            "en": "What is engagement? — Statistical charts",
+            "ru": "Что такое вовлечённость? — Статистические диаграммы"
+          },
+          "caption": {
+            "en": "Slide 6 — Statistical charts",
+            "ru": "Слайд 6 — Статистические диаграммы"
+          },
+          "kind": "slide",
+          "fit": "contain"
+        }
+      ],
+      "links": [
+        {
+          "href": "https://drive.google.com/file/d/1lqaXk6HYu1tokNGNkCOdHGCte3JHhmE7/view?usp=drive_link",
+          "label": {
+            "en": "Open original file",
+            "ru": "Открыть исходный материал"
+          }
+        }
+      ]
+    },
+    {
+      "id": "350309bba77f80a09f06ec283b3dafac",
+      "sourceUrl": "https://app.notion.com/p/350309bba77f80a09f06ec283b3dafac",
+      "title": {
+        "en": "University communications",
+        "ru": "Коммуникации института"
+      },
+      "category": "Digital",
+      "tags": [
+        "2024",
+        "Figma",
+        "Social Media",
+        "Presentation"
+      ],
+      "year": "2024",
+      "favorite": false,
+      "favoriteOrder": null,
+      "caseSlug": "university-communications",
+      "anchor": "university-communications",
+      "summary": {
+        "en": "Social media layouts and presentations for university events and student life.",
+        "ru": "Макеты для социальных сетей и презентации о событиях института и студенческой жизни."
+      },
+      "images": [
+        {
+          "file": "v2/university-communications-01.webp",
+          "small": "v2/university-communications-01-small.webp",
+          "width": 2000,
+          "height": 2000,
+          "alt": {
+            "en": "University communications — Hackathon announcement",
+            "ru": "Коммуникации института — Анонс хакатона"
+          },
+          "caption": {
+            "en": "Hackathon announcement",
+            "ru": "Анонс хакатона"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/university-communications-02.webp",
+          "small": "v2/university-communications-02-small.webp",
+          "width": 2000,
+          "height": 2000,
+          "alt": {
+            "en": "University communications — Student council election",
+            "ru": "Коммуникации института — Выборы председателя"
+          },
+          "caption": {
+            "en": "Student council election",
+            "ru": "Выборы председателя"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/university-communications-03.webp",
+          "small": "v2/university-communications-03-small.webp",
+          "width": 2000,
+          "height": 2000,
+          "alt": {
+            "en": "University communications — Applicant community",
+            "ru": "Коммуникации института — Сообщество абитуриентов"
+          },
+          "caption": {
+            "en": "Applicant community",
+            "ru": "Сообщество абитуриентов"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/university-communications-04.webp",
+          "small": "v2/university-communications-04-small.webp",
+          "width": 2000,
+          "height": 2000,
+          "alt": {
+            "en": "University communications — Profile layout template",
+            "ru": "Коммуникации института — Шаблон представления участника"
+          },
+          "caption": {
+            "en": "Profile layout template",
+            "ru": "Шаблон представления участника"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/university-communications-05.webp",
+          "small": "v2/university-communications-05-small.webp",
+          "width": 2000,
+          "height": 2000,
+          "alt": {
+            "en": "University communications — R-Evolution conference",
+            "ru": "Коммуникации института — Конференция R-Evolution"
+          },
+          "caption": {
+            "en": "R-Evolution conference",
+            "ru": "Конференция R-Evolution"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/university-communications-06.webp",
+          "small": "v2/university-communications-06-small.webp",
+          "width": 2000,
+          "height": 1145,
+          "alt": {
+            "en": "University communications — KVN 2024",
+            "ru": "Коммуникации института — КВН 2024"
+          },
+          "caption": {
+            "en": "KVN 2024",
+            "ru": "КВН 2024"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "350309bba77f80248f6fdea5a9a91799",
+      "sourceUrl": "https://app.notion.com/p/350309bba77f80248f6fdea5a9a91799",
+      "title": {
+        "en": "Calligraphic logo",
+        "ru": "Каллиграфический логотип"
+      },
+      "category": "Digital",
+      "tags": [
+        "2025",
+        "Illustrator",
+        "Logo"
+      ],
+      "year": "2025",
+      "favorite": false,
+      "favoriteOrder": null,
+      "caseSlug": "calligraphy",
+      "anchor": "calligraphy",
+      "summary": {
+        "en": "A calligraphic logo study drawn in Illustrator.",
+        "ru": "Каллиграфический логотип, созданный в Illustrator."
+      },
+      "images": [
+        {
+          "file": "v2/calligraphy-01.webp",
+          "small": "v2/calligraphy-01-small.webp",
+          "width": 2000,
+          "height": 1414,
+          "alt": {
+            "en": "Calligraphic logo — Project visual",
+            "ru": "Каллиграфический логотип — Визуальный результат"
+          },
+          "caption": {
+            "en": "Project visual",
+            "ru": "Визуальный результат"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "350309bba77f806d8d65cbaf3d7594b2",
+      "sourceUrl": "https://app.notion.com/p/350309bba77f806d8d65cbaf3d7594b2",
+      "title": {
+        "en": "Audio Reactive White",
+        "ru": "Audio Reactive White"
+      },
+      "category": "Motion",
+      "tags": [
+        "2026",
+        "TouchDesigner",
+        "Visual"
+      ],
+      "year": "2026",
+      "favorite": false,
+      "favoriteOrder": null,
+      "caseSlug": "touchdesigner-lab",
+      "anchor": "audio-reactive-white",
+      "summary": {
+        "en": "An audio-reactive visual experiment in TouchDesigner.",
+        "ru": "Аудиореактивный визуальный эксперимент в TouchDesigner."
+      },
+      "images": [
+        {
+          "file": "v2/audio-reactive-white-01.webp",
+          "small": "v2/audio-reactive-white-01-small.webp",
+          "width": 1542,
+          "height": 866,
+          "alt": {
+            "en": "Audio Reactive White — Project visual",
+            "ru": "Audio Reactive White — Визуальный результат"
+          },
+          "caption": {
+            "en": "Project visual",
+            "ru": "Визуальный результат"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        }
+      ],
+      "links": [],
+      "video": {
+        "file": "v2/motion-350309bba77f806d8d65cbaf3d7594b2.mp4",
+        "poster": "v2/motion-350309bba77f806d8d65cbaf3d7594b2-poster.webp",
+        "duration": 154.18,
+        "width": 1280,
+        "height": 720,
+        "hasAudio": true,
+        "bytes": 9847857,
+        "preview": "v2/audio-reactive-white-preview.mp4"
+      }
+    },
+    {
+      "id": "350309bba77f803e9eb4f67c982e2db2",
+      "sourceUrl": "https://app.notion.com/p/350309bba77f803e9eb4f67c982e2db2",
+      "title": {
+        "en": "Audio Reactive Violet",
+        "ru": "Audio Reactive Violet"
+      },
+      "category": "Motion",
+      "tags": [
+        "2026",
+        "TouchDesigner",
+        "Visual"
+      ],
+      "year": "2026",
+      "favorite": false,
+      "favoriteOrder": null,
+      "caseSlug": "touchdesigner-lab",
+      "anchor": "audio-reactive-violet",
+      "summary": {
+        "en": "An audio-reactive visual experiment in TouchDesigner.",
+        "ru": "Аудиореактивный визуальный эксперимент в TouchDesigner."
+      },
+      "images": [
+        {
+          "file": "v2/audio-reactive-violet-01.webp",
+          "small": "v2/audio-reactive-violet-01-small.webp",
+          "width": 1288,
+          "height": 800,
+          "alt": {
+            "en": "Audio Reactive Violet — Project visual",
+            "ru": "Audio Reactive Violet — Визуальный результат"
+          },
+          "caption": {
+            "en": "Project visual",
+            "ru": "Визуальный результат"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        }
+      ],
+      "links": [],
+      "video": {
+        "file": "v2/motion-350309bba77f803e9eb4f67c982e2db2.mp4",
+        "poster": "v2/motion-350309bba77f803e9eb4f67c982e2db2-poster.webp",
+        "duration": 82.75,
+        "width": 1280,
+        "height": 720,
+        "hasAudio": true,
+        "bytes": 4511519,
+        "preview": "v2/audio-reactive-violet-preview.mp4"
+      }
+    },
+    {
+      "id": "350309bba77f80c4a084c56994640a2c",
+      "sourceUrl": "https://app.notion.com/p/350309bba77f80c4a084c56994640a2c",
+      "title": {
+        "en": "Audio Reactive Flowers",
+        "ru": "Audio Reactive Flowers"
+      },
+      "category": "Motion",
+      "tags": [
+        "2026",
+        "TouchDesigner",
+        "Visual"
+      ],
+      "year": "2026",
+      "favorite": true,
+      "favoriteOrder": 19,
+      "caseSlug": "touchdesigner-lab",
+      "anchor": "audio-reactive-flowers",
+      "summary": {
+        "en": "A TouchDesigner visual made with audio-reactive techniques.",
+        "ru": "Визуальная работа в TouchDesigner с использованием аудиореактивной технологии."
+      },
+      "images": [
+        {
+          "file": "v2/audio-reactive-flowers-01.webp",
+          "small": "v2/audio-reactive-flowers-01-small.webp",
+          "width": 1500,
+          "height": 810,
+          "alt": {
+            "en": "Audio Reactive Flowers — Project visual",
+            "ru": "Audio Reactive Flowers — Визуальный результат"
+          },
+          "caption": {
+            "en": "Project visual",
+            "ru": "Визуальный результат"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        }
+      ],
+      "links": [],
+      "video": {
+        "file": "v2/motion-350309bba77f80c4a084c56994640a2c.mp4",
+        "poster": "v2/motion-350309bba77f80c4a084c56994640a2c-poster.webp",
+        "duration": 32.03,
+        "width": 1280,
+        "height": 720,
+        "hasAudio": true,
+        "bytes": 3605508,
+        "preview": "v2/audio-reactive-flowers-preview.mp4"
+      }
+    },
+    {
+      "id": "3ae309bba77f8388890f81a148c2b891",
+      "sourceUrl": "https://app.notion.com/p/3ae309bba77f8388890f81a148c2b891",
+      "title": {
+        "en": "Particles Red",
+        "ru": "Particles Red"
+      },
+      "category": "Motion",
+      "tags": [
+        "2025",
+        "TouchDesigner",
+        "Visual"
+      ],
+      "year": "2025",
+      "favorite": true,
+      "favoriteOrder": 20,
+      "caseSlug": "touchdesigner-lab",
+      "anchor": "particles-red",
+      "summary": {
+        "en": "Particles, animated noise nodes and effects combined in TouchDesigner.",
+        "ru": "Частицы, анимированные нойз-ноды и эффекты, объединённые в TouchDesigner."
+      },
+      "images": [
+        {
+          "file": "v2/particles-red-01.webp",
+          "small": "v2/particles-red-01-small.webp",
+          "width": 1322,
+          "height": 893,
+          "alt": {
+            "en": "Particles Red — Project visual",
+            "ru": "Particles Red — Визуальный результат"
+          },
+          "caption": {
+            "en": "Project visual",
+            "ru": "Визуальный результат"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        }
+      ],
+      "links": [],
+      "video": {
+        "file": "v2/motion-3ae309bba77f8388890f81a148c2b891.mp4",
+        "poster": "v2/motion-3ae309bba77f8388890f81a148c2b891-poster.webp",
+        "duration": 12.75,
+        "width": 1280,
+        "height": 720,
+        "hasAudio": true,
+        "bytes": 3910555,
+        "preview": "v2/particles-red-preview.mp4"
+      }
+    },
+    {
+      "id": "350309bba77f80f1a160d53f03978e49",
+      "sourceUrl": "https://app.notion.com/p/350309bba77f80f1a160d53f03978e49",
+      "title": {
+        "en": "Particles Blue",
+        "ru": "Particles Blue"
+      },
+      "category": "Motion",
+      "tags": [
+        "2025",
+        "TouchDesigner",
+        "Visual"
+      ],
+      "year": "2025",
+      "favorite": false,
+      "favoriteOrder": null,
+      "caseSlug": "touchdesigner-lab",
+      "anchor": "particles-blue",
+      "summary": {
+        "en": "A particle-based visual study in TouchDesigner.",
+        "ru": "Визуальный эксперимент с частицами в TouchDesigner."
+      },
+      "images": [
+        {
+          "file": "v2/particles-blue-01.webp",
+          "small": "v2/particles-blue-01-small.webp",
+          "width": 1580,
+          "height": 869,
+          "alt": {
+            "en": "Particles Blue — Project visual",
+            "ru": "Particles Blue — Визуальный результат"
+          },
+          "caption": {
+            "en": "Project visual",
+            "ru": "Визуальный результат"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        }
+      ],
+      "links": [],
+      "video": {
+        "file": "v2/motion-350309bba77f80f1a160d53f03978e49.mp4",
+        "poster": "v2/motion-350309bba77f80f1a160d53f03978e49-poster.webp",
+        "duration": 9.43,
+        "width": 1280,
+        "height": 720,
+        "hasAudio": true,
+        "bytes": 3002650,
+        "preview": "v2/particles-blue-preview.mp4"
+      }
+    },
+    {
+      "id": "b0d309bba77f820aaeb301d15e04532e",
+      "sourceUrl": "https://app.notion.com/p/b0d309bba77f820aaeb301d15e04532e",
+      "title": {
+        "en": "Blob Tracking",
+        "ru": "Blob Tracking"
+      },
+      "category": "Motion",
+      "tags": [
+        "2026",
+        "TouchDesigner",
+        "Visual"
+      ],
+      "year": "2026",
+      "favorite": true,
+      "favoriteOrder": 21,
+      "caseSlug": "touchdesigner-lab",
+      "anchor": "blob-tracking",
+      "summary": {
+        "en": "A TouchDesigner study using blob tracking to detect and follow separate regions.",
+        "ru": "Эксперимент в TouchDesigner с blob tracking — обнаружением и отслеживанием отдельных областей."
+      },
+      "images": [
+        {
+          "file": "v2/blob-tracking-01.webp",
+          "small": "v2/blob-tracking-01-small.webp",
+          "width": 1847,
+          "height": 1010,
+          "alt": {
+            "en": "Blob Tracking — Project visual",
+            "ru": "Blob Tracking — Визуальный результат"
+          },
+          "caption": {
+            "en": "Project visual",
+            "ru": "Визуальный результат"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        }
+      ],
+      "links": [],
+      "video": {
+        "file": "v2/motion-b0d309bba77f820aaeb301d15e04532e.mp4",
+        "poster": "v2/motion-b0d309bba77f820aaeb301d15e04532e-poster.webp",
+        "duration": 9.47,
+        "width": 1280,
+        "height": 720,
+        "hasAudio": true,
+        "bytes": 3124685,
+        "preview": "v2/blob-tracking-preview.mp4"
+      }
+    },
+    {
+      "id": "350309bba77f809cae0fd3338151baae",
+      "sourceUrl": "https://app.notion.com/p/350309bba77f809cae0fd3338151baae",
+      "title": {
+        "en": "Colour grading",
+        "ru": "Цветокоррекция"
+      },
+      "category": "Motion",
+      "tags": [
+        "2023",
+        "Davinci Resolve",
+        "Video"
+      ],
+      "year": "2023",
+      "favorite": false,
+      "favoriteOrder": null,
+      "caseSlug": "color-grading",
+      "anchor": "color-grading",
+      "summary": {
+        "en": "A video colour grading study made in DaVinci Resolve.",
+        "ru": "Видеоработа по цветокоррекции в DaVinci Resolve."
+      },
+      "images": [
+        {
+          "file": "v2/color-grading-01.webp",
+          "small": "v2/color-grading-01-small.webp",
+          "width": 1888,
+          "height": 1064,
+          "alt": {
+            "en": "Colour grading — Project visual",
+            "ru": "Цветокоррекция — Визуальный результат"
+          },
+          "caption": {
+            "en": "Project visual",
+            "ru": "Визуальный результат"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        }
+      ],
+      "links": [],
+      "video": {
+        "file": "v2/motion-350309bba77f809cae0fd3338151baae.mp4",
+        "poster": "v2/motion-350309bba77f809cae0fd3338151baae-poster.webp",
+        "duration": 16.25,
+        "width": 1280,
+        "height": 720,
+        "hasAudio": true,
+        "bytes": 1754771,
+        "preview": "v2/color-grading-preview.mp4"
+      }
+    },
+    {
+      "id": "350309bba77f802db6a4c8040166baf0",
+      "sourceUrl": "https://app.notion.com/p/350309bba77f802db6a4c8040166baf0",
+      "title": {
+        "en": "Logo animation",
+        "ru": "Анимация логотипа"
+      },
+      "category": "Motion",
+      "tags": [
+        "2024",
+        "After Effects",
+        "Visual"
+      ],
+      "year": "2024",
+      "favorite": false,
+      "favoriteOrder": null,
+      "caseSlug": "logo-animation",
+      "anchor": "logo-animation",
+      "summary": {
+        "en": "A logo animation made in After Effects.",
+        "ru": "Анимация логотипа, созданная в After Effects."
+      },
+      "images": [
+        {
+          "file": "v2/logo-animation-01.webp",
+          "small": "v2/logo-animation-01-small.webp",
+          "width": 1434,
+          "height": 783,
+          "alt": {
+            "en": "Logo animation — Project visual",
+            "ru": "Анимация логотипа — Визуальный результат"
+          },
+          "caption": {
+            "en": "Project visual",
+            "ru": "Визуальный результат"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        }
+      ],
+      "links": [],
+      "video": {
+        "file": "v2/motion-350309bba77f802db6a4c8040166baf0.mp4",
+        "poster": "v2/motion-350309bba77f802db6a4c8040166baf0-poster.webp",
+        "duration": 10,
+        "width": 1280,
+        "height": 720,
+        "hasAudio": true,
+        "bytes": 818299,
+        "preview": "v2/logo-animation-preview.mp4"
+      }
+    },
+    {
+      "id": "350309bba77f8065bdc0d94b8b20b16e",
+      "sourceUrl": "https://app.notion.com/p/350309bba77f8065bdc0d94b8b20b16e",
+      "title": {
+        "en": "Fashion collection promo",
+        "ru": "Проморолик коллекции одежды"
+      },
+      "category": "Motion",
+      "tags": [
+        "2025",
+        "Adobe Premier",
+        "Video"
+      ],
+      "year": "2025",
+      "favorite": true,
+      "favoriteOrder": 11,
+      "caseSlug": "fashion-film",
+      "anchor": "fashion-film",
+      "summary": {
+        "en": "A promotional video for a clothing collection, edited in Premiere Pro.",
+        "ru": "Проморолик коллекции одежды, смонтированный в Premiere Pro."
+      },
+      "images": [
+        {
+          "file": "v2/fashion-film-01.webp",
+          "small": "v2/fashion-film-01-small.webp",
+          "width": 1570,
+          "height": 955,
+          "alt": {
+            "en": "Fashion collection promo — Project visual",
+            "ru": "Проморолик коллекции одежды — Визуальный результат"
+          },
+          "caption": {
+            "en": "Project visual",
+            "ru": "Визуальный результат"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        }
+      ],
+      "links": [],
+      "video": {
+        "file": "v2/motion-350309bba77f8065bdc0d94b8b20b16e.mp4",
+        "poster": "v2/motion-350309bba77f8065bdc0d94b8b20b16e-poster.webp",
+        "duration": 41.07,
+        "width": 1280,
+        "height": 720,
+        "hasAudio": true,
+        "bytes": 7487663,
+        "preview": "v2/fashion-film-preview.mp4"
+      }
+    },
+    {
+      "id": "350309bba77f80799f61f56354ef3181",
+      "sourceUrl": "https://app.notion.com/p/350309bba77f80799f61f56354ef3181",
+      "title": {
+        "en": "Urban photo studio",
+        "ru": "Фотостудия «Урбан»"
+      },
+      "category": "3D",
+      "tags": [
+        "2026",
+        "Blender",
+        "Interior"
+      ],
+      "year": "2026",
+      "favorite": true,
+      "favoriteOrder": 18,
+      "caseSlug": "urban-photo-studio",
+      "anchor": "urban-photo-studio",
+      "summary": {
+        "en": "A photo studio interior visualised in Blender.",
+        "ru": "Визуализация интерьера фотостудии в Blender."
+      },
+      "images": [
+        {
+          "file": "v2/urban-photo-studio-01.webp",
+          "small": "v2/urban-photo-studio-01-small.webp",
+          "width": 1920,
+          "height": 1080,
+          "alt": {
+            "en": "Urban photo studio — Interior render 1",
+            "ru": "Фотостудия «Урбан» — Визуализация интерьера 1"
+          },
+          "caption": {
+            "en": "Interior render 1",
+            "ru": "Визуализация интерьера 1"
+          },
+          "kind": "render",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/urban-photo-studio-02.webp",
+          "small": "v2/urban-photo-studio-02-small.webp",
+          "width": 1920,
+          "height": 1080,
+          "alt": {
+            "en": "Urban photo studio — Interior render 2",
+            "ru": "Фотостудия «Урбан» — Визуализация интерьера 2"
+          },
+          "caption": {
+            "en": "Interior render 2",
+            "ru": "Визуализация интерьера 2"
+          },
+          "kind": "render",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/urban-photo-studio-03.webp",
+          "small": "v2/urban-photo-studio-03-small.webp",
+          "width": 1920,
+          "height": 1080,
+          "alt": {
+            "en": "Urban photo studio — Interior render 3",
+            "ru": "Фотостудия «Урбан» — Визуализация интерьера 3"
+          },
+          "caption": {
+            "en": "Interior render 3",
+            "ru": "Визуализация интерьера 3"
+          },
+          "kind": "render",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/urban-photo-studio-04.webp",
+          "small": "v2/urban-photo-studio-04-small.webp",
+          "width": 1920,
+          "height": 1080,
+          "alt": {
+            "en": "Urban photo studio — Interior render 4",
+            "ru": "Фотостудия «Урбан» — Визуализация интерьера 4"
+          },
+          "caption": {
+            "en": "Interior render 4",
+            "ru": "Визуализация интерьера 4"
+          },
+          "kind": "render",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/urban-photo-studio-05.webp",
+          "small": "v2/urban-photo-studio-05-small.webp",
+          "width": 1920,
+          "height": 1080,
+          "alt": {
+            "en": "Urban photo studio — Interior render 5",
+            "ru": "Фотостудия «Урбан» — Визуализация интерьера 5"
+          },
+          "caption": {
+            "en": "Interior render 5",
+            "ru": "Визуализация интерьера 5"
+          },
+          "kind": "render",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/urban-photo-studio-06.webp",
+          "small": "v2/urban-photo-studio-06-small.webp",
+          "width": 1920,
+          "height": 1080,
+          "alt": {
+            "en": "Urban photo studio — Interior render 6",
+            "ru": "Фотостудия «Урбан» — Визуализация интерьера 6"
+          },
+          "caption": {
+            "en": "Interior render 6",
+            "ru": "Визуализация интерьера 6"
+          },
+          "kind": "render",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/urban-photo-studio-07.webp",
+          "small": "v2/urban-photo-studio-07-small.webp",
+          "width": 1920,
+          "height": 1080,
+          "alt": {
+            "en": "Urban photo studio — Interior render 7",
+            "ru": "Фотостудия «Урбан» — Визуализация интерьера 7"
+          },
+          "caption": {
+            "en": "Interior render 7",
+            "ru": "Визуализация интерьера 7"
+          },
+          "kind": "render",
+          "fit": "contain"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "df2309bba77f834c9b67011ea556963f",
+      "sourceUrl": "https://app.notion.com/p/df2309bba77f834c9b67011ea556963f",
+      "title": {
+        "en": "Light modern bathroom",
+        "ru": "Ванная комната «Светлый модерн»"
+      },
+      "category": "3D",
+      "tags": [
+        "2025",
+        "Blender",
+        "Interior"
+      ],
+      "year": "2025",
+      "favorite": false,
+      "favoriteOrder": null,
+      "caseSlug": "light-modern-bathroom",
+      "anchor": "light-modern-bathroom",
+      "summary": {
+        "en": "A light modern bathroom interior study in Blender.",
+        "ru": "Визуализация интерьера светлой современной ванной комнаты в Blender."
+      },
+      "images": [
+        {
+          "file": "v2/light-modern-bathroom-01.webp",
+          "small": "v2/light-modern-bathroom-01-small.webp",
+          "width": 1920,
+          "height": 1080,
+          "alt": {
+            "en": "Light modern bathroom — Project visual",
+            "ru": "Ванная комната «Светлый модерн» — Визуальный результат"
+          },
+          "caption": {
+            "en": "Project visual",
+            "ru": "Визуальный результат"
+          },
+          "kind": "render",
+          "fit": "contain"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "350309bba77f8082af6fcc0ee4d85e98",
+      "sourceUrl": "https://app.notion.com/p/350309bba77f8082af6fcc0ee4d85e98",
+      "title": {
+        "en": "Spool",
+        "ru": "Катушка"
+      },
+      "category": "3D",
+      "tags": [
+        "2025",
+        "Blender",
+        "Model"
+      ],
+      "year": "2025",
+      "favorite": false,
+      "favoriteOrder": null,
+      "caseSlug": "spool",
+      "anchor": "spool",
+      "summary": {
+        "en": "A 3D object modelling study in Blender.",
+        "ru": "Работа по трёхмерному моделированию объекта в Blender."
+      },
+      "images": [
+        {
+          "file": "v2/spool-01.webp",
+          "small": "v2/spool-01-small.webp",
+          "width": 1920,
+          "height": 1080,
+          "alt": {
+            "en": "Spool — Project visual",
+            "ru": "Катушка — Визуальный результат"
+          },
+          "caption": {
+            "en": "Project visual",
+            "ru": "Визуальный результат"
+          },
+          "kind": "render",
+          "fit": "contain"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "350309bba77f807db568f7a0b9440bcb",
+      "sourceUrl": "https://app.notion.com/p/350309bba77f807db568f7a0b9440bcb",
+      "title": {
+        "en": "Movie camera",
+        "ru": "Кинокамера"
+      },
+      "category": "3D",
+      "tags": [
+        "2024",
+        "Blender",
+        "Model"
+      ],
+      "year": "2024",
+      "favorite": false,
+      "favoriteOrder": null,
+      "caseSlug": "movie-camera",
+      "anchor": "movie-camera",
+      "summary": {
+        "en": "A movie camera model made in Blender.",
+        "ru": "Модель кинокамеры, созданная в Blender."
+      },
+      "images": [
+        {
+          "file": "v2/movie-camera-01.webp",
+          "small": "v2/movie-camera-01-small.webp",
+          "width": 1920,
+          "height": 1080,
+          "alt": {
+            "en": "Movie camera — Project visual",
+            "ru": "Кинокамера — Визуальный результат"
+          },
+          "caption": {
+            "en": "Project visual",
+            "ru": "Визуальный результат"
+          },
+          "kind": "render",
+          "fit": "contain"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "368309bba77f8018ba87f45dc7e3865a",
+      "sourceUrl": "https://app.notion.com/p/368309bba77f8018ba87f45dc7e3865a",
+      "title": {
+        "en": "Koty sports club — merchandise",
+        "ru": "Спортивный клуб «Коты» — мерч"
+      },
+      "category": "Printing",
+      "tags": [
+        "2026",
+        "Photoshop",
+        "Mockup"
+      ],
+      "year": "2026",
+      "favorite": true,
+      "favoriteOrder": 14,
+      "caseSlug": "sports-club",
+      "anchor": "sports-club-merch",
+      "summary": {
+        "en": "An existing children's sports club identity adapted to merchandise and souvenirs.",
+        "ru": "Адаптация существующей айдентики детского спортивного клуба для мерча и сувениров."
+      },
+      "images": [
+        {
+          "file": "v2/sports-club-merch-01.webp",
+          "small": "v2/sports-club-merch-01-small.webp",
+          "width": 2000,
+          "height": 1333,
+          "alt": {
+            "en": "Koty sports club — merchandise — Pennant mockup",
+            "ru": "Спортивный клуб «Коты» — мерч — Мокап вымпела"
+          },
+          "caption": {
+            "en": "Pennant mockup",
+            "ru": "Мокап вымпела"
+          },
+          "kind": "mockup",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/sports-club-merch-02.webp",
+          "small": "v2/sports-club-merch-02-small.webp",
+          "width": 2000,
+          "height": 1500,
+          "alt": {
+            "en": "Koty sports club — merchandise — Umbrella mockup",
+            "ru": "Спортивный клуб «Коты» — мерч — Мокап зонта"
+          },
+          "caption": {
+            "en": "Umbrella mockup",
+            "ru": "Мокап зонта"
+          },
+          "kind": "mockup",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/sports-club-merch-03.webp",
+          "small": "v2/sports-club-merch-03-small.webp",
+          "width": 2000,
+          "height": 1500,
+          "alt": {
+            "en": "Koty sports club — merchandise — Mug mockup",
+            "ru": "Спортивный клуб «Коты» — мерч — Мокап кружки"
+          },
+          "caption": {
+            "en": "Mug mockup",
+            "ru": "Мокап кружки"
+          },
+          "kind": "mockup",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/sports-club-merch-04.webp",
+          "small": "v2/sports-club-merch-04-small.webp",
+          "width": 2000,
+          "height": 1333,
+          "alt": {
+            "en": "Koty sports club — merchandise — Tote bag mockup",
+            "ru": "Спортивный клуб «Коты» — мерч — Мокап шопера"
+          },
+          "caption": {
+            "en": "Tote bag mockup",
+            "ru": "Мокап шопера"
+          },
+          "kind": "mockup",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/sports-club-merch-05.webp",
+          "small": "v2/sports-club-merch-05-small.webp",
+          "width": 2000,
+          "height": 1333,
+          "alt": {
+            "en": "Koty sports club — merchandise — Tote bag mockup",
+            "ru": "Спортивный клуб «Коты» — мерч — Мокап шопера"
+          },
+          "caption": {
+            "en": "Tote bag mockup",
+            "ru": "Мокап шопера"
+          },
+          "kind": "mockup",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/sports-club-merch-06.webp",
+          "small": "v2/sports-club-merch-06-small.webp",
+          "width": 2000,
+          "height": 2000,
+          "alt": {
+            "en": "Koty sports club — merchandise — Card holder mockup",
+            "ru": "Спортивный клуб «Коты» — мерч — Мокап кардхолдера"
+          },
+          "caption": {
+            "en": "Card holder mockup",
+            "ru": "Мокап кардхолдера"
+          },
+          "kind": "mockup",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/sports-club-merch-07.webp",
+          "small": "v2/sports-club-merch-07-small.webp",
+          "width": 2000,
+          "height": 1600,
+          "alt": {
+            "en": "Koty sports club — merchandise — Mug mockup",
+            "ru": "Спортивный клуб «Коты» — мерч — Мокап кружки"
+          },
+          "caption": {
+            "en": "Mug mockup",
+            "ru": "Мокап кружки"
+          },
+          "kind": "mockup",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/sports-club-merch-08.webp",
+          "small": "v2/sports-club-merch-08-small.webp",
+          "width": 2000,
+          "height": 2857,
+          "alt": {
+            "en": "Koty sports club — merchandise — Bottle mockup",
+            "ru": "Спортивный клуб «Коты» — мерч — Мокап бутылки"
+          },
+          "caption": {
+            "en": "Bottle mockup",
+            "ru": "Мокап бутылки"
+          },
+          "kind": "mockup",
+          "fit": "contain"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "368309bba77f801bbdd6cdc7b9d0ec48",
+      "sourceUrl": "https://app.notion.com/p/368309bba77f801bbdd6cdc7b9d0ec48",
+      "title": {
+        "en": "Koty sports club — roll-up & banner",
+        "ru": "Спортивный клуб «Коты» — роллап и баннер"
+      },
+      "category": "Printing",
+      "tags": [
+        "2026",
+        "Photoshop",
+        "Mockup"
+      ],
+      "year": "2026",
+      "favorite": true,
+      "favoriteOrder": 13,
+      "caseSlug": "sports-club",
+      "anchor": "sports-club-displays",
+      "summary": {
+        "en": "An existing club identity adapted to an 85 × 200 cm roll-up and a 300 × 200 cm banner.",
+        "ru": "Адаптация существующей айдентики для роллапа 85 × 200 см и баннера 300 × 200 см."
+      },
+      "images": [
+        {
+          "file": "v2/sports-club-displays-01.webp",
+          "small": "v2/sports-club-displays-01-small.webp",
+          "width": 2000,
+          "height": 1500,
+          "alt": {
+            "en": "Koty sports club — roll-up & banner — Roll-up display",
+            "ru": "Спортивный клуб «Коты» — роллап и баннер — Роллап"
+          },
+          "caption": {
+            "en": "Roll-up display",
+            "ru": "Роллап"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/sports-club-displays-02.webp",
+          "small": "v2/sports-club-displays-02-small.webp",
+          "width": 2000,
+          "height": 1333,
+          "alt": {
+            "en": "Koty sports club — roll-up & banner — Banner application",
+            "ru": "Спортивный клуб «Коты» — роллап и баннер — Баннер"
+          },
+          "caption": {
+            "en": "Banner application",
+            "ru": "Баннер"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/sports-club-displays-03.webp",
+          "small": "v2/sports-club-displays-03-small.webp",
+          "width": 2000,
+          "height": 4896,
+          "alt": {
+            "en": "Koty sports club — roll-up & banner — Roll-up display",
+            "ru": "Спортивный клуб «Коты» — роллап и баннер — Роллап"
+          },
+          "caption": {
+            "en": "Roll-up display",
+            "ru": "Роллап"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/sports-club-displays-04.webp",
+          "small": "v2/sports-club-displays-04-small.webp",
+          "width": 2000,
+          "height": 1338,
+          "alt": {
+            "en": "Koty sports club — roll-up & banner — Banner application",
+            "ru": "Спортивный клуб «Коты» — роллап и баннер — Баннер"
+          },
+          "caption": {
+            "en": "Banner application",
+            "ru": "Баннер"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "350309bba77f8090944fefc6501299c6",
+      "sourceUrl": "https://app.notion.com/p/350309bba77f8090944fefc6501299c6",
+      "title": {
+        "en": "DA — business card",
+        "ru": "DA — визитка"
+      },
+      "category": "Printing",
+      "tags": [
+        "2025",
+        "Photoshop",
+        "Mockup"
+      ],
+      "year": "2025",
+      "favorite": false,
+      "favoriteOrder": null,
+      "caseSlug": "da-business-card",
+      "anchor": "da-business-card",
+      "summary": {
+        "en": "A business card design shown as artwork and a mockup.",
+        "ru": "Дизайн визитки, представленный макетами сторон и мокапом."
+      },
+      "images": [
+        {
+          "file": "v2/da-business-card-01.webp",
+          "small": "v2/da-business-card-01-small.webp",
+          "width": 2000,
+          "height": 1333,
+          "alt": {
+            "en": "DA — business card — Business card — mockup",
+            "ru": "DA — визитка — Визитка — мокап"
+          },
+          "caption": {
+            "en": "Business card — mockup",
+            "ru": "Визитка — мокап"
+          },
+          "kind": "mockup",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/da-business-card-02.webp",
+          "small": "v2/da-business-card-02-small.webp",
+          "width": 2000,
+          "height": 1111,
+          "alt": {
+            "en": "DA — business card — Business card",
+            "ru": "DA — визитка — Визитка"
+          },
+          "caption": {
+            "en": "Business card",
+            "ru": "Визитка"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/da-business-card-03.webp",
+          "small": "v2/da-business-card-03-small.webp",
+          "width": 2000,
+          "height": 1111,
+          "alt": {
+            "en": "DA — business card — Business card",
+            "ru": "DA — визитка — Визитка"
+          },
+          "caption": {
+            "en": "Business card",
+            "ru": "Визитка"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "406309bba77f809089ace350c4936966",
+      "sourceUrl": "https://app.notion.com/p/406309bba77f809089ace350c4936966",
+      "title": {
+        "en": "Metalcore concert poster",
+        "ru": "Постер металкор-концерта"
+      },
+      "category": "Printing",
+      "tags": [
+        "2026",
+        "Photoshop",
+        "Mockup",
+        "Poster"
+      ],
+      "year": "2026",
+      "favorite": true,
+      "favoriteOrder": 3,
+      "caseSlug": "metalcore-poster",
+      "anchor": "metalcore-poster",
+      "summary": {
+        "en": "Concert poster artwork using contrast and the visual energy of the metal scene.",
+        "ru": "Концертный постер на основе контраста и визуальной энергии метал-сцены."
+      },
+      "images": [
+        {
+          "file": "v2/metalcore-poster-01.webp",
+          "small": "v2/metalcore-poster-01-small.webp",
+          "width": 1672,
+          "height": 941,
+          "alt": {
+            "en": "Metalcore concert poster — Poster artwork",
+            "ru": "Постер металкор-концерта — Постер"
+          },
+          "caption": {
+            "en": "Poster artwork",
+            "ru": "Постер"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/metalcore-poster-02.webp",
+          "small": "v2/metalcore-poster-02-small.webp",
+          "width": 1080,
+          "height": 1920,
+          "alt": {
+            "en": "Metalcore concert poster — Poster artwork",
+            "ru": "Постер металкор-концерта — Постер"
+          },
+          "caption": {
+            "en": "Poster artwork",
+            "ru": "Постер"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "406309bba77f8069a899f360fb3a48a9",
+      "sourceUrl": "https://app.notion.com/p/406309bba77f8069a899f360fb3a48a9",
+      "title": {
+        "en": "Vespera — Black Reverie",
+        "ru": "Vespera — Black Reverie"
+      },
+      "category": "Motion",
+      "tags": [
+        "2026",
+        "After Effects",
+        "Visual",
+        "Branding",
+        "AI"
+      ],
+      "year": "2026",
+      "favorite": true,
+      "favoriteOrder": 10,
+      "caseSlug": "vespera",
+      "anchor": "vespera",
+      "summary": {
+        "en": "A cinematic film for a fictional perfume brand, combining AI visuals and motion design.",
+        "ru": "Кинематографичный ролик вымышленного парфюмерного бренда: AI-визуалы и моушн-дизайн."
+      },
+      "images": [
+        {
+          "file": "v2/vespera-01.webp",
+          "small": "v2/vespera-01-small.webp",
+          "width": 1672,
+          "height": 941,
+          "alt": {
+            "en": "Vespera — Black Reverie — Project visual",
+            "ru": "Vespera — Black Reverie — Визуальный результат"
+          },
+          "caption": {
+            "en": "Project visual",
+            "ru": "Визуальный результат"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        }
+      ],
+      "links": [],
+      "video": {
+        "file": "v2/motion-406309bba77f8069a899f360fb3a48a9.mp4",
+        "poster": "v2/motion-406309bba77f8069a899f360fb3a48a9-poster.webp",
+        "duration": 46,
+        "width": 1280,
+        "height": 720,
+        "hasAudio": true,
+        "bytes": 8019410,
+        "preview": "v2/vespera-preview.mp4"
+      }
+    }
+  ],
+  "cases": [
+    {
+      "slug": "taxi-monitoring",
+      "recordIds": [
+        "3d2309bba77f809a97eac59081372314"
+      ],
+      "title": {
+        "en": "Autonomous taxi monitoring",
+        "ru": "Мониторинг беспилотного такси"
+      },
+      "year": "2026",
+      "categories": [
+        "UX/UI"
+      ],
+      "summary": {
+        "en": "A desktop control room for seeing the fleet, spotting critical issues and deciding what needs attention.",
+        "ru": "Рабочее место инженера: видеть состояние автопарка, замечать критические сбои и определять, что требует внимания."
+      },
+      "coverRecordId": "3d2309bba77f809a97eac59081372314",
+      "decisions": [
+        {
+          "title": {
+            "en": "Keep the map and incidents together",
+            "ru": "Карта и инциденты — в одном поле зрения"
+          },
+          "text": {
+            "en": "The fleet map sits beside an attention panel, so location and incident priority can be read in the same view. A critical alert is given a distinct red state.",
+            "ru": "Карта автопарка расположена рядом с панелью внимания: местоположение машины и приоритет проблемы можно оценить одновременно. Для критического сбоя предусмотрено отдельное красное состояние."
+          }
+        },
+        {
+          "title": {
+            "en": "Use consistent status patterns",
+            "ru": "Единый язык статусов"
+          },
+          "text": {
+            "en": "Vehicle states, incident cards and navigation use recurring visual patterns. The interface was designed to scale through components and shared interaction patterns.",
+            "ru": "Состояния автомобилей, карточки инцидентов и навигация используют повторяющиеся визуальные приёмы. Компоненты и общие паттерны взаимодействия позволяют развивать интерфейс последовательно."
+          }
+        }
+      ],
+      "format": {
+        "en": "Internship test assignment · Desktop prototype",
+        "ru": "Тестовое задание на стажировку · Десктопный прототип"
+      },
+      "role": {
+        "en": "Interface design",
+        "ru": "Дизайн интерфейса"
+      },
+      "context": {
+        "en": "Designed as a T-Bank internship test assignment. The brief imagined an autonomous taxi fleet whose monitoring engineers need to track vehicles, identify problems and act quickly.",
+        "ru": "Тестовое задание на стажировку в Т-Банке. По условию инженеры следят за парком беспилотных такси: отслеживают автомобили, выявляют неполадки и оперативно на них реагируют."
+      },
+      "task": {
+        "en": "Make the fleet's condition and the most urgent incidents clear in one desktop view.",
+        "ru": "Показать состояние автопарка и самые срочные инциденты на одном экране."
+      },
+      "scope": {
+        "en": "Desktop prototype for an internship test brief. The focus is fleet status, incident priority and a scalable component system.",
+        "ru": "Десктопный прототип по тестовому заданию. В центре внимания — состояние машин, приоритет инцидентов и масштабируемая система компонентов."
+      },
+      "outcome": {
+        "en": "Delivered a desktop interface concept focused on fleet status and priority problems.",
+        "ru": "Разработана концепция десктопного интерфейса с акцентом на состояние автопарка и приоритетные проблемы."
+      }
+    },
+    {
+      "slug": "prolitkult",
+      "recordIds": [
+        "6f5309bba77f831ca5a0815886749baa"
+      ],
+      "title": {
+        "en": "Prolitkult",
+        "ru": "Пролиткульт"
+      },
+      "year": "2024",
+      "categories": [
+        "UX/UI"
+      ],
+      "summary": {
+        "en": "A literary journal website shaped around the character of the publication.",
+        "ru": "Сайт литературного журнала, в котором визуальный язык продолжает характер издания."
+      },
+      "coverRecordId": "6f5309bba77f831ca5a0815886749baa",
+      "decisions": [
+        {
+          "title": {
+            "en": "Let typography set the character",
+            "ru": "Характер через типографику"
+          },
+          "text": {
+            "en": "A pronounced editorial masthead, restrained colours and fine dividing lines give the journal a distinct reading environment.",
+            "ru": "Выразительное название издания, сдержанная палитра и тонкие разделители формируют особую среду для чтения."
+          }
+        },
+        {
+          "title": {
+            "en": "Build a shared visual vocabulary",
+            "ru": "Общий визуальный язык"
+          },
+          "text": {
+            "en": "Figma components were used to keep interface elements consistent and make the design easier to work with across the project.",
+            "ru": "Компоненты в Figma помогли сохранить единообразие элементов интерфейса и упростить совместную работу над проектом."
+          }
+        }
+      ],
+      "format": {
+        "en": "Team hackathon · Website redesign prototype",
+        "ru": "Командный хакатон · Прототип редизайна сайта"
+      },
+      "role": {
+        "en": "Typography, composition and visual system",
+        "ru": "Типографика, композиция и визуальная система"
+      },
+      "context": {
+        "en": "A team redesign of the Prolitkult literary journal website, created during the Learning through Service hackathon.",
+        "ru": "Командный редизайн сайта литературного журнала «Пролиткульт» на хакатоне «Обучение служением»."
+      },
+      "task": {
+        "en": "Build a coherent visual direction that gives the writing and the journal's identity room to lead.",
+        "ru": "Создать цельное визуальное направление, в котором тексты и характер журнала выходят на первый план."
+      },
+      "scope": {
+        "en": "A team hackathon project. My part covered typography, composition and the visual system; the outcome is presented as a redesign prototype.",
+        "ru": "Командный проект хакатона. Я отвечала за типографику, композицию и визуальную систему. Здесь представлен прототип редизайна."
+      },
+      "outcome": {
+        "en": "Our team placed first in the hackathon's Web Development track. My contribution was the typography, composition and visual system.",
+        "ru": "Наша команда заняла первое место в треке «Разработка сайта». Мой вклад — типографика, композиция и визуальная система."
+      }
+    },
+    {
+      "slug": "atletour",
+      "recordIds": [
+        "739309bba77f832390c081b46c5c3125"
+      ],
+      "title": {
+        "en": "Atletour",
+        "ru": "Атлетур"
+      },
+      "year": "2024",
+      "categories": [
+        "UX/UI"
+      ],
+      "summary": {
+        "en": "A sports travel landing page, from its visual direction to responsive layouts and code.",
+        "ru": "Лендинг спортивного турагентства: от визуального направления до адаптивных макетов и вёрстки."
+      },
+      "coverRecordId": "739309bba77f832390c081b46c5c3125",
+      "decisions": [
+        {
+          "title": {
+            "en": "Build the page around the trip",
+            "ru": "Построить страницу вокруг путешествия"
+          },
+          "text": {
+            "en": "A landscape-led opening and a prominent trip search establish the subject immediately. Composition, typography and hierarchy organise the service offering.",
+            "ru": "Пейзаж на первом экране и заметный поиск тура сразу обозначают тему сайта. Композиция, типографика и иерархия помогают организовать предложение агентства."
+          }
+        },
+        {
+          "title": {
+            "en": "Carry one system across sizes",
+            "ru": "Одна система для разных экранов"
+          },
+          "text": {
+            "en": "Figma components, a UI kit and guidelines keep interface elements consistent. Responsive layouts and an HTML/CSS/JavaScript implementation carry the design beyond the desktop composition.",
+            "ru": "Компоненты Figma, UI-кит и гайдлайн сохраняют единообразие интерфейса. Адаптивные макеты и вёрстка на HTML, CSS и JavaScript продолжают дизайн за пределами десктопного экрана."
+          }
+        }
+      ],
+      "format": {
+        "en": "Course project · Responsive landing page",
+        "ru": "Курсовой проект · Адаптивный лендинг"
+      },
+      "role": {
+        "en": "Visual concept, UI design and frontend implementation",
+        "ru": "Визуальная концепция, UI-дизайн и вёрстка"
+      },
+      "context": {
+        "en": "A course project for a sports travel agency landing page.",
+        "ru": "Курсовой проект лендинга для спортивного турагентства."
+      },
+      "task": {
+        "en": "Structure the agency's services with a clear visual hierarchy, then carry the interface across screen sizes.",
+        "ru": "Выстроить понятную визуальную иерархию услуг агентства и адаптировать интерфейс к разным экранам."
+      },
+      "scope": {
+        "en": "Academic landing page project spanning responsive design, a Figma UI kit, guidelines and an HTML/CSS/JavaScript implementation.",
+        "ru": "Учебный лендинг: адаптивный дизайн, UI-кит в Figma, гайдлайн и реализация на HTML, CSS и JavaScript."
+      },
+      "outcome": {
+        "en": "Delivered responsive landing page layouts, a UI kit, guidelines and a frontend implementation.",
+        "ru": "Подготовлены адаптивные макеты лендинга, UI-кит, гайдлайн и вёрстка."
+      }
+    },
+    {
+      "slug": "subscription-form",
+      "recordIds": [
+        "350309bba77f80178a29cddcecc175f2"
+      ],
+      "title": {
+        "en": "Subscription form",
+        "ru": "Форма подписки"
+      },
+      "year": "2025",
+      "categories": [
+        "UX/UI"
+      ],
+      "summary": {
+        "en": "A subscription form interface created as an internship test assignment.",
+        "ru": "Интерфейс формы подписки, созданный в рамках тестового задания для стажировки."
+      },
+      "coverRecordId": "350309bba77f80178a29cddcecc175f2",
+      "decisions": [],
+      "format": {
+        "en": "Internship test assignment",
+        "ru": "Тестовое задание для стажировки"
+      },
+      "role": {
+        "en": "Interface design",
+        "ru": "Дизайн интерфейса"
+      },
+      "context": {
+        "en": "A subscription form interface created as an internship test assignment.",
+        "ru": "Интерфейс формы подписки, созданный в рамках тестового задания для стажировки."
+      }
+    },
+    {
+      "slug": "echowave",
+      "recordIds": [
+        "350309bba77f80229b17d2509926c231",
+        "834309bba77f82ab8356815da7ef217c",
+        "350309bba77f8007a912c63ff5d89d7b",
+        "aa5309bba77f8372bc5901658c123da6",
+        "350309bba77f809496f8eab5391361de"
+      ],
+      "title": {
+        "en": "EchoWave",
+        "ru": "EchoWave"
+      },
+      "year": "2026",
+      "categories": [
+        "Printing",
+        "Digital"
+      ],
+      "summary": {
+        "en": "A music label identity built around music as an artistic statement.",
+        "ru": "Айдентика музыкального лейбла, в основе которой — музыка как художественное высказывание."
+      },
+      "coverRecordId": "350309bba77f80229b17d2509926c231",
+      "decisions": [
+        {
+          "title": {
+            "en": "Translate sound into a mark",
+            "ru": "Перевести звук в знак"
+          },
+          "text": {
+            "en": "The logo's waveform suggests sound and continuous movement. The lettering and mark connect the identity to the idea of emotional resonance.",
+            "ru": "Звуковая волна в логотипе передаёт идею звучания и непрерывного движения. Шрифтовая часть и знак связывают айдентику с эмоциональным откликом на музыку."
+          }
+        },
+        {
+          "title": {
+            "en": "Keep the atmosphere consistent",
+            "ru": "Сохранить общую атмосферу"
+          },
+          "text": {
+            "en": "Graphite and violet, contrasting typography and abstract graphics create a shared visual language across the identity.",
+            "ru": "Графитовый и фиолетовый, контрастная типографика и абстрактная графика создают единый визуальный язык."
+          }
+        },
+        {
+          "title": {
+            "en": "Take the system beyond the logo",
+            "ru": "Выйти за пределы логотипа"
+          },
+          "text": {
+            "en": "The identity is applied to totes, T-shirts, wristbands, business cards, a billboard and a poster, testing the same language across different scales and surfaces.",
+            "ru": "Айдентика перенесена на шоперы, футболки, браслеты, визитки, билборд и плакат. Так одна система проверяется на разных масштабах и поверхностях."
+          }
+        }
+      ],
+      "format": {
+        "en": "Course project · Music label concept",
+        "ru": "Курсовой проект · Концепция музыкального лейбла"
+      },
+      "role": {
+        "en": "Visual identity and applications",
+        "ru": "Визуальная айдентика и её применение"
+      },
+      "context": {
+        "en": "An academic visual identity project for EchoWave, an art music label concept. The direction treats music as a complete artistic statement rather than a stream of algorithmic content.",
+        "ru": "Учебный проект визуальной айдентики для концептуального арт-лейбла EchoWave. Музыка здесь рассматривается как цельное художественное высказывание, а не поток алгоритмического контента."
+      },
+      "task": {
+        "en": "Create an identity that can move from a logo to printed materials, merchandise and outdoor advertising.",
+        "ru": "Создать айдентику, которая работает в логотипе, печатных материалах, мерче и наружной рекламе."
+      },
+      "scope": {
+        "en": "Academic brand concept, developed across identity artwork, print applications and merchandise mockups.",
+        "ru": "Учебная концепция бренда: от визуальной системы до печатных носителей и мокапов мерча."
+      },
+      "outcome": {
+        "en": "A connected identity system with a logo, palette, typography and a set of print and merchandise mockups.",
+        "ru": "Цельная система айдентики: логотип, палитра, типографика, печатные носители и мокапы мерча."
+      }
+    },
+    {
+      "slug": "saint-petersburg",
+      "recordIds": [
+        "350309bba77f807b80a8c17dc1587993",
+        "350309bba77f800baec9f372df782cc8",
+        "350309bba77f806cb5a5d8f0c785aba7",
+        "350309bba77f8079acd4e9d0976b762b"
+      ],
+      "title": {
+        "en": "Saint Petersburg",
+        "ru": "Санкт-Петербург"
+      },
+      "year": "2026",
+      "categories": [
+        "Printing",
+        "Digital"
+      ],
+      "summary": {
+        "en": "Art, water and light — a tourism identity shaped by the city.",
+        "ru": "Искусство, вода и свет — туристическая айдентика, вдохновлённая городом."
+      },
+      "coverRecordId": "350309bba77f807b80a8c17dc1587993",
+      "decisions": [
+        {
+          "title": {
+            "en": "Reduce architecture to a graphic language",
+            "ru": "Превратить архитектуру в графический язык"
+          },
+          "text": {
+            "en": "Stylised city architecture, dynamic lines and a consistent type system connect the poster and notebook series.",
+            "ru": "Стилизованная городская архитектура, динамичные линии и единая типографика объединяют серии плакатов и блокнотов."
+          }
+        },
+        {
+          "title": {
+            "en": "Add a decorative branch",
+            "ru": "Развить декоративное направление"
+          },
+          "text": {
+            "en": "The Flowers of the White Nights textile collection uses stylised white lilies and ornaments inspired by Saint Petersburg decorative painting.",
+            "ru": "В текстильной коллекции «Цветы белых ночей» использованы стилизованные белые лилии и орнаменты, вдохновлённые петербургской декоративной росписью."
+          }
+        }
+      ],
+      "format": {
+        "en": "Course project · Tourism identity concept",
+        "ru": "Курсовой проект · Концепция туристической айдентики"
+      },
+      "role": {
+        "en": "Visual identity, print and merchandise design",
+        "ru": "Айдентика, печатная графика и мерч"
+      },
+      "context": {
+        "en": "An academic tourism identity concept based on Saint Petersburg as a city of art, water and light.",
+        "ru": "Учебная концепция туристической айдентики Санкт-Петербурга как города искусства, воды и света."
+      },
+      "task": {
+        "en": "Develop a connected palette, typography and graphic language for printed, souvenir and textile applications.",
+        "ru": "Разработать единую палитру, типографику и графический язык для печатных, сувенирных и текстильных носителей."
+      },
+      "scope": {
+        "en": "Academic tourism identity concept, explored through artwork, print and product mockups.",
+        "ru": "Учебная концепция туристической айдентики, раскрытая через графику, печатные материалы и мокапы продукции."
+      },
+      "outcome": {
+        "en": "A visual system extended into a poster series, notebooks and textile merchandise concepts.",
+        "ru": "Визуальная система, продолженная в серии плакатов, блокнотах и концепции текстильного мерча."
+      }
+    },
+    {
+      "slug": "glorious-evolution",
+      "recordIds": [
+        "350309bba77f8016805ff1e4568d921f"
+      ],
+      "title": {
+        "en": "The Final Glorious Evolution",
+        "ru": "The Final Glorious Evolution"
+      },
+      "year": "2025",
+      "categories": [
+        "Digital"
+      ],
+      "summary": {
+        "en": "A digital poster and collage inspired by Arcane.",
+        "ru": "Цифровой постер и коллаж по мотивам Arcane."
+      },
+      "coverRecordId": "350309bba77f8016805ff1e4568d921f",
+      "decisions": [],
+      "format": {
+        "en": "Graphic design study",
+        "ru": "Графический дизайн"
+      },
+      "role": {
+        "en": "Graphic design",
+        "ru": "Графический дизайн"
+      },
+      "context": {
+        "en": "A digital poster and collage inspired by Arcane.",
+        "ru": "Цифровой постер и коллаж по мотивам Arcane."
+      }
+    },
+    {
+      "slug": "excellent-shot",
+      "recordIds": [
+        "350309bba77f80db8917e2a08654e604"
+      ],
+      "title": {
+        "en": "I'm an Excellent Shot",
+        "ru": "I'm an Excellent Shot"
+      },
+      "year": "2025",
+      "categories": [
+        "Digital"
+      ],
+      "summary": {
+        "en": "An Arcane-inspired digital poster made in Photoshop.",
+        "ru": "Цифровой постер по мотивам Arcane, созданный в Photoshop."
+      },
+      "coverRecordId": "350309bba77f80db8917e2a08654e604",
+      "decisions": [],
+      "format": {
+        "en": "Graphic design study",
+        "ru": "Графический дизайн"
+      },
+      "role": {
+        "en": "Graphic design",
+        "ru": "Графический дизайн"
+      },
+      "context": {
+        "en": "An Arcane-inspired digital poster made in Photoshop.",
+        "ru": "Цифровой постер по мотивам Arcane, созданный в Photoshop."
+      }
+    },
+    {
+      "slug": "departing-the-body",
+      "recordIds": [
+        "350309bba77f80a0b21ad79349b986ed"
+      ],
+      "title": {
+        "en": "Departing the Body",
+        "ru": "Departing the Body"
+      },
+      "year": "2025",
+      "categories": [
+        "Digital"
+      ],
+      "summary": {
+        "en": "A digital poster inspired by Deftones' album Private Music.",
+        "ru": "Цифровой постер, вдохновлённый альбомом Deftones «Private Music»."
+      },
+      "coverRecordId": "350309bba77f80a0b21ad79349b986ed",
+      "decisions": [],
+      "format": {
+        "en": "Graphic design study",
+        "ru": "Графический дизайн"
+      },
+      "role": {
+        "en": "Graphic design",
+        "ru": "Графический дизайн"
+      },
+      "context": {
+        "en": "A digital poster inspired by Deftones' album Private Music.",
+        "ru": "Цифровой постер, вдохновлённый альбомом Deftones «Private Music»."
+      }
+    },
+    {
+      "slug": "collapse",
+      "recordIds": [
+        "350309bba77f809ea3ffeab1d55c5f3e"
+      ],
+      "title": {
+        "en": "Collapse",
+        "ru": "Collapse"
+      },
+      "year": "2025",
+      "categories": [
+        "Digital"
+      ],
+      "summary": {
+        "en": "A digital poster study made in Photoshop.",
+        "ru": "Исследование цифрового постера в Photoshop."
+      },
+      "coverRecordId": "350309bba77f809ea3ffeab1d55c5f3e",
+      "decisions": [],
+      "format": {
+        "en": "Graphic design study",
+        "ru": "Графический дизайн"
+      },
+      "role": {
+        "en": "Graphic design",
+        "ru": "Графический дизайн"
+      },
+      "context": {
+        "en": "A digital poster study made in Photoshop.",
+        "ru": "Исследование цифрового постера в Photoshop."
+      }
+    },
+    {
+      "slug": "neurohub",
+      "recordIds": [
+        "350309bba77f8087b15af924c5df7cf0"
+      ],
+      "title": {
+        "en": "Neurohub",
+        "ru": "Нейрохаб"
+      },
+      "year": "2025",
+      "categories": [
+        "Digital"
+      ],
+      "summary": {
+        "en": "A digital promotional poster study made in Photoshop.",
+        "ru": "Цифровой рекламный постер в Photoshop."
+      },
+      "coverRecordId": "350309bba77f8087b15af924c5df7cf0",
+      "decisions": [],
+      "format": {
+        "en": "Graphic design study",
+        "ru": "Графический дизайн"
+      },
+      "role": {
+        "en": "Graphic design",
+        "ru": "Графический дизайн"
+      },
+      "context": {
+        "en": "A digital promotional poster study made in Photoshop.",
+        "ru": "Цифровой рекламный постер в Photoshop."
+      }
+    },
+    {
+      "slug": "evgeny-schwartz",
+      "recordIds": [
+        "350309bba77f80ceb7e2fd2223cdd786"
+      ],
+      "title": {
+        "en": "Evgeny Schwartz",
+        "ru": "Евгений Шварц"
+      },
+      "year": "2024",
+      "categories": [
+        "Digital"
+      ],
+      "summary": {
+        "en": "A typographic digital poster created in Figma.",
+        "ru": "Типографический цифровой постер, созданный в Figma."
+      },
+      "coverRecordId": "350309bba77f80ceb7e2fd2223cdd786",
+      "decisions": [],
+      "format": {
+        "en": "Graphic design study",
+        "ru": "Графический дизайн"
+      },
+      "role": {
+        "en": "Graphic design",
+        "ru": "Графический дизайн"
+      },
+      "context": {
+        "en": "A typographic digital poster created in Figma.",
+        "ru": "Типографический цифровой постер, созданный в Figma."
+      }
+    },
+    {
+      "slug": "headphones-infographics",
+      "recordIds": [
+        "350309bba77f8054b215fa6ce95bce0b"
+      ],
+      "title": {
+        "en": "Headphones — product infographics",
+        "ru": "Наушники — инфографика"
+      },
+      "year": "2026",
+      "categories": [
+        "Digital"
+      ],
+      "summary": {
+        "en": "A product cover and a supporting series of headphone infographics.",
+        "ru": "Обложка товара и серия информационных слайдов для наушников."
+      },
+      "coverRecordId": "350309bba77f8054b215fa6ce95bce0b",
+      "decisions": [],
+      "format": {
+        "en": "Graphic design study",
+        "ru": "Графический дизайн"
+      },
+      "role": {
+        "en": "Graphic design",
+        "ru": "Графический дизайн"
+      },
+      "context": {
+        "en": "A product cover and a supporting series of headphone infographics.",
+        "ru": "Обложка товара и серия информационных слайдов для наушников."
+      }
+    },
+    {
+      "slug": "aroma-spray",
+      "recordIds": [
+        "350309bba77f80d793dce5bf12e15c31"
+      ],
+      "title": {
+        "en": "Aroma spray — product card",
+        "ru": "Аромаспрей — карточка товара"
+      },
+      "year": "2026",
+      "categories": [
+        "Digital"
+      ],
+      "summary": {
+        "en": "A product infographic layout made in Photoshop.",
+        "ru": "Макет инфографики для карточки товара в Photoshop."
+      },
+      "coverRecordId": "350309bba77f80d793dce5bf12e15c31",
+      "decisions": [],
+      "format": {
+        "en": "Graphic design study",
+        "ru": "Графический дизайн"
+      },
+      "role": {
+        "en": "Graphic design",
+        "ru": "Графический дизайн"
+      },
+      "context": {
+        "en": "A product infographic layout made in Photoshop.",
+        "ru": "Макет инфографики для карточки товара в Photoshop."
+      }
+    },
+    {
+      "slug": "game-presentation",
+      "recordIds": [
+        "350309bba77f80d9ba51f4a2026fc986"
+      ],
+      "title": {
+        "en": "The Maze of Lost Souls",
+        "ru": "The Maze of Lost Souls"
+      },
+      "year": "2024",
+      "categories": [
+        "Digital"
+      ],
+      "summary": {
+        "en": "A pixel-style maze game and the presentation of its mechanics, visual world and development.",
+        "ru": "Игра в пиксельной стилистике о лабиринте и презентация её механик, визуального мира и разработки."
+      },
+      "coverRecordId": "350309bba77f80d9ba51f4a2026fc986",
+      "decisions": [
+        {
+          "title": {
+            "en": "A limited field of view",
+            "ru": "Ограниченное поле зрения"
+          },
+          "text": {
+            "en": "The presentation describes a field-of-view system: finding the soul expands the visible area and helps the player navigate.",
+            "ru": "В презентации описана система поля зрения: после нахождения души видимая область увеличивается и помогает пройти лабиринт."
+          }
+        },
+        {
+          "title": {
+            "en": "Grey with a red focus",
+            "ru": "Оттенки серого и красный акцент"
+          },
+          "text": {
+            "en": "A mostly monochrome palette supports the gothic mood, while red marks important objects and menu elements.",
+            "ru": "Монохромная палитра поддерживает готическую атмосферу, а красный выделяет важные объекты и элементы меню."
+          }
+        },
+        {
+          "title": {
+            "en": "Show the system, not just the cover",
+            "ru": "Показать систему, а не только обложку"
+          },
+          "text": {
+            "en": "The original slides include menu screens, gameplay, win and loss states, frame animation and texture examples.",
+            "ru": "В исходных слайдах показаны меню, игровой процесс, состояния победы и проигрыша, покадровая анимация и примеры текстур."
+          }
+        }
+      ],
+      "format": {
+        "en": "Course project · Game and presentation",
+        "ru": "Курсовой проект · Игра и презентация"
+      },
+      "role": {
+        "en": "Game design, Processing development and presentation",
+        "ru": "Гейм-дизайн, разработка на Processing и презентация"
+      },
+      "context": {
+        "en": "A Programming Languages course project: a game made in Processing. The player guides a ghost through a maze, finds its soul and avoids the guardians.",
+        "ru": "Курсовой проект по дисциплине «Языки программирования»: игра на Processing. Игрок управляет призраком, проходит лабиринт, ищет душу и избегает стражей."
+      },
+      "task": {
+        "en": "Create the game and explain its rules, visual direction and mechanics in a presentation.",
+        "ru": "Разработать игру и представить её правила, визуальное направление и механики."
+      },
+      "outcome": {
+        "en": "A Processing game documented in a ten-slide presentation.",
+        "ru": "Игра на Processing, представленная в презентации из десяти слайдов."
+      }
+    },
+    {
+      "slug": "engagement-presentation",
+      "recordIds": [
+        "350309bba77f8082b530e469f2707529"
+      ],
+      "title": {
+        "en": "What is engagement?",
+        "ru": "Что такое вовлечённость?"
+      },
+      "year": "2025",
+      "categories": [
+        "Digital"
+      ],
+      "summary": {
+        "en": "A six-slide presentation design explaining engagement and presenting data visually.",
+        "ru": "Дизайн презентации из шести слайдов: объяснение вовлечённости и визуальная подача данных."
+      },
+      "coverRecordId": "350309bba77f8082b530e469f2707529",
+      "decisions": [],
+      "format": {
+        "en": "Internship test assignment",
+        "ru": "Тестовое задание для стажировки"
+      },
+      "role": {
+        "en": "Graphic design",
+        "ru": "Графический дизайн"
+      },
+      "context": {
+        "en": "Created as an internship test assignment in Figma. The presentation moves from a title and definitions to engagement factors and chart layouts.",
+        "ru": "Тестовое задание для стажировки, выполненное в Figma. Презентация переходит от титульного слайда и определений к факторам вовлечённости и оформлению диаграмм."
+      },
+      "scope": {
+        "en": "Presentation design. The charts are shown as slide content, not as research results produced in this project.",
+        "ru": "Дизайн презентации. Диаграммы показаны как содержимое слайдов, а не как результаты исследования в рамках этого проекта."
+      },
+      "outcome": {
+        "en": "A six-slide visual system covering explanatory content, factor cards and data visualisation.",
+        "ru": "Визуальная система из шести слайдов: объясняющий контент, карточки факторов и визуализация данных."
+      }
+    },
+    {
+      "slug": "university-communications",
+      "recordIds": [
+        "350309bba77f80a09f06ec283b3dafac"
+      ],
+      "title": {
+        "en": "University communications",
+        "ru": "Коммуникации института"
+      },
+      "year": "2024",
+      "categories": [
+        "Digital"
+      ],
+      "summary": {
+        "en": "Social media layouts and presentations for university events and student life.",
+        "ru": "Макеты для социальных сетей и презентации о событиях института и студенческой жизни."
+      },
+      "coverRecordId": "350309bba77f80a09f06ec283b3dafac",
+      "decisions": [],
+      "format": {
+        "en": "Graphic design study",
+        "ru": "Графический дизайн"
+      },
+      "role": {
+        "en": "Graphic design",
+        "ru": "Графический дизайн"
+      },
+      "context": {
+        "en": "Social media layouts and presentations for university events and student life.",
+        "ru": "Макеты для социальных сетей и презентации о событиях института и студенческой жизни."
+      }
+    },
+    {
+      "slug": "calligraphy",
+      "recordIds": [
+        "350309bba77f80248f6fdea5a9a91799"
+      ],
+      "title": {
+        "en": "Calligraphic logo",
+        "ru": "Каллиграфический логотип"
+      },
+      "year": "2025",
+      "categories": [
+        "Digital"
+      ],
+      "summary": {
+        "en": "A calligraphic logo study drawn in Illustrator.",
+        "ru": "Каллиграфический логотип, созданный в Illustrator."
+      },
+      "coverRecordId": "350309bba77f80248f6fdea5a9a91799",
+      "decisions": [],
+      "format": {
+        "en": "Graphic design study",
+        "ru": "Графический дизайн"
+      },
+      "role": {
+        "en": "Graphic design",
+        "ru": "Графический дизайн"
+      },
+      "context": {
+        "en": "A calligraphic logo study drawn in Illustrator.",
+        "ru": "Каллиграфический логотип, созданный в Illustrator."
+      }
+    },
+    {
+      "slug": "touchdesigner-lab",
+      "recordIds": [
+        "350309bba77f806d8d65cbaf3d7594b2",
+        "350309bba77f803e9eb4f67c982e2db2",
+        "350309bba77f80c4a084c56994640a2c",
+        "3ae309bba77f8388890f81a148c2b891",
+        "350309bba77f80f1a160d53f03978e49",
+        "b0d309bba77f820aaeb301d15e04532e"
+      ],
+      "title": {
+        "en": "TouchDesigner experiments",
+        "ru": "Эксперименты в TouchDesigner"
+      },
+      "year": "2025–2026",
+      "categories": [
+        "Motion"
+      ],
+      "summary": {
+        "en": "Six studies spanning audio-reactive forms, particles and blob tracking.",
+        "ru": "Шесть экспериментов: аудиореактивные формы, частицы и blob tracking."
+      },
+      "coverRecordId": "350309bba77f806d8d65cbaf3d7594b2",
+      "decisions": [
+        {
+          "title": {
+            "en": "Audio changes the visual",
+            "ru": "Звук меняет визуал"
+          },
+          "text": {
+            "en": "The audio-reactive studies connect the visual output to sound.",
+            "ru": "Аудиореактивные эксперименты связывают визуальный результат со звуком."
+          }
+        },
+        {
+          "title": {
+            "en": "Particles and noise",
+            "ru": "Частицы и нойз"
+          },
+          "text": {
+            "en": "Particles Red combines small particles, animated noise nodes and effects.",
+            "ru": "В Particles Red объединены мелкие частицы, анимированные нойз-ноды и эффекты."
+          }
+        },
+        {
+          "title": {
+            "en": "Detect and follow regions",
+            "ru": "Обнаруживать и отслеживать области"
+          },
+          "text": {
+            "en": "Blob Tracking uses detection and tracking of separate regions.",
+            "ru": "В Blob Tracking используется обнаружение и отслеживание отдельных областей."
+          }
+        }
+      ],
+      "format": {
+        "en": "Procedural motion studies",
+        "ru": "Эксперименты с процедурной графикой"
+      },
+      "role": {
+        "en": "Motion and procedural visual design",
+        "ru": "Моушн-дизайн и процедурная графика"
+      },
+      "context": {
+        "en": "A collection of visual experiments created in TouchDesigner. Each study is presented as its original playable clip.",
+        "ru": "Серия визуальных экспериментов в TouchDesigner. Каждая работа представлена отдельным воспроизводимым роликом."
+      },
+      "scope": {
+        "en": "Audio Reactive White, Violet and Flowers; Particles Red and Blue; Blob Tracking.",
+        "ru": "Audio Reactive White, Violet и Flowers; Particles Red и Blue; Blob Tracking."
+      }
+    },
+    {
+      "slug": "color-grading",
+      "recordIds": [
+        "350309bba77f809cae0fd3338151baae"
+      ],
+      "title": {
+        "en": "Colour grading",
+        "ru": "Цветокоррекция"
+      },
+      "year": "2023",
+      "categories": [
+        "Motion"
+      ],
+      "summary": {
+        "en": "A video colour grading study made in DaVinci Resolve.",
+        "ru": "Видеоработа по цветокоррекции в DaVinci Resolve."
+      },
+      "coverRecordId": "350309bba77f809cae0fd3338151baae",
+      "decisions": [],
+      "format": {
+        "en": "Motion study",
+        "ru": "Видеоработа"
+      },
+      "role": {
+        "en": "Motion design and editing",
+        "ru": "Моушн-дизайн и монтаж"
+      },
+      "context": {
+        "en": "A video colour grading study made in DaVinci Resolve.",
+        "ru": "Видеоработа по цветокоррекции в DaVinci Resolve."
+      }
+    },
+    {
+      "slug": "logo-animation",
+      "recordIds": [
+        "350309bba77f802db6a4c8040166baf0"
+      ],
+      "title": {
+        "en": "Logo animation",
+        "ru": "Анимация логотипа"
+      },
+      "year": "2024",
+      "categories": [
+        "Motion"
+      ],
+      "summary": {
+        "en": "A logo animation made in After Effects.",
+        "ru": "Анимация логотипа, созданная в After Effects."
+      },
+      "coverRecordId": "350309bba77f802db6a4c8040166baf0",
+      "decisions": [],
+      "format": {
+        "en": "Motion study",
+        "ru": "Видеоработа"
+      },
+      "role": {
+        "en": "Motion design and editing",
+        "ru": "Моушн-дизайн и монтаж"
+      },
+      "context": {
+        "en": "A logo animation made in After Effects.",
+        "ru": "Анимация логотипа, созданная в After Effects."
+      }
+    },
+    {
+      "slug": "fashion-film",
+      "recordIds": [
+        "350309bba77f8065bdc0d94b8b20b16e"
+      ],
+      "title": {
+        "en": "Fashion collection promo",
+        "ru": "Проморолик коллекции одежды"
+      },
+      "year": "2025",
+      "categories": [
+        "Motion"
+      ],
+      "summary": {
+        "en": "A promotional video for a clothing collection, edited in Premiere Pro.",
+        "ru": "Проморолик коллекции одежды, смонтированный в Premiere Pro."
+      },
+      "coverRecordId": "350309bba77f8065bdc0d94b8b20b16e",
+      "decisions": [],
+      "format": {
+        "en": "Motion study",
+        "ru": "Видеоработа"
+      },
+      "role": {
+        "en": "Motion design and editing",
+        "ru": "Моушн-дизайн и монтаж"
+      },
+      "context": {
+        "en": "A promotional video for a clothing collection, edited in Premiere Pro.",
+        "ru": "Проморолик коллекции одежды, смонтированный в Premiere Pro."
+      }
+    },
+    {
+      "slug": "urban-photo-studio",
+      "recordIds": [
+        "350309bba77f80799f61f56354ef3181"
+      ],
+      "title": {
+        "en": "Urban photo studio",
+        "ru": "Фотостудия «Урбан»"
+      },
+      "year": "2026",
+      "categories": [
+        "3D"
+      ],
+      "summary": {
+        "en": "A photo studio interior visualised in Blender.",
+        "ru": "Визуализация интерьера фотостудии в Blender."
+      },
+      "coverRecordId": "350309bba77f80799f61f56354ef3181",
+      "decisions": [],
+      "format": {
+        "en": "3D modelling study",
+        "ru": "Трёхмерное моделирование"
+      },
+      "role": {
+        "en": "3D modelling and visualisation",
+        "ru": "3D-моделирование и визуализация"
+      },
+      "context": {
+        "en": "A photo studio interior visualised in Blender.",
+        "ru": "Визуализация интерьера фотостудии в Blender."
+      }
+    },
+    {
+      "slug": "light-modern-bathroom",
+      "recordIds": [
+        "df2309bba77f834c9b67011ea556963f"
+      ],
+      "title": {
+        "en": "Light modern bathroom",
+        "ru": "Ванная комната «Светлый модерн»"
+      },
+      "year": "2025",
+      "categories": [
+        "3D"
+      ],
+      "summary": {
+        "en": "A light modern bathroom interior study in Blender.",
+        "ru": "Визуализация интерьера светлой современной ванной комнаты в Blender."
+      },
+      "coverRecordId": "df2309bba77f834c9b67011ea556963f",
+      "decisions": [],
+      "format": {
+        "en": "3D modelling study",
+        "ru": "Трёхмерное моделирование"
+      },
+      "role": {
+        "en": "3D modelling and visualisation",
+        "ru": "3D-моделирование и визуализация"
+      },
+      "context": {
+        "en": "A light modern bathroom interior study in Blender.",
+        "ru": "Визуализация интерьера светлой современной ванной комнаты в Blender."
+      }
+    },
+    {
+      "slug": "spool",
+      "recordIds": [
+        "350309bba77f8082af6fcc0ee4d85e98"
+      ],
+      "title": {
+        "en": "Spool",
+        "ru": "Катушка"
+      },
+      "year": "2025",
+      "categories": [
+        "3D"
+      ],
+      "summary": {
+        "en": "A 3D object modelling study in Blender.",
+        "ru": "Работа по трёхмерному моделированию объекта в Blender."
+      },
+      "coverRecordId": "350309bba77f8082af6fcc0ee4d85e98",
+      "decisions": [],
+      "format": {
+        "en": "3D modelling study",
+        "ru": "Трёхмерное моделирование"
+      },
+      "role": {
+        "en": "3D modelling and visualisation",
+        "ru": "3D-моделирование и визуализация"
+      },
+      "context": {
+        "en": "A 3D object modelling study in Blender.",
+        "ru": "Работа по трёхмерному моделированию объекта в Blender."
+      }
+    },
+    {
+      "slug": "movie-camera",
+      "recordIds": [
+        "350309bba77f807db568f7a0b9440bcb"
+      ],
+      "title": {
+        "en": "Movie camera",
+        "ru": "Кинокамера"
+      },
+      "year": "2024",
+      "categories": [
+        "3D"
+      ],
+      "summary": {
+        "en": "A movie camera model made in Blender.",
+        "ru": "Модель кинокамеры, созданная в Blender."
+      },
+      "coverRecordId": "350309bba77f807db568f7a0b9440bcb",
+      "decisions": [],
+      "format": {
+        "en": "3D modelling study",
+        "ru": "Трёхмерное моделирование"
+      },
+      "role": {
+        "en": "3D modelling and visualisation",
+        "ru": "3D-моделирование и визуализация"
+      },
+      "context": {
+        "en": "A movie camera model made in Blender.",
+        "ru": "Модель кинокамеры, созданная в Blender."
+      }
+    },
+    {
+      "slug": "sports-club",
+      "recordIds": [
+        "368309bba77f8018ba87f45dc7e3865a",
+        "368309bba77f801bbdd6cdc7b9d0ec48"
+      ],
+      "title": {
+        "en": "Koty sports club",
+        "ru": "Спортивный клуб «Коты»"
+      },
+      "year": "2026",
+      "categories": [
+        "Printing"
+      ],
+      "summary": {
+        "en": "An existing sports club identity adapted across merchandise and large-format displays.",
+        "ru": "Адаптация существующей айдентики спортивного клуба для мерча и крупноформатных носителей."
+      },
+      "coverRecordId": "368309bba77f8018ba87f45dc7e3865a",
+      "decisions": [],
+      "format": {
+        "en": "Academic practice · Existing identity adaptation",
+        "ru": "Учебная практика · Адаптация готовой айдентики"
+      },
+      "role": {
+        "en": "Print and merchandise design",
+        "ru": "Дизайн печатных носителей и мерча"
+      },
+      "context": {
+        "en": "Created during academic practice at DPO Vostochny. The project adapts the existing identity of the children's sports club Koty.",
+        "ru": "Работа выполнена во время учебной практики в ДПО «Восточный». В основе проекта — существующая айдентика детского спортивного клуба «Коты»."
+      },
+      "scope": {
+        "en": "Merchandise and souvenir mockups, an 85 × 200 cm roll-up and a 300 × 200 cm banner. The underlying club identity was supplied.",
+        "ru": "Мокапы мерча и сувениров, роллап 85 × 200 см и баннер 300 × 200 см. Исходная айдентика клуба была готовой."
+      },
+      "outcome": {
+        "en": "A set of coordinated merchandise and print layouts for the existing club brand.",
+        "ru": "Серия согласованных макетов мерча и печатных носителей существующего бренда клуба."
+      }
+    },
+    {
+      "slug": "da-business-card",
+      "recordIds": [
+        "350309bba77f8090944fefc6501299c6"
+      ],
+      "title": {
+        "en": "DA — business card",
+        "ru": "DA — визитка"
+      },
+      "year": "2025",
+      "categories": [
+        "Printing"
+      ],
+      "summary": {
+        "en": "A business card design shown as artwork and a mockup.",
+        "ru": "Дизайн визитки, представленный макетами сторон и мокапом."
+      },
+      "coverRecordId": "350309bba77f8090944fefc6501299c6",
+      "decisions": [],
+      "format": {
+        "en": "Print design study",
+        "ru": "Дизайн печатной продукции"
+      },
+      "role": {
+        "en": "Print design",
+        "ru": "Дизайн печатной продукции"
+      },
+      "context": {
+        "en": "A business card design shown as artwork and a mockup.",
+        "ru": "Дизайн визитки, представленный макетами сторон и мокапом."
+      }
+    },
+    {
+      "slug": "metalcore-poster",
+      "recordIds": [
+        "406309bba77f809089ace350c4936966"
+      ],
+      "title": {
+        "en": "Metalcore concert poster",
+        "ru": "Постер металкор-концерта"
+      },
+      "year": "2026",
+      "categories": [
+        "Printing"
+      ],
+      "summary": {
+        "en": "Concert poster artwork using contrast and the visual energy of the metal scene.",
+        "ru": "Концертный постер на основе контраста и визуальной энергии метал-сцены."
+      },
+      "coverRecordId": "406309bba77f809089ace350c4936966",
+      "decisions": [],
+      "format": {
+        "en": "Print design study",
+        "ru": "Дизайн печатной продукции"
+      },
+      "role": {
+        "en": "Print design",
+        "ru": "Дизайн печатной продукции"
+      },
+      "context": {
+        "en": "Concert poster artwork using contrast and the visual energy of the metal scene.",
+        "ru": "Концертный постер на основе контраста и визуальной энергии метал-сцены."
+      }
+    },
+    {
+      "slug": "vespera",
+      "recordIds": [
+        "406309bba77f8069a899f360fb3a48a9"
+      ],
+      "title": {
+        "en": "Vespera — Black Reverie",
+        "ru": "Vespera — Black Reverie"
+      },
+      "year": "2026",
+      "categories": [
+        "Motion"
+      ],
+      "summary": {
+        "en": "A cinematic perfume concept in black stone, burgundy petals and smoke.",
+        "ru": "Кинематографичная концепция парфюмерного ролика: чёрный камень, бордовые лепестки и дым."
+      },
+      "coverRecordId": "406309bba77f8069a899f360fb3a48a9",
+      "decisions": [
+        {
+          "title": {
+            "en": "Build atmosphere through materials",
+            "ru": "Создать атмосферу через материалы"
+          },
+          "text": {
+            "en": "Wet black stone, dark burgundy rose petals, smoke, amber and subdued reflections form the film's visual world.",
+            "ru": "Влажный чёрный камень, тёмно-бордовые лепестки роз, дым, янтарь и приглушённые отражения формируют визуальный мир ролика."
+          }
+        },
+        {
+          "title": {
+            "en": "Give the images a deliberate rhythm",
+            "ru": "Задать осмысленный ритм"
+          },
+          "text": {
+            "en": "A restrained palette, elegant typography and smooth animation connect the scenes. The work included a storyboard, text animation, editing and a final product packshot.",
+            "ru": "Сдержанная палитра, элегантная типографика и плавная анимация связывают сцены. Работа включала раскадровку, анимацию текста, монтаж и финальный кадр с продуктом."
+          }
+        }
+      ],
+      "format": {
+        "en": "Course project · Fictional perfume campaign",
+        "ru": "Курсовой проект · Кампания вымышленного парфюмерного бренда"
+      },
+      "role": {
+        "en": "Concept, storyboard, AI visual production, typography and editing",
+        "ru": "Концепция, раскадровка, ИИ-графика, типографика и монтаж"
+      },
+      "context": {
+        "en": "A conceptual promotional film for the fictional niche perfume brand Vespera and its fragrance Black Reverie.",
+        "ru": "Концептуальный проморолик аромата Black Reverie для вымышленного нишевого парфюмерного бренда Vespera."
+      },
+      "task": {
+        "en": "Translate An Ode to Darkness into a visual sequence through textures, macro imagery, typography, light and rhythm.",
+        "ru": "Передать идею «Оды темноте» через фактуры, макросъёмку, типографику, свет и ритм визуального ряда."
+      },
+      "scope": {
+        "en": "Academic film concept for a fictional perfume brand. AI visuals and video scenes were created with ComfyUI (LTX 2.5), with editing and text animation in After Effects.",
+        "ru": "Учебный видеопроект для вымышленного парфюмерного бренда. ИИ-изображения и видеосцены созданы в ComfyUI (LTX 2.5), монтаж и анимация текста выполнены в After Effects."
+      },
+      "outcome": {
+        "en": "A complete conceptual perfume promo, combining art direction, AI visual generation, typography and motion editing.",
+        "ru": "Завершённый концептуальный проморолик, объединяющий арт-дирекшн, генерацию визуальных материалов, типографику и моушн-дизайн."
+      }
+    }
+  ]
+}
