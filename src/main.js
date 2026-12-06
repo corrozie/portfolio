@@ -11,7 +11,19 @@ if(!reduced.matches&&observer){document.documentElement.classList.add('motion-re
 const portrait=document.querySelector('.portrait-stage');
 if(portrait&&matchMedia('(hover:hover) and (pointer:fine)').matches){portrait.addEventListener('pointermove',e=>{if(reduced.matches)return;const r=portrait.getBoundingClientRect();portrait.style.setProperty('--mx',((e.clientX-r.left)/r.width-.5)*18+'px');portrait.style.setProperty('--my',((e.clientY-r.top)/r.height-.5)*12+'px');});portrait.addEventListener('pointerleave',()=>{portrait.style.setProperty('--mx','0px');portrait.style.setProperty('--my','0px');});}
 const filterButtons=document.querySelectorAll('[data-filter]');
-filterButtons.forEach(button=>button.addEventListener('click',()=>{filterButtons.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));const f=button.dataset.filter;let count=0;document.querySelectorAll('[data-category]').forEach(project=>{project.hidden=f!=='all'&&project.dataset.category!==f;if(!project.hidden)count++;});const status=document.querySelector('#filter-status');if(status)status.textContent=`${count} projects shown`; }));
+const clientCopy=JSON.parse(document.querySelector('#client-i18n').textContent);
+function applyFilter(button,updateUrl=false){
+  filterButtons.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+  const f=button.dataset.filter;let count=0;
+  document.querySelectorAll('[data-category]').forEach(project=>{project.hidden=f!=='all'&&project.dataset.category!==f;if(!project.hidden)count++;});
+  const status=document.querySelector('#filter-status');
+  if(status){const form=new Intl.PluralRules(document.documentElement.lang).select(count);status.textContent=(clientCopy.projectsShown[form]||clientCopy.projectsShown.other).replace('{count}',count);}
+  if(updateUrl){const address=new URL(location.href);if(f==='all')address.searchParams.delete('category');else address.searchParams.set('category',f);history.replaceState(null,'',address);dispatchEvent(new Event('portfolio:urlchange'));}
+}
+filterButtons.forEach(button=>button.addEventListener('click',()=>applyFilter(button,true)));
+const selectedFilter=new URL(location.href).searchParams.get('category');
+const initialFilter=[...filterButtons].find(b=>b.dataset.filter===selectedFilter);
+if(initialFilter)applyFilter(initialFilter);
 const dialog=document.querySelector('#image-viewer');
 let lastImageControl;
 document.querySelectorAll('[data-zoom]').forEach(button=>button.addEventListener('click',()=>{if(!dialog?.showModal)return;lastImageControl=button;const img=button.querySelector('img');const full=dialog.querySelector('img');full.src=button.dataset.zoom;full.alt=img.alt;dialog.showModal();document.body.classList.add('dialog-open');}));

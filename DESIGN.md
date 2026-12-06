@@ -1,5 +1,5 @@
 ---
-name: "Corrozie — Anastasia Darycheva"
+name: "Corrozie — Anastasia Daricheva"
 description: "An editorial portfolio for digital and graphic design."
 colors:
   ground: "#111111"
