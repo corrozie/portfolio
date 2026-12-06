@@ -1,3 +1,10 @@
+// Resolve the motion preference before first paint. An explicit choice overrides the system.
+(() => {
+  let saved;
+  try { saved = localStorage.getItem('corrozie.motion'); } catch {}
+  document.documentElement.dataset.motion = saved === 'full' || saved === 'reduced' ? saved : (matchMedia('(prefers-reduced-motion: reduce)').matches ? 'reduced' : 'full');
+})();
+
 // Restore the preference before paint. Localized URLs also work without storage or JS.
 (() => {
   const root = document.documentElement;

@@ -48,7 +48,7 @@ export default {
       "Избранные",
       "проекты"
     ],
-    "selectedIntro": "Интерфейсы, графические системы и motion. Самостоятельные работы и целые серии — рядом, в общей коллекции.",
+    "selectedIntro": "Интерфейсы, айдентика, постеры и motion. Избранные проекты, собранные по направлениям.",
     "viewAll": "Все проекты",
     "aboutTitle": [
       "Человек",
@@ -149,7 +149,13 @@ export default {
       "other": "Показано {count} работы"
     },
     "previewPause": "Остановить превью",
-    "previewResume": "Запустить превью"
+    "previewResume": "Запустить превью",
+    "motionOn": "Анимация: вкл.",
+    "motionOff": "Анимация: выкл.",
+    "enableMotion": "Включить анимацию",
+    "disableMotion": "Уменьшить анимацию",
+    "playPreview": "Запустить превью: {title}",
+    "pausePreview": "Остановить превью: {title}"
   },
   "v2": {
     "works": {
@@ -178,7 +184,7 @@ export default {
     "previewPause": "Остановить превью",
     "previewResume": "Запустить превью",
     "practice": "Разные форматы. Единый визуальный язык.",
-    "practiceNote": "Детали моих проектов для Санкт-Петербурга и EchoWave.",
+    "practiceNote": "Фрагменты моих проектов: Санкт-Петербург, EchoWave, Departing the Body и TouchDesigner.",
     "scope": "Мой вклад",
     "context": "Контекст",
     "image": "Изображение",
@@ -187,6 +193,14 @@ export default {
     "worksInCase": "Работы в кейсе",
     "viewWork": "Смотреть работу",
     "film": "Смотреть ролик",
-    "source": "Ссылка на проект"
+    "source": "Ссылка на проект",
+    "motionOn": "Анимация: вкл.",
+    "motionOff": "Анимация: выкл.",
+    "enableMotion": "Включить анимацию",
+    "disableMotion": "Уменьшить анимацию",
+    "playPreview": "Запустить превью: {title}",
+    "pausePreview": "Остановить превью: {title}",
+    "allInCategory": "Смотреть направление",
+    "portraitPractice": "UX/UI / Графика / Motion"
   }
 };

@@ -1,0 +1,58 @@
+{
+  "groups": [
+    {
+      "id": "interfaces",
+      "title": {"en": "Web & interfaces", "ru": "Сайты и интерфейсы"},
+      "category": {"en": "UX/UI", "ru": "UX/UI"},
+      "summary": {"en": "A monitoring dashboard, a literary journal and a travel website.", "ru": "Система мониторинга, литературный журнал и сайт путешествий."},
+      "layout": "three",
+      "anchors": ["taxi-monitoring", "prolitkult", "atletour"],
+      "route": "work/?category=UX%2FUI"
+    },
+    {
+      "id": "saint-petersburg",
+      "caseSlug": "saint-petersburg",
+      "category": {"en": "Identity / Print", "ru": "Айдентика / Печать"},
+      "layout": "three",
+      "anchors": ["saint-petersburg-posters", "saint-petersburg-notebooks", "white-nights-flowers"]
+    },
+    {
+      "id": "echowave",
+      "caseSlug": "echowave",
+      "category": {"en": "Identity / Print", "ru": "Айдентика / Печать"},
+      "layout": "three",
+      "anchors": ["echowave-merch", "echowave-print", "echowave-outdoor"]
+    },
+    {
+      "id": "posters",
+      "title": {"en": "Posters", "ru": "Постеры"},
+      "category": {"en": "Digital / Print", "ru": "Цифровая графика / Печать"},
+      "summary": {"en": "Typography, characters and atmosphere — across digital and print.", "ru": "Типографика, персонажи и атмосфера — в цифровой и печатной графике."},
+      "layout": "posters",
+      "anchors": ["glorious-evolution", "excellent-shot", "departing-the-body", "metalcore-poster"],
+      "route": "work/"
+    },
+    {
+      "id": "motion",
+      "title": {"en": "Films & motion", "ru": "Видео и motion"},
+      "category": {"en": "Motion", "ru": "Motion"},
+      "summary": {"en": "A perfume concept and a fashion collection, told through moving images.", "ru": "Концепция парфюма и коллекция одежды — через движение, монтаж и образ."},
+      "layout": "two",
+      "anchors": ["vespera", "fashion-film"],
+      "route": "work/?category=Motion"
+    },
+    {
+      "id": "touchdesigner",
+      "caseSlug": "touchdesigner-lab",
+      "category": {"en": "Motion / TouchDesigner", "ru": "Motion / TouchDesigner"},
+      "layout": "three",
+      "anchors": ["audio-reactive-flowers", "particles-red", "blob-tracking"]
+    }
+  ],
+  "collage": [
+    {"anchor": "saint-petersburg-notebooks", "image": 0, "position": "paper"},
+    {"anchor": "departing-the-body", "image": 0, "position": "poster"},
+    {"anchor": "echowave-logo", "image": 0, "position": "identity"},
+    {"anchor": "audio-reactive-flowers", "image": 0, "position": "flower"}
+  ]
+}

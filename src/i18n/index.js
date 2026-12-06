@@ -1,6 +1,7 @@
 import en from './en.js';
 import ru from './ru.js';
 import data from '../data/portfolio.json' with { type: 'json' };
+import home from '../data/home.json' with { type: 'json' };
 import { profile } from '../content.js';
 
 export const locales = { en, ru };
@@ -22,7 +23,15 @@ export function getContent(lang) {
     const cover = works.find(record => record.id === project.coverRecordId) || works[0];
     return { ...project, records: works, cover: cover.images[0], categoryLabel: project.categories.map(category => t.categories[category]).join(' / ') };
   });
-  return { t, profile: { ...profile, name: t.name }, projects, records, favorites: records.filter(record => record.favorite) };
+  const homeGroups = localize(home.groups, lang).map(group => {
+    const project = projects.find(project => project.slug === group.caseSlug);
+    return { ...group, title: group.title || project.title, summary: group.summary || project.summary, records: group.anchors.map(anchor => records.find(record => record.anchor === anchor)) };
+  });
+  const collage = home.collage.map(item => {
+    const record = records.find(record => record.anchor === item.anchor);
+    return { ...item, record, image: record.images[item.image] };
+  });
+  return { t, profile: { ...profile, name: t.name }, projects, records, favorites: records.filter(record => record.favorite), homeGroups, collage };
 }
 
 function localize(value, lang) {

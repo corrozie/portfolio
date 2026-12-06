@@ -48,7 +48,7 @@ export default {
       "Selected",
       "work"
     ],
-    "selectedIntro": "Interfaces, graphic systems and images in motion. Individual explorations and complete series, side by side.",
+    "selectedIntro": "Interfaces, identities, posters and moving images. Selected projects, grouped by the way I work.",
     "viewAll": "Explore all projects",
     "aboutTitle": [
       "The person",
@@ -148,7 +148,13 @@ export default {
       "other": "{count} works shown"
     },
     "previewPause": "Pause previews",
-    "previewResume": "Play previews"
+    "previewResume": "Play previews",
+    "motionOn": "Motion: on",
+    "motionOff": "Motion: off",
+    "enableMotion": "Enable animation",
+    "disableMotion": "Reduce animation",
+    "playPreview": "Play preview: {title}",
+    "pausePreview": "Pause preview: {title}"
   },
   "v2": {
     "works": {
@@ -171,7 +177,7 @@ export default {
     "previewPause": "Pause previews",
     "previewResume": "Play previews",
     "practice": "Different media. One visual language.",
-    "practiceNote": "Details from my Saint Petersburg and EchoWave projects.",
+    "practiceNote": "Fragments of my Saint Petersburg, EchoWave, Departing the Body and TouchDesigner projects.",
     "scope": "My contribution",
     "context": "Context",
     "image": "Image",
@@ -180,6 +186,14 @@ export default {
     "worksInCase": "Works in this case",
     "viewWork": "View work",
     "film": "Watch the film",
-    "source": "Project link"
+    "source": "Project link",
+    "motionOn": "Motion: on",
+    "motionOff": "Motion: off",
+    "enableMotion": "Enable animation",
+    "disableMotion": "Reduce animation",
+    "playPreview": "Play preview: {title}",
+    "pausePreview": "Pause preview: {title}",
+    "allInCategory": "Explore the category",
+    "portraitPractice": "Digital / Graphic / Motion"
   }
 };

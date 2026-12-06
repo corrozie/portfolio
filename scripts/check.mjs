@@ -1,6 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import data from '../src/data/portfolio.json' with {type:'json'};
+import homeSelection from '../src/data/home.json' with {type:'json'};
 import {locales,languageCodes,getContent} from '../src/i18n/index.js';
 const root=path.resolve('dist');
 const problems=[];
@@ -45,8 +46,10 @@ for(const lang of languageCodes){
  const home=cache.get(path.join(root,prefix,'index.html'));
  const catalog=cache.get(path.join(root,prefix,'work/index.html'));
  const selected=[...home.matchAll(/data-record-id="([^"]+)"/g)].map(m=>m[1]);
- const expected=data.records.filter(r=>r.favorite).map(r=>r.id);
- assert(selected.length===expected.length&&new Set(selected).size===expected.length&&expected.every(id=>selected.includes(id)),lang+': favorite previews');
+ const expected=homeSelection.groups.flatMap(group=>group.anchors).map(anchor=>data.records.find(record=>record.anchor===anchor)?.id);
+ assert(expected.every(Boolean),lang+': unknown editorial selection');
+ assert(selected.length===expected.length&&new Set(selected).size===expected.length&&expected.every(id=>selected.includes(id)),lang+': editorial previews');
+ assert(!homeSelection.groups.flatMap(group=>group.anchors).some(anchor=>['sports-club-merch','sports-club-displays','urban-photo-studio','echowave-logo'].includes(anchor)),lang+': excluded homepage work');
  const entries=[...catalog.matchAll(/data-record-id="([^"]+)"/g)].map(m=>m[1]);
  assert(entries.length===recordIds.length&&recordIds.every(id=>entries.includes(id)),lang+': catalog completeness');
  for(const project of getContent(lang).projects){
