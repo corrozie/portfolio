@@ -25,7 +25,7 @@ export default {
     "menu": "Menu",
     "work": "Work",
     "about": "About",
-    "resume": "Résumé",
+    "resume": "Resume",
     "contact": "Let’s talk"
   },
   "home": {
@@ -85,7 +85,7 @@ export default {
         "text": "Kosygin Russian State University. Information Systems and Technologies, media industry profile."
       }
     ],
-    "resume": "Download résumé · PDF in English"
+    "resume": "Download resume · PDF in English"
   },
   "contact": {
     "title": [
@@ -172,7 +172,7 @@ export default {
     "previewPause": "Pause previews",
     "previewResume": "Play previews",
     "practice": "Different media. One visual language.",
-    "practiceNote": "I’m An Excellent Shot and Departing the Body, a Saint Petersburg notebook, an EchoWave tote and a moving excerpt from Audio Reactive Flowers.",
+    "practiceNote": "The Final Glorious Evolution and Departing the Body, a Saint Petersburg notebook, an EchoWave tote and a moving excerpt from Audio Reactive Flowers.",
     "scope": "My contribution",
     "context": "Context",
     "image": "Image",

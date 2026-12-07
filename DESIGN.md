@@ -32,7 +32,7 @@ Header, hero, section rules, artwork and footer align to one centered wrapper. T
 
 Selected Work is organized into six semantic chapters: interfaces, two identity series, posters, films and TouchDesigner. Equal triptychs share a header, media sizes, caption alignment and case link. Posters form two complete rows by format; films are paired. Natural artwork colors and complete compositions remain visible. At narrow widths triptychs stack, avoiding orphan cards. The catalog retains every source record with natural-ratio media.
 
-About balances the heading and a four-fragment collage with the designer's practice, tools, student communications experience and education. Russian “за проектами.” stays together. Contact remains direct email and Telegram, without a modal.
+About balances the heading and a five-object collage with the designer's practice, tools, student communications experience and education. Russian “за проектами.” stays together. Contact remains direct email and Telegram, without a modal.
 
 ## Type and language
 
@@ -50,12 +50,14 @@ About and contacts have no decorative background loop or contact star. The appro
 
 Cards keep stationary hit areas and labels. Hover adds a2.5% inner-media zoom and20% black overlay over about half a second, alongside the red focus corners. Small pointer displacement stays inside the zoom reserve. Keyboard focus receives equivalent feedback; reduced motion retains the colour feedback without spatial zoom. No particles, cursor label or decorative arrows appear.
 
+Compact actions share a red fill that opens from the centre over680ms and retracts over280ms. The fill is clipped to the control, with stationary labels and hit areas. Keyboard focus receives the same state and a visible focus outline. Press feedback uses a short inset shadow. Reduced motion replaces the expanding fill with a150ms colour fade. Image-enlargement controls apply this fill only to their action label, preserving the artwork. English UI uses “Resume” without accents.
+
 ## Artwork presentation
 
-All artwork is shown without a grey matte, border or padded frame. Cards use one fourteen-pixel rounded aperture with image/poster/video occupying the same bounds; default media is not scaled down. Source aspect ratios set card heights, including the masonry catalogue. The two poster pairs share a common displayed height in each row, with widths proportional to their original formats. Portrait previews are bounded to a comfortable720px height on large screens. No poster is cropped in its resting state.
+All artwork is shown without a grey matte, border or padded frame. Cards use one fourteen-pixel rounded aperture with image/poster/video occupying the same bounds; default media is not scaled down. Source aspect ratios set card heights, including homepage web interfaces and the masonry catalogue. Web screenshots have no artificial letterbox around their rounded edge. The two poster pairs share a common displayed height in each row, with widths proportional to their original formats. Portrait previews are bounded to a comfortable720px height on large screens. No poster is cropped in its resting state.
 
 Case covers and enlargement buttons size to the actual artwork (retaining existing840/1050px height limits through aspect-based width), with transparent surroundings and rounded image corners. The lightbox has no visible container frame; functional close controls remain.
 
-Each preview retains a separate44px play/pause button outside the project link, with18px desktop and12px phone insets and a quiet translucent fill. Hover/focus use red; playback controls and project navigation remain independent.
+Each preview retains a separate44px play/pause hit area outside the project link, with18px desktop and12px phone insets. Its visible translucent surface is34px with a16px icon. Hover/focus use the shared centre fill; playback controls and project navigation remain independent.
 
-The About collage retains its five original objects, source imagery, transparent flower animation and reversible depth. The poster objects now have rounded corners without profiles or borders. Offscreen/hidden flower suspension, language persistence, keyboard focus, filtering and Escape handling remain shared in EN/RU.
+The About collage combines five actual project objects, transparent flower animation and reversible depth. A smaller portrait-format The Final Glorious Evolution sits behind Departing the Body, replacing the former landscape poster. Both poster objects have rounded corners without profiles or borders. The central home data and bilingual caption describe this same composition. Offscreen/hidden flower suspension, language persistence, keyboard focus, filtering and Escape handling remain shared in EN/RU.

@@ -52,7 +52,7 @@ html[lang=ru] .work-group-header h3{letter-spacing:0;line-height:1.2;font-size:c
 .work-grid .project-media{aspect-ratio:1.15}
 .work-grid .project-media img{object-fit:contain}
 .work-grid .project-info{min-height:84px;align-items:start}
-#selected-interfaces .project-media{aspect-ratio:1.6}
+#selected-interfaces .project-media{aspect-ratio:var(--ratio)}
 .work-grid--two .project-media,#selected-touchdesigner .project-media{aspect-ratio:16/10}
 .work-grid--posters .project-media{aspect-ratio:4/3}
 .work-grid--posters .project-card:nth-child(n+3) .project-media{aspect-ratio:3/4;max-height:650px}
@@ -109,7 +109,7 @@ html[data-motion=reduced] .preview-toggle{display:none}
 @keyframes portrait-light{from{opacity:.68;transform:rotate(-12deg) scale(.96)}to{opacity:1;transform:rotate(-7deg) scale(1.03)}}
 @media(max-width:1100px){.work-group-header{grid-template-columns:1fr 1fr;gap:18px 26px}.work-group-header .text-link{grid-column:2}.work-group-header>div{grid-row:span 2}.work-grid{gap:26px 20px}.work-grid .project-info :is(h2,h4){font-size:14px}.portrait-plaque{gap:14px;padding:14px 18px}.portrait-plaque>span:nth-child(2){font-size:8px}.practice-collage{height:370px}}
 @media(max-width:760px){.work-group+.work-group{margin-top:54px}.work-group-header{grid-template-columns:1fr;gap:14px}.work-group-header>div{grid-row:auto}.work-group-header .text-link{grid-column:auto;justify-self:start}.work-group-header h3{font-size:38px}html[lang=ru] .work-group-header h3{font-size:34px}.work-group-header>p{font-size:13px}.work-grid .project-info{min-height:64px}.work-grid .project-info :is(h2,h4){font-size:15px}.work-grid--three{gap:26px 18px}.work-grid--posters{gap:28px 16px}.work-grid--posters .project-info h4{font-size:13px}.catalog-grid .project-info h2{font-size:12px}.portrait-photo{inset:-1% -5% -1%}.portrait{width:106%;height:117%;left:-3%}.portrait-field{inset:0 6% 3% 6%}.portrait-word{font-size:176px;top:14%;left:0}.portrait-track{inset:-8% -2% auto;width:104%}.portrait-plaque{bottom:22px;left:2%;right:2%;padding:12px 16px;gap:14px}.portrait-plaque>span:first-child{font-size:38px}.portrait-plaque>span:nth-child(2){font-size:8px}.portrait-plaque .asterisk{width:22px;height:22px}.portrait-stage{height:390px;margin-top:22px}.practice-collage{height:370px;margin-top:34px}.preview-play{top:10px;right:10px}.catalog-grid .preview-play{width:36px;height:36px;top:8px;right:8px}}
-@media(max-width:560px){.work-grid--three,.work-grid--two{grid-template-columns:1fr}.work-grid--three .project-media{aspect-ratio:1.3}#selected-interfaces .project-media{aspect-ratio:1.6}#selected-touchdesigner .project-media,.work-grid--two .project-media{aspect-ratio:16/10}.work-grid--posters .project-info{min-height:85px}.practice-collage{height:330px}.work-grid .project-year{display:none}}
+@media(max-width:560px){.work-grid--three,.work-grid--two{grid-template-columns:1fr}.work-grid--three .project-media{aspect-ratio:1.3}#selected-interfaces .project-media{aspect-ratio:var(--ratio)}#selected-touchdesigner .project-media,.work-grid--two .project-media{aspect-ratio:16/10}.work-grid--posters .project-info{min-height:85px}.practice-collage{height:330px}.work-grid .project-year{display:none}}
 @media(max-width:360px){.portrait-stage{height:350px}.portrait-word{font-size:150px}.portrait-plaque>span:first-child{font-size:32px}.portrait-plaque{gap:10px;padding-inline:12px}.practice-collage{height:285px}.work-group-header h3{font-size:34px}html[lang=ru] .work-group-header h3{font-size:30px}}
 
 .project-info :is(h2,h4){margin:0}.work-grid--posters .project-card:nth-child(n+3) .project-media{width:100%;max-height:none}
@@ -173,11 +173,7 @@ html[data-motion=full] .hero.is-in-view .portrait-illumination{animation-play-st
 .selected-heading{padding-bottom:30px;border-bottom:1px solid var(--line);margin-bottom:44px}
 .selected-heading .section-title{white-space:nowrap;font-size:clamp(34px,7vw,100px);line-height:1.1}
 .selected-heading .section-title .accent{display:inline}
-.button{gap:0;padding:13px 24px;border:1px solid transparent;transition:background .22s,color .22s,border-color .22s,box-shadow .16s}
-.button:hover,.button:focus-visible{background:var(--accent);color:var(--ground);border-color:var(--accent);transform:none}
-.button:active{transform:none;box-shadow:inset 0 3px 6px #0005;background:#e9473f}
-.nav-contact:hover,.nav-contact:focus-visible{background:var(--accent);color:var(--ground);border-color:var(--accent)}
-.nav-contact:active{box-shadow:inset 0 2px 5px #0004}
+.button{gap:0;padding:13px 24px;border:1px solid transparent}
 .text-link,.back-link{gap:0}
 .next-project{justify-content:flex-start;gap:40px}
 
@@ -200,10 +196,9 @@ html[data-motion=full] .hero.is-in-view .portrait-illumination{animation-play-st
 .focus-corners i:nth-child(4){left:0;bottom:0;border-left-width:1px;border-bottom-width:1px;transform:translate(-5px,5px)}
 .project-card:focus-within .focus-corners i{opacity:1;transform:none}
 @media(hover:hover) and (pointer:fine){.project-card:hover .focus-corners i{opacity:1;transform:none}}
-.project-card .preview-play{width:44px;height:44px;top:18px;right:18px;border:1px solid #ffffff24;border-radius:8px;background:#101010bd;color:var(--ink);z-index:4;transition:background .2s,color .2s,border-color .2s,box-shadow .15s}
-.project-card .preview-play svg{width:21px;height:21px}
-.project-card .preview-play:is(:hover,:focus-visible){color:var(--accent);border-color:var(--accent);background:#101010ed}
-.project-card .preview-play:active{box-shadow:inset 0 2px 5px #0009;color:var(--accent)}
+.project-card .preview-play{--action-inset:5px;position:absolute;width:44px;height:44px;top:18px;right:18px;border:0;border-radius:7px;background:transparent;color:var(--ink);z-index:4}
+.project-card .preview-play svg{width:16px;height:16px}
+.project-card .preview-play::after{content:'';position:absolute;inset:var(--action-inset);z-index:-2;border-radius:inherit;background:#101010bd;box-shadow:inset 0 0 0 1px #ffffff24;pointer-events:none}
 
 /* Five closed contours form one loop beside the objects, clear of the About copy. */
 .practice-collage{width:100%;height:620px;margin:26px 0 0;overflow:visible}
@@ -211,7 +206,7 @@ html[data-motion=full] .hero.is-in-view .portrait-illumination{animation-play-st
 .collage-piece{border:0;background:none;clip-path:none;filter:drop-shadow(0 13px 12px #0006);transform:translate3d(var(--collage-x,0px),var(--collage-y,0px),0) rotate(var(--angle,0deg))}
 .collage-piece img,.collage-piece--merch img{width:100%;height:100%;object-fit:contain;object-position:center;border-radius:0}
 .collage-piece--poster,.collage-piece--poster-back{height:auto;aspect-ratio:var(--poster-ratio);padding:0;background:transparent;border:0;border-radius:10px;box-shadow:none;overflow:hidden}
-.collage-piece--poster-back{--angle:-6deg;--poster-ratio:1.5;left:12%;top:7%;width:78%;z-index:1}
+.collage-piece--poster-back{--angle:-6deg;--poster-ratio:736/1040;left:35%;top:5%;width:39%;z-index:1}
 .collage-piece--poster{--angle:4deg;--poster-ratio:2000/2829;left:2%;top:24%;right:auto;width:46%;z-index:2}
 .collage-piece--paper{--angle:1deg;left:0;top:64%;width:58%;height:36%;z-index:4}
 .collage-piece--merch{--angle:6deg;right:3%;top:21%;bottom:auto;width:44%;height:71%;z-index:3}
@@ -234,7 +229,7 @@ html[data-motion=full] .hero.is-in-view .portrait-illumination{animation-play-st
  .selected-heading{padding-bottom:22px;margin-bottom:32px}.selected-heading .section-title{font-size:clamp(29px,8.5vw,58px)}html[lang=ru] .selected-heading .section-title{font-size:clamp(27px,7.9vw,54px)}
  .project-card .preview-play{width:44px;height:44px;top:12px;right:12px}.focus-corners{inset:7px}.focus-corners i{width:15px;height:15px}
  .practice-collage{height:475px;max-width:480px;margin:20px auto 0}
- .collage-piece--poster-back{left:8%;top:5%;width:84%}.collage-piece--poster{left:2%;top:27%;height:auto;width:47%}.collage-piece--paper{width:60%;left:0;top:67%;height:31%}.collage-piece--merch{right:3%;top:24%;width:44%;height:67%}.collage-piece--flower{left:66%;bottom:-1%;width:34%;height:34%}
+ .collage-piece--poster-back{left:34%;top:4%;width:40%}.collage-piece--poster{left:2%;top:27%;height:auto;width:47%}.collage-piece--paper{width:60%;left:0;top:67%;height:31%}.collage-piece--merch{right:3%;top:24%;width:44%;height:67%}.collage-piece--flower{left:66%;bottom:-1%;width:34%;height:34%}
  .contact{padding-top:58px}.contact-content{display:block}.contact-upper{padding-right:0}.contact h2{font-size:clamp(40px,10.8vw,60px)}.contact-upper p{margin-top:18px;font-size:13px;max-width:44ch;margin-right:0}.contact-links{margin-top:26px;gap:4px}.contact-link{font-size:clamp(18px,5vw,24px);min-height:56px}.contact .footer{margin-top:34px}.next-project{gap:18px}
 }
 @media(prefers-reduced-motion:reduce){.collage-piece{transform:rotate(var(--angle,0deg))}.project-card .media-surface{transform:none!important;transition:none}.project-card .focus-corners i{transform:none!important;transition:opacity .15s}.motion-ready [data-reveal]{transform:none!important;opacity:1!important;transition:opacity .15s!important}}
@@ -263,3 +258,31 @@ html[lang=ru] .hero h1{font-size:clamp(70px,7.4vw,122px)}
 @media(min-width:761px) and (max-width:1100px){html[lang=ru] .hero h1{font-size:clamp(65px,7.3vw,88px)}}
 @media(max-width:760px){html[lang=ru] .hero h1{font-size:clamp(48px,13.9vw,90px)}}
 @media(max-width:380px){html[lang=ru] .hero h1{font-size:46px}}
+
+/* A bounded red fill travels from the centre; labels and hit areas stay still. */
+.action-fill{position:relative;isolation:isolate;overflow:hidden;border-radius:6px;transition:color .25s,border-color .25s,box-shadow .12s}
+.action-fill::before{content:'';position:absolute;inset:var(--action-inset,0px);z-index:-1;border-radius:inherit;background:var(--accent);clip-path:circle(0% at 50% 50%);pointer-events:none;transition:clip-path .28s cubic-bezier(.22,.61,.36,1),box-shadow .12s}
+.action-fill:is(:hover,:focus-visible)::before{clip-path:circle(72% at 50% 50%);transition-duration:.68s,.12s}
+.action-fill:is(:hover,:focus-visible){color:var(--ground);border-color:var(--accent);transform:none}
+.action-fill:active{transform:none;box-shadow:inset 0 3px 6px #0005}
+.action-fill:active::before{box-shadow:inset 0 3px 6px #0005}
+.button.action-fill:is(:hover,:focus-visible,:active){background:var(--ink)}
+.button--outline.action-fill{border-color:#77716a}
+.button--outline.action-fill:is(:hover,:focus-visible,:active),.nav-contact.action-fill:is(:hover,:focus-visible,:active){background:transparent}
+.text-link.action-fill{padding-inline:10px}
+.text-link.action-fill:is(:hover,:focus-visible){color:var(--ground);border-color:var(--accent)}
+.menu-button.action-fill{padding-inline:10px}
+.menu-button.action-fill .menu-lines:before,.menu-button.action-fill .menu-lines:after{background:currentColor}
+.filters .action-fill:is(:hover,:focus-visible){color:var(--ground)}
+.preview-toggle.action-fill{padding-inline:10px;border:1px solid var(--line);border-radius:6px}
+.preview-toggle.action-fill:is(:hover,:focus-visible){color:var(--ground);border-color:var(--accent)}
+.project-card .preview-play.action-fill:is(:hover,:focus-visible,:active){background:transparent;color:var(--ground);box-shadow:none}
+.lightbox .lightbox-close.action-fill{position:absolute;min-width:44px;min-height:44px;background:var(--ground);color:var(--ink)}
+.lightbox .lightbox-close.action-fill:is(:hover,:focus-visible){color:var(--ground)}
+.image-zoom:is(:hover,:focus-visible) .zoom-label.action-fill{color:var(--ground)}
+.image-zoom:is(:hover,:focus-visible) .zoom-label.action-fill::before{clip-path:circle(72% at 50% 50%);transition-duration:.68s,.12s}
+@media(prefers-reduced-motion:reduce){
+ .action-fill::before{clip-path:none;opacity:0;transition:opacity .15s,box-shadow .12s}
+ .action-fill:is(:hover,:focus-visible)::before{clip-path:none;opacity:1;transition-duration:.15s,.12s}
+ .image-zoom:is(:hover,:focus-visible) .zoom-label.action-fill::before{clip-path:none;opacity:1;transition-duration:.15s,.12s}
+}

@@ -111,12 +111,12 @@
   ],
   "collage": [
     {
-      "anchor": "excellent-shot",
-      "image": 0,
+      "anchor": "glorious-evolution",
+      "image": 1,
       "position": "poster-back",
-      "asset": "v2/excellent-shot-01.webp",
+      "asset": "v2/glorious-evolution-02.webp",
       "width": 736,
-      "height": 485,
+      "height": 1040,
       "depth": 10
     },
     {
