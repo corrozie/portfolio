@@ -1,5 +1,4 @@
 const root = document.documentElement;
-const systemReduced = matchMedia('(prefers-reduced-motion: reduce)');
 const finePointer = matchMedia('(hover: hover) and (pointer: fine)');
 const copy = JSON.parse(document.querySelector('#client-i18n')?.textContent || '{}');
 root.classList.add('motion-ready');
@@ -82,13 +81,7 @@ document.querySelectorAll('[data-preview-toggle]').forEach(button => button.addE
   });
   syncPreviews();
 }));
-function refreshSystemMotion() {
-  root.dataset.motion = systemReduced.matches ? 'reduced' : 'full';
-  syncPreviews();
-  dispatchEvent(new Event('portfolio:motionchange'));
-}
-systemReduced.addEventListener('change',refreshSystemMotion);
-addEventListener('pageshow',event => { if (event.persisted) {root.dataset.intro='settled';refreshSystemMotion();} });
+addEventListener('pageshow',event => { if (event.persisted) {root.dataset.intro='settled';syncPreviews();} });
 document.addEventListener('visibilitychange',() => {root.classList.toggle('motion-suspended',document.hidden);syncPreviews();});
 
 const filterButtons = [...document.querySelectorAll('[data-filter]')];

@@ -28,7 +28,7 @@ The owner's brief is the design authority. Preserve the nearly black ground, war
 
 ## Composition
 
-Header, hero, section rules, artwork and footer align to one centered wrapper. The hero pairs large two-line naming with the original portrait, a circular red field, a complete orbit and a single readable Corrozie word behind the image. A shared mask constrains the coat while preserving the original head contour above the circle. Overscan keeps the source canvas edges outside the mask in every motion state. No foreground nameplate is used. Mobile keeps the copy-then-portrait arrangement.
+Header, hero, section rules, artwork and footer align to one centered wrapper. The hero pairs large two-line naming with the original portrait, a circular red field, a complete orbit and a single readable Corrozie word behind the image. The red field and coat clip reference one SVG circle and share one transform, so their boundary stays registered during pointer and scroll motion. Illumination moves inside the field independently. The original head contour remains above the circle. Overscan keeps the source canvas edges outside the mask in every motion state. No foreground nameplate is used. Mobile keeps the copy-then-portrait arrangement.
 
 Selected Work is organized into six semantic chapters: interfaces, two identity series, posters, films and TouchDesigner. Equal triptychs share a header, media sizes, caption alignment and case link. Posters form two complete rows by format; films are paired. Natural artwork colors and complete compositions remain visible. At narrow widths triptychs stack, avoiding orphan cards. The catalog retains every source record with natural-ratio media.
 
@@ -52,6 +52,6 @@ Native scroll progress independently moves the portrait field, brand word, orbit
 
 A small supplementary ring follows a fine pointer, expanding with a project/play label over media; the native cursor and text selection remain intact. Button dots and arrow respond within stationary link hit areas. No custom cursor is shown on touch screens.
 
-Motion follows prefers-reduced-motion, with no site-motion control or stored override. The old motion key is removed; language persistence is untouched. Reduced mode has no spatial parallax or autoplay, retains the complete composition and allows deliberate manual film playback. Existing previews remain muted, visible-only and pausable, with native controls for full films. Background rendering stops when hidden, and the portrait loop pauses offscreen.
+The owner explicitly chose automatic full motion on this portfolio, including when the system requests reduced motion. The head script applies that site policy before paint; there is no site-motion switch or stored motion preference, and OS settings are never changed. The old motion key is removed; language persistence is untouched. Existing previews remain muted, visible-only and pausable, with native controls for full films. Background rendering stops when hidden, and the portrait loop pauses offscreen.
 
 Keyboard focus uses the existing red outline. Navigation and image enlargement keep Escape handling and focus restoration. All new graphics are decorative and hidden from assistive technology; both languages use the same structure and assets.

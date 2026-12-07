@@ -1,8 +1,9 @@
-// Motion follows the system. Retire only the old motion preference; keep language untouched.
+// The owner chose automatic full motion for this portfolio, including on reduced-motion systems.
+// Retire the old site toggle without touching the visitor's language preference or OS settings.
 (() => {
   const root = document.documentElement;
   try { localStorage.removeItem('corrozie.motion'); } catch {}
-  root.dataset.motion = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'reduced' : 'full';
+  root.dataset.motion = 'full';
   let restoringRussian = false;
   try { restoringRussian = root.lang === 'en' && localStorage.getItem('corrozie.language') === 'ru'; } catch {}
   if (root.dataset.route === '' && !restoringRussian) {
