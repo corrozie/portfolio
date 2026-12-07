@@ -163,6 +163,7 @@ a.button .arrow{transform:translate(var(--button-x,0px),var(--button-y,0px));tra
 .button-points{position:absolute;inset:0;pointer-events:none;overflow:visible}
 .button-points i{position:absolute;right:25px;top:50%;width:3px;height:3px;background:var(--accent);border-radius:50%;opacity:0;translate:var(--button-x,0px) var(--button-y,0px);transition:opacity .2s,transform .25s}
 .button-points i:nth-child(1){--dx:16px;--dy:-12px}.button-points i:nth-child(2){--dx:20px;--dy:10px}.button-points i:nth-child(3){--dx:-12px;--dy:14px}.button-points i:nth-child(4){--dx:-18px;--dy:-12px}
+.button-points i{background:currentColor}
 html[data-motion=full] a.button:hover .button-points i{opacity:1;transform:translate(var(--dx),var(--dy))}
 html[data-motion=full] a.button.is-pulsing .button-points i{animation:button-impulse .4s var(--ease) both}
 @keyframes button-impulse{from{opacity:1;transform:translate(var(--dx),var(--dy))}to{opacity:0;transform:translate(calc(var(--dx)*2.1),calc(var(--dy)*2.1))}}
