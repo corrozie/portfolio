@@ -46,20 +46,16 @@ Open with a strong cover and concise role/context metadata, then explain the tas
 
 ## Interaction
 
-The approved portrait markup, source pixels and update calculation stay unchanged. Its existing automatic full-motion policy remains; no site motion switch or OS setting change is introduced. Session guards keep the introductory sequence from replaying during language changes or return navigation.
+About and contacts have no decorative background loop or contact star. The approved portrait source, mask and motion calculation remain; Corrozie lettering is about10% smaller and shifted slightly away from the name while remaining behind the head. Russian hero name sizes are separately reduced about10% to match the English version’s breathing room.
 
-All decorative arrows and their circular backplates are removed. A native cursor, four red focus corners and small movement of inner media communicate card interaction. Text and click targets remain fixed. Buttons use fill/text/border feedback and a brief inset press without particles.
+Cards keep stationary hit areas and labels. Hover adds a2.5% inner-media zoom and20% black overlay over about half a second, alongside the red focus corners. Small pointer displacement stays inside the zoom reserve. Keyboard focus receives equivalent feedback; reduced motion retains the colour feedback without spatial zoom. No particles, cursor label or decorative arrows appear.
 
-A single five-contour closed ribbon occupies the free area beside About on wide screens, and the side of the collage on smaller screens. A fourteen-second continuous drift combines with bounded, reversible native-scroll parallax. It pauses outside the viewport or in hidden tabs. No ray bundles, intersection nodes or stray open ends remain.
+## Artwork presentation
 
-The contact block pairs heading and description on the left with direct email and Telegram links on the right. A compact star belongs to the heading area. It rotates over thirty-six seconds while its eight rays open, hold and return over nine seconds. Local SVG transforms preserve the centre and move each ray along its own direction. New decorative spatial movement stops under reduced motion, preserving the assembled star and complete layout.
+All artwork is shown without a grey matte, border or padded frame. Cards use one fourteen-pixel rounded aperture with image/poster/video occupying the same bounds; default media is not scaled down. Source aspect ratios set card heights, including the masonry catalogue. The two poster pairs share a common displayed height in each row, with widths proportional to their original formats. Portrait previews are bounded to a comfortable720px height on large screens. No poster is cropped in its resting state.
 
-## Media and objects
+Case covers and enlargement buttons size to the actual artwork (retaining existing840/1050px height limits through aspect-based width), with transparent surroundings and rounded image corners. The lightbox has no visible container frame; functional close controls remain.
 
-Cards use a stationary fourteen-pixel outer mask. Cover images and video share one aperture and one slightly overscanned inner surface; images never scale down to expose square corners. Contained artwork has eight pixels of inset and a six-pixel aperture radius, with a further four-pixel safety area and matching two-pixel inner radius. Original artwork remains fully visible. Still and moving media use identical coordinates and fit policy.
+Each preview retains a separate44px play/pause button outside the project link, with18px desktop and12px phone insets and a quiet translucent fill. Hover/focus use red; playback controls and project navigation remain independent.
 
-Every preview retains a separate forty-four-pixel play/pause button outside the project link. Insets are eighteen pixels on desktop and twelve on phones. A quiet translucent dark fill replaces the persistent red border; hover and keyboard focus use red. The redundant Motion preview badge is removed everywhere. Controls do not overlap focus corners or trigger case navigation.
-
-The collage has two real posters (I’m An Excellent Shot behind Departing the Body), a Saint Petersburg notebook, the black EchoWave tote and the existing transparent animated flower excerpt. Thin dark profiles, inner edges and restrained shadows frame the posters. The tote alpha follows the photographed black fabric edge and open handles; original folds and lettering are retained. Rear-to-front scroll depths are10/18/52/66/94, reduced on phones; the flower still replaces animation offscreen, in hidden tabs and under reduced motion. All five objects retain case links.
-
-Keyboard focus, Escape handling, filter state and language persistence remain shared in EN/RU. Graphics are decorative and hidden from assistive technology.
+The About collage retains its five original objects, source imagery, transparent flower animation and reversible depth. The poster objects now have rounded corners without profiles or borders. Offscreen/hidden flower suspension, language persistence, keyboard focus, filtering and Escape handling remain shared in EN/RU.

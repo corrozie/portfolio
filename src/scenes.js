@@ -6,9 +6,7 @@
   const enabled = () => root.dataset.motion === 'full';
   const hero = document.querySelector('.hero');
   const calm = matchMedia('(prefers-reduced-motion: reduce)');
-  const forms = [...document.querySelectorAll('.ribbon-form')];
   const collage = document.querySelector('.practice-collage');
-  const emblem = document.querySelector('.contact-emblem');
   const clamp = (v,a=0,b=1) => Math.min(b,Math.max(a,v));
   const set = (el,key,value) => el?.style.setProperty(key,value);
   const targets = {x:0,y:0};
@@ -33,12 +31,6 @@
       }
     }
     const decorActive=active&&!calm.matches;
-    for(const group of forms){
-      const box=group.parentElement.getBoundingClientRect();if(box.bottom< -100||box.top>vh+100)continue;
-      const p=clamp((vh-box.top)/(vh+box.height));
-      set(group,'--form-y',decorActive?(p-.5)*90*factor+'px':'0px');
-      set(group,'--form-rotate',decorActive?(p-.5)*18+'deg':'0deg');
-    }
     if(collage){
       const box=collage.getBoundingClientRect();
       if(box.bottom> -100&&box.top<vh+100){
@@ -67,7 +59,7 @@
     const media=card.querySelector('.project-media');
     card.addEventListener('pointermove',event=>{
       if(!fine.matches||calm.matches)return;
-      const box=media.getBoundingClientRect();const amp=media.dataset.fit==='contain'?2:3;
+      const box=media.getBoundingClientRect();const amp=Math.min(2,box.width*.006);
       set(media,'--media-x',clamp((event.clientX-box.left)/box.width*2-1,-1,1)*amp+'px');
       set(media,'--media-y',clamp((event.clientY-box.top)/box.height*2-1,-1,1)*amp+'px');
     },{passive:true});
@@ -77,9 +69,7 @@
   const onScreen=new Set();
   movingObjects.forEach(img=>img.dataset.still=img.getAttribute('src'));
   function syncObjects(){for(const img of movingObjects){const src=!document.hidden&&!calm.matches&&onScreen.has(img)?img.dataset.collageAnimation:img.dataset.still;if(img.getAttribute('src')!==src)img.src=src;}}
-  const observer=new IntersectionObserver(entries=>{for(const entry of entries){if(entry.target===emblem||entry.target.classList.contains('ribbon-form'))entry.target.classList.toggle('is-in-view',entry.isIntersecting);else if(entry.isIntersecting)onScreen.add(entry.target);else onScreen.delete(entry.target);}syncObjects();});
-  if(emblem)observer.observe(emblem);
-  forms.forEach(form=>observer.observe(form));
+  const observer=new IntersectionObserver(entries=>{for(const entry of entries){if(entry.isIntersecting)onScreen.add(entry.target);else onScreen.delete(entry.target);}syncObjects();});
   movingObjects.forEach(img=>observer.observe(img));
   // CSS entrance is finite and leaves the content visible even if this script fails.
   if(root.dataset.intro==='play')setTimeout(()=>{root.dataset.intro='settled';},1500);
