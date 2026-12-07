@@ -17,6 +17,9 @@ for(const [file,html] of cache){
  assert(html.includes(`<html lang="${lang}"`),label+': document language');
  assert(!html.includes('undefined'),label+': unresolved copy');
  assert(!html.includes('data-motion-toggle'),label+': removed motion switch');
+ const nonCardMarkup=html.replace(/<span class="project-open">[\s\S]*?<\/svg><\/span>/g,'');
+ assert(!nonCardMarkup.includes('class="arrow"'),label+': decorative arrow outside a work card');
+ assert(!html.includes('contact-finale')&&!html.includes('section-trail'),label+': retired decoration');
  assert(!html.includes('portrait-plaque'),label+': removed portrait nameplate');
  assert(!/Дарычев|Дари́чев|Darycheva/.test(html),label+': incorrect surname');
  assert(html.includes(`data-language="${lang}" hreflang="${lang}" aria-label=`)&&html.includes('aria-current="true"'),label+': active language');
@@ -26,7 +29,7 @@ for(const [file,html] of cache){
  const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
  assert(new Set(ids).size===ids.length,label+': duplicate ids');
  assert(!/https?:[^"'<>\s]*(?:amazonaws|X-Amz-|secure.notion-static)/i.test(html),label+': temporary media URL');
- for(const m of html.matchAll(/(?:href|src|poster|data-src|data-image)="([^"]+)"/g)){
+ for(const m of html.matchAll(/(?:href|src|poster|data-src|data-image|data-collage-animation)="([^"]+)"/g)){
   const ref=m[1].replace(/&amp;/g,'&');
   if(ref.startsWith('#')){assert(ids.includes(ref.slice(1)),label+': missing anchor '+ref);continue;}
   if(!ref.startsWith('/portfolio/'))continue;

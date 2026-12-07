@@ -111,24 +111,41 @@
   ],
   "collage": [
     {
-      "anchor": "saint-petersburg-notebooks",
-      "image": 0,
-      "position": "paper"
-    },
-    {
       "anchor": "departing-the-body",
       "image": 0,
-      "position": "poster"
+      "position": "poster",
+      "asset": "v2/departing-the-body-01.webp",
+      "width": 2000,
+      "height": 2829,
+      "depth": 18
+    },
+    {
+      "anchor": "saint-petersburg-notebooks",
+      "image": 2,
+      "position": "paper",
+      "asset": "collage/petersburg-notebook.webp",
+      "width": 1100,
+      "height": 883,
+      "depth": 52
     },
     {
       "anchor": "echowave-merch",
       "image": 0,
-      "position": "merch"
+      "position": "merch",
+      "asset": "collage/echowave-tote.webp",
+      "width": 688,
+      "height": 1250,
+      "depth": 66
     },
     {
       "anchor": "audio-reactive-flowers",
       "image": 0,
-      "position": "flower"
+      "position": "flower",
+      "asset": "collage/audio-reactive-flowers.webp",
+      "animation": "collage/audio-reactive-flowers-loop.webp",
+      "width": 474,
+      "height": 359,
+      "depth": 94
     }
   ]
 }

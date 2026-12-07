@@ -48,7 +48,6 @@ export default {
       "Selected",
       "work"
     ],
-    "selectedIntro": "Interfaces, identities, posters and moving images. Selected projects, grouped by the way I work.",
     "viewAll": "Explore all projects",
     "aboutTitle": [
       "The person",
@@ -150,10 +149,7 @@ export default {
     "previewPause": "Pause previews",
     "previewResume": "Play previews",
     "playPreview": "Play preview: {title}",
-    "pausePreview": "Pause preview: {title}",
-    "cursorProject": "View project",
-    "cursorPlay": "Play",
-    "cursorPause": "Pause"
+    "pausePreview": "Pause preview: {title}"
   },
   "v2": {
     "works": {
@@ -176,7 +172,7 @@ export default {
     "previewPause": "Pause previews",
     "previewResume": "Play previews",
     "practice": "Different media. One visual language.",
-    "practiceNote": "Fragments of my Saint Petersburg, EchoWave, Departing the Body and TouchDesigner projects.",
+    "practiceNote": "Departing the Body, a Saint Petersburg notebook, an EchoWave tote and a moving excerpt from Audio Reactive Flowers.",
     "scope": "My contribution",
     "context": "Context",
     "image": "Image",

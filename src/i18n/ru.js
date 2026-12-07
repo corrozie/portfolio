@@ -48,7 +48,6 @@ export default {
       "Избранные",
       "проекты"
     ],
-    "selectedIntro": "Интерфейсы, айдентика, постеры и motion. Избранные проекты, собранные по направлениям.",
     "viewAll": "Все проекты",
     "aboutTitle": [
       "Человек",
@@ -151,10 +150,7 @@ export default {
     "previewPause": "Остановить превью",
     "previewResume": "Запустить превью",
     "playPreview": "Запустить превью: {title}",
-    "pausePreview": "Остановить превью: {title}",
-    "cursorProject": "Смотреть проект",
-    "cursorPlay": "Смотреть",
-    "cursorPause": "Пауза"
+    "pausePreview": "Остановить превью: {title}"
   },
   "v2": {
     "works": {
@@ -183,7 +179,7 @@ export default {
     "previewPause": "Остановить превью",
     "previewResume": "Запустить превью",
     "practice": "Разные форматы. Единый визуальный язык.",
-    "practiceNote": "Фрагменты моих проектов: Санкт-Петербург, EchoWave, Departing the Body и TouchDesigner.",
+    "practiceNote": "Departing the Body, блокнот Санкт-Петербурга, шопер EchoWave и анимированный фрагмент Audio Reactive Flowers.",
     "scope": "Мой вклад",
     "context": "Контекст",
     "image": "Изображение",
