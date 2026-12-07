@@ -111,6 +111,15 @@
   ],
   "collage": [
     {
+      "anchor": "excellent-shot",
+      "image": 0,
+      "position": "poster-back",
+      "asset": "v2/excellent-shot-01.webp",
+      "width": 736,
+      "height": 485,
+      "depth": 10
+    },
+    {
       "anchor": "departing-the-body",
       "image": 0,
       "position": "poster",
@@ -132,8 +141,8 @@
       "anchor": "echowave-merch",
       "image": 0,
       "position": "merch",
-      "asset": "collage/echowave-tote.webp",
-      "width": 688,
+      "asset": "collage/echowave-tote-cutout.webp",
+      "width": 674,
       "height": 1250,
       "depth": 66
     },

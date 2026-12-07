@@ -179,7 +179,7 @@ export default {
     "previewPause": "Остановить превью",
     "previewResume": "Запустить превью",
     "practice": "Разные форматы. Единый визуальный язык.",
-    "practiceNote": "Departing the Body, блокнот Санкт-Петербурга, шопер EchoWave и анимированный фрагмент Audio Reactive Flowers.",
+    "practiceNote": "I’m An Excellent Shot и Departing the Body, блокнот Санкт-Петербурга, шопер EchoWave и анимированный фрагмент Audio Reactive Flowers.",
     "scope": "Мой вклад",
     "context": "Контекст",
     "image": "Изображение",

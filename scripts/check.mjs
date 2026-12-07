@@ -17,8 +17,7 @@ for(const [file,html] of cache){
  assert(html.includes(`<html lang="${lang}"`),label+': document language');
  assert(!html.includes('undefined'),label+': unresolved copy');
  assert(!html.includes('data-motion-toggle'),label+': removed motion switch');
- const nonCardMarkup=html.replace(/<span class="project-open">[\s\S]*?<\/svg><\/span>/g,'');
- assert(!nonCardMarkup.includes('class="arrow"'),label+': decorative arrow outside a work card');
+ assert(!html.includes('class="arrow"')&&!html.includes('project-open'),label+': decorative arrow/icon');
  assert(!html.includes('contact-finale')&&!html.includes('section-trail'),label+': retired decoration');
  assert(!html.includes('portrait-plaque'),label+': removed portrait nameplate');
  assert(!/Дарычев|Дари́чев|Darycheva/.test(html),label+': incorrect surname');

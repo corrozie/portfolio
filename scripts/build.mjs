@@ -12,7 +12,6 @@ const runtime = name => asset(name) + '?v=' + version;
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const json = value => JSON.stringify(value).replace(/</g, '\\u003c');
 const lines = values => values.map(esc).join('<br>');
-const cardArrow = () => `<svg class="arrow" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14" stroke="currentColor" stroke-width="1.5"/></svg>`;
 const mark = '<svg class="asterisk" viewBox="0 0 28 28" fill="none" aria-hidden="true"><path d="M14 1v26M1 14h26M5 5l18 18M5 23 23 5" stroke="currentColor" stroke-width="2"/></svg>';
 
 function renderSite(lang) {
@@ -30,12 +29,8 @@ function renderSite(lang) {
       <a class="nav-contact" href="${url('')}#contact">${esc(t.nav.contact)}</a>
     </nav>${languageSwitch(route)}<button class="menu-button" data-menu aria-controls="navigation" aria-expanded="false">${esc(t.nav.menu)}<span class="menu-lines" aria-hidden="true"></span></button></div>
   </header>`;
-  const contact = () => `<section class="contact wrap" id="contact" aria-labelledby="contact-title">
-    <div class="contact-emblem" aria-hidden="true"><svg viewBox="-150 -150 300 300" fill="none"><g class="emblem-spin">${Array.from({length:8},(_,i)=>`<g transform="rotate(${i*45})"><path class="emblem-ray" style="--tilt:${i%2?7:-7}deg" d="M0 0H106" stroke="currentColor" stroke-width="1.25"/></g>`).join('')}</g></svg></div>
-    <div class="contact-content"><div class="contact-upper"><h2 id="contact-title">${esc(t.contact.title[0])}<br><span>${esc(t.contact.title[1])}</span></h2><p>${lines(t.contact.intro)}</p></div>
-    <div class="contact-links"><a class="contact-link" href="mailto:${profile.email}">${profile.email}</a><a class="contact-link" href="${profile.telegram}" target="_blank" rel="noopener noreferrer">${esc(t.contact.telegram)}</a></div></div>
-    <footer class="footer"><span>© ${new Date().getUTCFullYear()} ${esc(profile.name)}<br>${esc(t.contact.discipline)}</span><a href="#top">${esc(t.contact.top)}</a></footer>
-  </section>`;
+  const emblem = () => `<div class="contact-emblem" aria-hidden="true"><svg viewBox="0 0 320 320" fill="none"><g transform="translate(160 160)"><g class="emblem-spin">${Array.from({length:8},(_,i)=>`<g transform="rotate(${i*45})"><g class="emblem-ray" style="--spread:${i%2?34:42}px"><path d="M0 0H98" stroke="currentColor" stroke-width="2"/></g></g>`).join('')}</g></g></svg></div>`;
+  const contact = () => `<section class="contact wrap" id="contact" aria-labelledby="contact-title"><div class="contact-content"><div class="contact-upper"><h2 id="contact-title">${esc(t.contact.title[0])}<br><span>${esc(t.contact.title[1])}</span></h2>${emblem()}<p>${lines(t.contact.intro)}</p></div><div class="contact-links"><a class="contact-link" href="mailto:${profile.email}">${profile.email}</a><a class="contact-link" href="${profile.telegram}" target="_blank" rel="noopener noreferrer">${esc(t.contact.telegram)}</a></div></div><footer class="footer"><span>© ${new Date().getUTCFullYear()} ${esc(profile.name)}<br>${esc(t.contact.discipline)}</span><a href="#top">${esc(t.contact.top)}</a></footer></section>`;
   const layout = ({ title, description, body, route = '', image = 'assets/og-cover.jpg', type = 'website' }) => `<!doctype html>
   <html lang="${lang}" id="top" data-motion="reduced" data-type="service" data-base="${siteBase}" data-route="${esc(route)}"><head>
     <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101010"><meta name="color-scheme" content="dark"><meta name="page-type" content="service"><meta name="site-kind" content="other">
@@ -50,10 +45,10 @@ function renderSite(lang) {
   const previewImage = record => record.caseSlug === 'metalcore-poster' ? record.images[1] : record.images[0];
   const preview = record => {
     const image = previewImage(record);
-    return `${img(image, { sizes: '(max-width:760px) 44vw, 48vw' })}${record.video ? `<video data-preview data-src="${asset('assets/' + (record.video.preview || record.video.file))}" poster="${asset('assets/' + record.video.poster)}" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video><span class="media-type">${esc(t.v2.live)}</span>` : ''}<span class="focus-corners" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="project-open">${cardArrow()}</span>`;
+    return `<div class="media-aperture"><div class="media-surface">${img(image, { sizes: '(max-width:760px) 44vw, 48vw' })}${record.video ? `<video data-preview data-src="${asset('assets/' + (record.video.preview || record.video.file))}" poster="${asset('assets/' + record.video.poster)}" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>` : ''}</div></div><span class="focus-corners" aria-hidden="true"><i></i><i></i><i></i><i></i></span>`;
   };
   const card = (record, catalog = false) => `<article class="project-card" data-record-id="${record.id}"${catalog ? ` data-category="${record.category}"` : ''}><a class="project-card-link" href="${workUrl(record)}">
-    <div class="project-media" style="--ratio:${previewImage(record).width / previewImage(record).height};--fit:${previewImage(record).fit || 'contain'}">${preview(record)}</div>
+    <div class="project-media" data-fit="${record.video ? 'cover' : previewImage(record).fit || 'contain'}" style="--ratio:${record.video ? record.video.width / record.video.height : previewImage(record).width / previewImage(record).height};--fit:${record.video ? 'cover' : previewImage(record).fit || 'contain'}">${preview(record)}</div>
     <div class="project-info"><div><${catalog ? 'h2' : 'h4'}>${esc(record.title)}</${catalog ? 'h2' : 'h4'}><p>${esc(record.categoryLabel)}</p></div><span class="project-year">${esc(record.year)}</span></div></a>${record.video ? `<button class="preview-play" data-preview-play hidden aria-pressed="false" aria-label="${esc(t.v2.playPreview.replace('{title}',record.title))}" data-preview-title="${esc(record.title)}"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path class="play-icon" d="m9 5 10 7-10 7V5Z" stroke="currentColor" stroke-width="1.5"/><path class="pause-icon" d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="2"/></svg></button>` : ''}</article>`;
   const selected = () => homeGroups.map(group => {
     const destination = group.caseSlug ? 'work/' + group.caseSlug + '/' : group.route;
@@ -61,8 +56,15 @@ function renderSite(lang) {
   }).join('');
   const previewToggle = () => `<button class="preview-toggle" data-preview-toggle aria-pressed="false">${esc(t.v2.previewPause)}</button>`;
   const stat = (count, label) => `<span><strong>${count}</strong> ${esc(typeof label === 'string' ? label : label[new Intl.PluralRules(lang).select(count)] || label.other)}</span>`;
-  const pageForms = () => `<div class="page-forms" aria-hidden="true">${[0,1,2].map(n=>`<svg class="ray-form ray-form--${n}" viewBox="0 0 400 400" fill="none">${[-1,0,1].map(layer=>`<g transform="translate(${200+layer*26} ${200+layer*18}) rotate(${18+layer*6}) scale(1 .72)">${Array.from({length:8},(_,i)=>{const a=i*Math.PI/4;return `<path d="M0 0L${Math.cos(a)*170} ${Math.sin(a)*170}"/>`}).join('')}</g>`).join('')}</svg>`).join('')}</div>`;
-  const home = () => layout({ title:t.home.title, description:t.home.description, body:`<main id="main" class="home-main">${pageForms()}
+  const ribbonForm = () => {
+    const contours=Array.from({length:5},(_,k)=>{
+      const points=Array.from({length:16},(_,i)=>{const a=i*Math.PI/8,rx=117+k*8,ry=254+k*8;return [240+rx*Math.cos(a)+54*Math.sin(a)+26*Math.sin(2*a)+k*3,330+ry*Math.sin(a)+14*Math.cos(2*a)+k*2];});
+      const at=i=>points[(i+points.length)%points.length];
+      return '<path d="M'+points[0].join(' ')+points.map((p,i)=>{const [a,b,c,d]=[at(i-1),p,at(i+1),at(i+2)];return 'C'+[b[0]+(c[0]-a[0])/6,b[1]+(c[1]-a[1])/6,c[0]-(d[0]-b[0])/6,c[1]-(d[1]-b[1])/6,c[0],c[1]].map(v=>v.toFixed(2)).join(' ');}).join('')+'Z"/>';
+    }).join('');
+    return `<div class="ribbon-form" aria-hidden="true"><svg viewBox="0 0 480 660" preserveAspectRatio="none" fill="none"><g class="ribbon-drift">${contours}</g></svg></div>`;
+  };
+  const home = () => layout({ title:t.home.title, description:t.home.description, body:`<main id="main" class="home-main">
     <section class="hero wrap" aria-labelledby="hero-title">
       <div class="hero-copy"><h1 id="hero-title" data-enter style="--delay:.05s">${t.nameLines.map(name => `<span>${esc(name)}</span>`).join('')}</h1><p class="hero-discipline" data-enter style="--delay:.2s">${esc(t.home.discipline)}</p>
         <p class="hero-intro" data-enter style="--delay:.3s">${lines(t.home.intro)}</p>
@@ -76,7 +78,7 @@ function renderSite(lang) {
       <div class="work-groups">${selected()}</div><div class="section-end"><a class="button" href="${url('work/')}">${esc(t.home.viewAll)}</a><span>${stat(records.length,t.v2.works)} · ${stat(projects.length,t.v2.cases)}</span></div>
     </section>
     <section class="about wrap section" id="about" aria-labelledby="about-title"><div class="about-visual" data-reveal><h2 id="about-title">${esc(t.home.aboutTitle[0])}<br><span class="accent ${lang === 'ru' ? 'keep-line' : ''}">${t.home.aboutTitle[1].map(esc).join('<br>')}</span></h2>
-      <div class="practice-collage">${collage.map(item=>`<a class="collage-piece collage-piece--${item.position}" data-depth="${item.depth}" href="${workUrl(item.record)}" aria-label="${esc(item.record.title)}"><img src="${asset('assets/'+item.asset)}"${item.animation ? ` data-collage-animation="${asset('assets/'+item.animation)}"` : ''} alt="${esc(item.record.title)}" loading="lazy" decoding="async" width="${item.width}" height="${item.height}"></a>`).join('')}</div><p class="practice-note">${esc(t.v2.practiceNote)}</p>
+      <div class="practice-collage">${ribbonForm()}${collage.map(item=>`<a class="collage-piece collage-piece--${item.position}" data-depth="${item.depth}" style="--poster-ratio:${item.width}/${item.height}" href="${workUrl(item.record)}" aria-label="${esc(item.record.title)}"><img src="${asset('assets/'+item.asset)}"${item.animation ? ` data-collage-animation="${asset('assets/'+item.animation)}"` : ''} alt="${esc(item.record.title)}" loading="lazy" decoding="async" width="${item.width}" height="${item.height}"></a>`).join('')}</div><p class="practice-note">${esc(t.v2.practiceNote)}</p>
     </div><div class="about-copy" data-reveal><p class="about-lead">${esc(t.home.aboutLead)}</p>${t.home.aboutBody.map(p => `<p>${esc(p)}</p>`).join('')}<div class="skills"><div><h3>${esc(t.home.skillsTitle)}</h3>${t.home.skills.map(p => `<p>${esc(p)}</p>`).join('')}</div><div><h3>${esc(t.home.toolsTitle)}</h3>${t.home.tools.map(p => `<p>${esc(p)}</p>`).join('')}</div></div><div class="experience">${t.home.experience.map(item => `<div><span>${esc(item.period)}</span><h3>${esc(item.title)}</h3><p>${esc(item.text)}</p></div>`).join('')}</div><a class="text-link" href="${resume}" download>${esc(t.home.resume)}</a></div></section>
   </main>` });
   const index = () => layout({ title:t.catalog.title, description:t.catalog.description, route:'work/', body:`<main id="main" class="wrap section catalog"><div class="catalog-header"><h1>${esc(t.catalog.heading)}<span class="accent">.</span></h1><p>${esc(t.catalog.intro)}</p></div>

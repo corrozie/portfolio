@@ -172,7 +172,7 @@ export default {
     "previewPause": "Pause previews",
     "previewResume": "Play previews",
     "practice": "Different media. One visual language.",
-    "practiceNote": "Departing the Body, a Saint Petersburg notebook, an EchoWave tote and a moving excerpt from Audio Reactive Flowers.",
+    "practiceNote": "I’m An Excellent Shot and Departing the Body, a Saint Petersburg notebook, an EchoWave tote and a moving excerpt from Audio Reactive Flowers.",
     "scope": "My contribution",
     "context": "Context",
     "image": "Image",
