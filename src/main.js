@@ -4,7 +4,7 @@ const finePointer = matchMedia('(hover: hover) and (pointer: fine)');
 const copy = JSON.parse(document.querySelector('#client-i18n')?.textContent || '{}');
 root.classList.add('motion-ready');
 const motionEnabled = () => root.dataset.motion === 'full';
-const savedMotion = () => { try { return localStorage.getItem('corrozie.motion'); } catch { return null; } };
+
 
 const menu = document.querySelector('[data-menu]');
 const nav = document.querySelector('#navigation');
@@ -25,32 +25,6 @@ const reveal = 'IntersectionObserver' in window ? new IntersectionObserver(entri
   }
 },{threshold:.1,rootMargin:'0px 0px -35px 0px'}) : null;
 document.querySelectorAll('[data-reveal]').forEach(element => reveal ? reveal.observe(element) : element.classList.add('is-visible'));
-
-const hero = document.querySelector('.hero');
-let pointerFrame = 0;
-hero?.addEventListener('pointermove',event => {
-  if (!motionEnabled() || !finePointer.matches || pointerFrame) return;
-  pointerFrame = requestAnimationFrame(() => {
-    const box = hero.getBoundingClientRect();
-    hero.style.setProperty('--px',((event.clientX - box.left) / box.width - .5) * 38 + 'px');
-    hero.style.setProperty('--py',((event.clientY - box.top) / box.height - .5) * 28 + 'px');
-    pointerFrame = 0;
-  });
-});
-function resetHero() { hero?.style.setProperty('--px','0px'); hero?.style.setProperty('--py','0px'); hero?.style.setProperty('--scroll','0px'); }
-hero?.addEventListener('pointerleave',resetHero);
-let scrollFrame = 0;
-if (hero) {
-  addEventListener('scroll',() => {
-    if (!motionEnabled() || scrollFrame) return;
-    scrollFrame = requestAnimationFrame(() => {
-      const box = hero.getBoundingClientRect();
-      if (box.bottom > 0) hero.style.setProperty('--scroll',Math.max(0,-box.top) * .1 + 'px');
-      scrollFrame = 0;
-    });
-  },{passive:true});
-  new IntersectionObserver(entries => hero.classList.toggle('is-in-view',entries[0].isIntersecting),{threshold:.01}).observe(hero);
-}
 
 const previews = [...document.querySelectorAll('video[data-preview]')];
 const visible = new Set();
@@ -108,32 +82,14 @@ document.querySelectorAll('[data-preview-toggle]').forEach(button => button.addE
   });
   syncPreviews();
 }));
-function updateMotionControls() {
-  document.querySelectorAll('[data-motion-toggle]').forEach(button => {
-    button.hidden = false;
-    button.setAttribute('aria-pressed',String(motionEnabled()));
-    button.setAttribute('aria-label',motionEnabled() ? copy.disableMotion : copy.enableMotion);
-    button.querySelector('[data-motion-label]').textContent = motionEnabled() ? copy.motionOn : copy.motionOff;
-  });
-  resetHero(); syncPreviews();
+function refreshSystemMotion() {
+  root.dataset.motion = systemReduced.matches ? 'reduced' : 'full';
+  syncPreviews();
+  dispatchEvent(new Event('portfolio:motionchange'));
 }
-document.querySelectorAll('[data-motion-toggle]').forEach(button => button.addEventListener('click',() => {
-  root.dataset.motion = motionEnabled() ? 'reduced' : 'full';
-  try { localStorage.setItem('corrozie.motion',root.dataset.motion); } catch {}
-  if (!motionEnabled()) manual.clear();
-  updateMotionControls();
-}));
-systemReduced.addEventListener('change',() => {
-  if (!['full','reduced'].includes(savedMotion())) { root.dataset.motion = systemReduced.matches ? 'reduced' : 'full'; updateMotionControls(); }
-});
-addEventListener('pageshow',event => {
-  if (!event.persisted) return;
-  const saved = savedMotion();
-  root.dataset.motion = ['full','reduced'].includes(saved) ? saved : (systemReduced.matches ? 'reduced' : 'full');
-  updateMotionControls();
-});
-document.addEventListener('visibilitychange',() => { root.classList.toggle('motion-suspended',document.hidden); syncPreviews(); });
-updateMotionControls();
+systemReduced.addEventListener('change',refreshSystemMotion);
+addEventListener('pageshow',event => { if (event.persisted) {root.dataset.intro='settled';refreshSystemMotion();} });
+document.addEventListener('visibilitychange',() => {root.classList.toggle('motion-suspended',document.hidden);syncPreviews();});
 
 const filterButtons = [...document.querySelectorAll('[data-filter]')];
 const cards = [...document.querySelectorAll('[data-category]')];

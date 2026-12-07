@@ -1,8 +1,16 @@
-// Resolve the motion preference before first paint. An explicit choice overrides the system.
+// Motion follows the system. Retire only the old motion preference; keep language untouched.
 (() => {
-  let saved;
-  try { saved = localStorage.getItem('corrozie.motion'); } catch {}
-  document.documentElement.dataset.motion = saved === 'full' || saved === 'reduced' ? saved : (matchMedia('(prefers-reduced-motion: reduce)').matches ? 'reduced' : 'full');
+  const root = document.documentElement;
+  try { localStorage.removeItem('corrozie.motion'); } catch {}
+  root.dataset.motion = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'reduced' : 'full';
+  let restoringRussian = false;
+  try { restoringRussian = root.lang === 'en' && localStorage.getItem('corrozie.language') === 'ru'; } catch {}
+  if (root.dataset.route === '' && !restoringRussian) {
+    let seen = false, sessionAvailable = false;
+    try { seen = sessionStorage.getItem('corrozie.introSeen') === '1'; sessionStorage.setItem('corrozie.introSeen','1'); sessionAvailable = true; } catch {}
+    const internal = !sessionAvailable && document.referrer && new URL(document.referrer).origin === location.origin;
+    root.dataset.intro = !seen && !internal && root.dataset.motion === 'full' ? 'play' : 'settled';
+  }
 })();
 
 // Restore the preference before paint. Localized URLs also work without storage or JS.

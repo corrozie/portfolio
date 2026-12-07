@@ -16,6 +16,8 @@ for(const [file,html] of cache){
  const lang=label.startsWith('ru'+path.sep)?'ru':'en';
  assert(html.includes(`<html lang="${lang}"`),label+': document language');
  assert(!html.includes('undefined'),label+': unresolved copy');
+ assert(!html.includes('data-motion-toggle'),label+': removed motion switch');
+ assert(!html.includes('portrait-plaque'),label+': removed portrait nameplate');
  assert(!/Дарычев|Дари́чев|Darycheva/.test(html),label+': incorrect surname');
  assert(html.includes(`data-language="${lang}" hreflang="${lang}" aria-label=`)&&html.includes('aria-current="true"'),label+': active language');
  for(const code of languageCodes)assert(html.includes(`rel="alternate" hreflang="${code}"`),label+': alternate '+code);

@@ -28,11 +28,11 @@ The owner's brief is the design authority. Preserve the nearly black ground, war
 
 ## Composition
 
-Header, hero, section rules, artwork and footer align to one centered wrapper. The hero pairs large two-line naming with the original portrait, a restrained red light field, offset orbit lines and an outlined Corrozie layer behind the photograph. The clothing remains dark and photographic; the source portrait's RGB appearance is preserved. Its alpha cleanup removes only disconnected background specks. Mobile uses a separate copy-then-portrait arrangement, with visible face, name and actions.
+Header, hero, section rules, artwork and footer align to one centered wrapper. The hero pairs large two-line naming with the original portrait, a circular red field, a complete orbit and a single readable Corrozie word behind the image. A shared mask constrains the coat while preserving the original head contour above the circle. Overscan keeps the source canvas edges outside the mask in every motion state. No foreground nameplate is used. Mobile keeps the copy-then-portrait arrangement.
 
-Selected Work has a twelve-column rhythm. Two interface projects establish the opening; connected series become full-width compositions with individually named previews. Landscape films contrast with vertical posters and varied original artwork. EchoWave starts with its black tote. Saint Petersburg retains its poster-room cover. Media use contain when the complete composition matters. The catalog uses natural-ratio columns rather than forcing every discipline into one crop.
+Selected Work is organized into six semantic chapters: interfaces, two identity series, posters, films and TouchDesigner. Equal triptychs share a header, media sizes, caption alignment and case link. Posters form two complete rows by format; films are paired. Natural artwork colors and complete compositions remain visible. At narrow widths triptychs stack, avoiding orphan cards. The catalog retains every source record with natural-ratio media.
 
-About balances the heading and two real project details with the designer's practice, tools, student communications experience and education. Russian “за проектами.” stays together. Contact remains direct email and Telegram, without a modal.
+About balances the heading and a four-fragment collage with the designer's practice, tools, student communications experience and education. Russian “за проектами.” stays together. Contact remains direct email and Telegram, without a modal.
 
 ## Type and language
 
@@ -46,6 +46,12 @@ Open with a strong cover and concise role/context metadata, then explain the tas
 
 ## Interaction
 
-The normal-motion experience has a staggered hero entrance, modest cursor response, scroll-based orbit/background displacement, section reveals and card/button states. Previews use genuine supplied motion footage, muted and limited to visible cards, with a pause control. Pause offscreen and in background tabs. Full videos use native controls; no autoplay with sound. Reduced-motion mode presents original static artwork and disables decorative transforms and preview playback. Native scrolling and cursor remain intact.
+The first homepage entry in a tab assembles the red arc, portrait mask and type in about 1.3 seconds. Navigation is never locked and the base state remains visible if scripts fail. Session and same-origin guards avoid replay on language changes and return navigation.
 
-Keyboard focus uses a red outline with separation from the control. Navigation disclosure exposes its state and restores focus on Escape. Image enlargement uses a native modal dialog, Escape and a labeled close button with focus restoration. Zoom controls sit below the image instead of obscuring project details. Rounded media frames are subordinate to artwork, while open page sections remain unboxed.
+Native scroll progress independently moves the portrait field, brand word, orbit and image. Pointer depth is independently eased and returns to neutral on leave. The content text remains stationary. Local trajectories link work chapters; four real collage fragments have different signed depths. The contact section reveals a red area while eight rays assemble into the existing brand star. Contact information remains outside the decorative layer.
+
+A small supplementary ring follows a fine pointer, expanding with a project/play label over media; the native cursor and text selection remain intact. Button dots and arrow respond within stationary link hit areas. No custom cursor is shown on touch screens.
+
+Motion follows prefers-reduced-motion, with no site-motion control or stored override. The old motion key is removed; language persistence is untouched. Reduced mode has no spatial parallax or autoplay, retains the complete composition and allows deliberate manual film playback. Existing previews remain muted, visible-only and pausable, with native controls for full films. Background rendering stops when hidden, and the portrait loop pauses offscreen.
+
+Keyboard focus uses the existing red outline. Navigation and image enlargement keep Escape handling and focus restoration. All new graphics are decorative and hidden from assistive technology; both languages use the same structure and assets.

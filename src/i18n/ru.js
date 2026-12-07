@@ -150,12 +150,11 @@ export default {
     },
     "previewPause": "Остановить превью",
     "previewResume": "Запустить превью",
-    "motionOn": "Анимация: вкл.",
-    "motionOff": "Анимация: выкл.",
-    "enableMotion": "Включить анимацию",
-    "disableMotion": "Уменьшить анимацию",
     "playPreview": "Запустить превью: {title}",
-    "pausePreview": "Остановить превью: {title}"
+    "pausePreview": "Остановить превью: {title}",
+    "cursorProject": "Смотреть проект",
+    "cursorPlay": "Смотреть",
+    "cursorPause": "Пауза"
   },
   "v2": {
     "works": {
@@ -194,10 +193,6 @@ export default {
     "viewWork": "Смотреть работу",
     "film": "Смотреть ролик",
     "source": "Ссылка на проект",
-    "motionOn": "Анимация: вкл.",
-    "motionOff": "Анимация: выкл.",
-    "enableMotion": "Включить анимацию",
-    "disableMotion": "Уменьшить анимацию",
     "playPreview": "Запустить превью: {title}",
     "pausePreview": "Остановить превью: {title}",
     "allInCategory": "Смотреть направление",

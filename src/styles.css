@@ -64,11 +64,6 @@ html[lang=ru] .work-group-header h3{letter-spacing:0;line-height:1.2;font-size:c
 .preview-play[aria-pressed=true] .pause-icon{display:block}
 .preview-play:hover,.preview-play[aria-pressed=true]{color:var(--accent);border-color:var(--accent)}
 .autoplay-blocked .preview-play{color:var(--accent);border-color:var(--accent)}
-.motion-toggle{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:6px;background:transparent;color:var(--muted);font-size:11px;line-height:1.3}
-.motion-toggle:hover{border-color:var(--accent);color:var(--ink)}
-.motion-indicator{width:7px;height:7px;border:1px solid currentColor;border-radius:50%}
-html[data-motion=full] .motion-indicator{background:var(--accent);border-color:var(--accent)}
-.hero-motion{margin-top:18px}
 .hero-note{padding-top:22px}
 
 /* Portrait edges disappear into the page; the foreground is an intentional graphic layer. */
@@ -113,9 +108,73 @@ html[data-motion=reduced] .preview-toggle{display:none}
 @keyframes portrait-orbit{to{transform:rotate(360deg)}}
 @keyframes portrait-light{from{opacity:.68;transform:rotate(-12deg) scale(.96)}to{opacity:1;transform:rotate(-7deg) scale(1.03)}}
 @media(max-width:1100px){.work-group-header{grid-template-columns:1fr 1fr;gap:18px 26px}.work-group-header .text-link{grid-column:2}.work-group-header>div{grid-row:span 2}.work-grid{gap:26px 20px}.work-grid .project-info :is(h2,h4){font-size:14px}.portrait-plaque{gap:14px;padding:14px 18px}.portrait-plaque>span:nth-child(2){font-size:8px}.practice-collage{height:370px}}
-@media(max-width:760px){.work-group+.work-group{margin-top:54px}.work-group-header{grid-template-columns:1fr;gap:14px}.work-group-header>div{grid-row:auto}.work-group-header .text-link{grid-column:auto;justify-self:start}.work-group-header h3{font-size:38px}html[lang=ru] .work-group-header h3{font-size:34px}.work-group-header>p{font-size:13px}.work-grid .project-info{min-height:64px}.work-grid .project-info :is(h2,h4){font-size:15px}.work-grid--three{gap:26px 18px}.work-grid--posters{gap:28px 16px}.work-grid--posters .project-info h4{font-size:13px}.catalog-grid .project-info h2{font-size:12px}.portrait-photo{inset:-1% -5% -1%}.portrait{width:106%;height:117%;left:-3%}.portrait-field{inset:0 6% 3% 6%}.portrait-word{font-size:176px;top:14%;left:0}.portrait-track{inset:-8% -2% auto;width:104%}.portrait-plaque{bottom:22px;left:2%;right:2%;padding:12px 16px;gap:14px}.portrait-plaque>span:first-child{font-size:38px}.portrait-plaque>span:nth-child(2){font-size:8px}.portrait-plaque .asterisk{width:22px;height:22px}.portrait-stage{height:390px;margin-top:22px}.hero-motion{margin-top:14px}.practice-collage{height:370px;margin-top:34px}.preview-play{top:10px;right:10px}.catalog-grid .preview-play{width:36px;height:36px;top:8px;right:8px}.catalog-grid .media-type{font-size:8px}}
-@media(max-width:560px){.work-grid--three,.work-grid--two{grid-template-columns:1fr}.work-grid--three .project-media{aspect-ratio:1.3}#selected-interfaces .project-media{aspect-ratio:1.6}#selected-touchdesigner .project-media,.work-grid--two .project-media{aspect-ratio:16/10}.work-grid--posters .project-info{min-height:85px}.practice-collage{height:330px}.hero-motion .motion-toggle{min-height:40px}.work-grid .project-year{display:none}}
+@media(max-width:760px){.work-group+.work-group{margin-top:54px}.work-group-header{grid-template-columns:1fr;gap:14px}.work-group-header>div{grid-row:auto}.work-group-header .text-link{grid-column:auto;justify-self:start}.work-group-header h3{font-size:38px}html[lang=ru] .work-group-header h3{font-size:34px}.work-group-header>p{font-size:13px}.work-grid .project-info{min-height:64px}.work-grid .project-info :is(h2,h4){font-size:15px}.work-grid--three{gap:26px 18px}.work-grid--posters{gap:28px 16px}.work-grid--posters .project-info h4{font-size:13px}.catalog-grid .project-info h2{font-size:12px}.portrait-photo{inset:-1% -5% -1%}.portrait{width:106%;height:117%;left:-3%}.portrait-field{inset:0 6% 3% 6%}.portrait-word{font-size:176px;top:14%;left:0}.portrait-track{inset:-8% -2% auto;width:104%}.portrait-plaque{bottom:22px;left:2%;right:2%;padding:12px 16px;gap:14px}.portrait-plaque>span:first-child{font-size:38px}.portrait-plaque>span:nth-child(2){font-size:8px}.portrait-plaque .asterisk{width:22px;height:22px}.portrait-stage{height:390px;margin-top:22px}.practice-collage{height:370px;margin-top:34px}.preview-play{top:10px;right:10px}.catalog-grid .preview-play{width:36px;height:36px;top:8px;right:8px}.catalog-grid .media-type{font-size:8px}}
+@media(max-width:560px){.work-grid--three,.work-grid--two{grid-template-columns:1fr}.work-grid--three .project-media{aspect-ratio:1.3}#selected-interfaces .project-media{aspect-ratio:1.6}#selected-touchdesigner .project-media,.work-grid--two .project-media{aspect-ratio:16/10}.work-grid--posters .project-info{min-height:85px}.practice-collage{height:330px}.work-grid .project-year{display:none}}
 @media(max-width:360px){.portrait-stage{height:350px}.portrait-word{font-size:150px}.portrait-plaque>span:first-child{font-size:32px}.portrait-plaque{gap:10px;padding-inline:12px}.practice-collage{height:285px}.work-group-header h3{font-size:34px}html[lang=ru] .work-group-header h3{font-size:30px}}
 
 .project-info :is(h2,h4){margin:0}.work-grid--posters .project-card:nth-child(n+3) .project-media{width:100%;max-height:none}
 .hero-discipline{font-size:13px;line-height:1.7;margin-top:22px}.hero-intro{margin-top:12px}
+
+/* A complete portrait silhouette: head above the circular coat boundary. */
+a.button:hover,a.button:active{transform:none}
+.hero{overflow:visible}
+.portrait-stage{width:100%;aspect-ratio:1;min-height:0;height:auto;margin-top:0;margin-bottom:24px;align-self:start}
+.portrait-defs{position:absolute;pointer-events:none}
+.portrait-field{inset:24% 12% 0;border-radius:50%;clip-path:none;background:radial-gradient(ellipse at 42% 25%,#bd3029,#76221e 64%,#421d1b);transform:translate3d(var(--bg-x,0px),var(--bg-y,0px),0);animation:none}
+.portrait-word{top:0;left:-8%;z-index:1;white-space:nowrap;font-size:clamp(78px,11.8vw,174px);line-height:1;letter-spacing:-.02em;color:var(--accent);opacity:.28;transform:translate3d(var(--word-x,0px),var(--word-y,0px),0)}
+.portrait-track{inset:2% auto auto 2%;width:96%;height:96%;max-width:100%;overflow:visible;transform:translate3d(var(--ring-x,0px),var(--ring-y,0px),0);transition:none}
+.portrait-photo{inset:0;clip-path:url(#portrait-shape);mask-image:none;-webkit-mask-image:none;transform:translate3d(var(--photo-x,0px),var(--photo-y,0px),0)}
+.portrait{width:110%;height:110%;left:-5%;bottom:-5%;object-fit:contain;object-position:center bottom;mask-image:none;-webkit-mask-image:none;transform:none;transition:none;filter:drop-shadow(0 -3px 14px #b8493926)}
+html[data-motion=full] .hero.is-in-view .portrait-field{animation:scene-light 8s ease-in-out infinite alternate}
+html[data-motion=full] [data-enter]{animation:none}
+html[data-motion=full][data-intro=play] .hero-copy [data-enter]{animation:hero-enter .7s var(--ease) both;animation-delay:var(--delay,0s)}
+html[data-motion=full][data-intro=play] .portrait-orbit-line{stroke-dasharray:1;animation:draw-scene .85s var(--ease) both}
+html[data-motion=full][data-intro=play] .portrait-photo .portrait{animation:portrait-open 1.05s var(--ease) .16s both}
+html[data-motion=full][data-intro=play] .portrait-word{animation:word-open .9s var(--ease) .28s both}
+@keyframes portrait-open{from{clip-path:circle(0% at 50% 62%);opacity:.3}to{clip-path:circle(85% at 50% 62%);opacity:1}}
+@keyframes draw-scene{from{stroke-dashoffset:1;opacity:.3}to{stroke-dashoffset:0;opacity:1}}
+@keyframes word-open{from{opacity:0;translate:0 36px}to{opacity:.28;translate:0 0}}
+@keyframes scene-light{from{opacity:.78}to{opacity:1}}
+
+/* Scroll accents sit in the space between projects, never over the artwork. */
+.work-group{position:relative;isolation:isolate}
+.work-group-header,.work-grid{position:relative;z-index:1}
+.section-trail{position:absolute;z-index:0;right:2%;top:-54px;width:min(34%,360px);height:160px;color:var(--accent);opacity:.2;pointer-events:none;transform:translateY(var(--trail-y,0px))}
+.section-trail path{stroke-dasharray:620;stroke-dashoffset:calc(620px - var(--trail-progress,1)*620px)}
+.project-open{transition:background .25s,color .25s,rotate .4s var(--ease)}
+.project-card:hover .project-open{background:var(--accent);color:var(--ground);rotate:45deg}
+.project-card:hover .project-info :is(h2,h4){color:var(--accent)}
+.project-info :is(h2,h4){transition:color .25s}
+
+.collage-piece{transform:translate3d(var(--collage-x,0px),var(--collage-y,0px),0) rotate(var(--angle,0deg));transition:none}
+.collage-piece--paper{--angle:-5deg;left:1%;top:7%;width:68%;height:65%}
+.collage-piece--poster{--angle:8deg;right:0;top:0;width:46%;height:84%}
+.collage-piece--flower{left:-1%;bottom:0;width:40%;height:56%}
+.collage-piece--merch{--angle:-7deg;right:1%;bottom:-1%;width:47%;height:55%;z-index:4}
+.collage-piece--merch img{object-fit:cover;object-position:50% 48%;border-radius:4px}
+
+/* Native cursor and stable targets remain; the ring is a non-interactive companion. */
+.scene-cursor{position:fixed;left:0;top:0;width:18px;height:18px;border:1px solid var(--accent);border-radius:50%;z-index:1000;pointer-events:none;opacity:0;display:grid;place-items:center;transition:width .2s,height .2s,opacity .18s,background .2s}
+.scene-cursor.is-visible{opacity:.75}
+.scene-cursor.is-project,.scene-cursor.is-play{width:82px;height:82px;background:#101010db;opacity:1}
+.scene-cursor span{font-size:10px;line-height:1.4;text-align:center;width:68px;color:var(--ink)}
+a.button{position:relative;isolation:isolate}
+a.button .arrow{transform:translate(var(--button-x,0px),var(--button-y,0px));transition:transform .25s var(--ease)}
+.button-points{position:absolute;inset:0;pointer-events:none;overflow:visible}
+.button-points i{position:absolute;right:25px;top:50%;width:3px;height:3px;background:var(--accent);border-radius:50%;opacity:0;translate:var(--button-x,0px) var(--button-y,0px);transition:opacity .2s,transform .25s}
+.button-points i:nth-child(1){--dx:16px;--dy:-12px}.button-points i:nth-child(2){--dx:20px;--dy:10px}.button-points i:nth-child(3){--dx:-12px;--dy:14px}.button-points i:nth-child(4){--dx:-18px;--dy:-12px}
+html[data-motion=full] a.button:hover .button-points i{opacity:1;transform:translate(var(--dx),var(--dy))}
+html[data-motion=full] a.button.is-pulsing .button-points i{animation:button-impulse .4s var(--ease) both}
+@keyframes button-impulse{from{opacity:1;transform:translate(var(--dx),var(--dy))}to{opacity:0;transform:translate(calc(var(--dx)*2.1),calc(var(--dy)*2.1))}}
+
+.contact-finale{height:clamp(180px,23vw,300px);position:relative;isolation:isolate;margin:0 0 56px;overflow:hidden;border-radius:16px}
+.finale-field{position:absolute;inset:0;background:var(--accent);clip-path:circle(calc(10% + var(--finale-progress,1)*100%) at 50% 50%)}
+.finale-star{position:absolute;inset:0;width:100%;height:100%;color:#101010}
+.finale-star path{transform-origin:200px 120px;transform:translate(var(--ray-x,0px),var(--ray-y,0px)) rotate(var(--ray-rotate,0deg))}
+html[data-motion=reduced] .portrait-photo,html[data-motion=reduced] .portrait-word,html[data-motion=reduced] .portrait-field,html[data-motion=reduced] .portrait-track{transform:none}
+html[data-motion=reduced] .collage-piece{transform:rotate(var(--angle,0deg))}
+html[data-motion=reduced] .scene-cursor{display:none}
+html[data-motion=reduced] .project-card:hover .project-media :is(img,video){transform:none}
+@media(hover:none),(pointer:coarse){.scene-cursor{display:none}.button-points{display:none}}
+@media(min-width:761px) and (max-width:1100px){.portrait-word{font-size:9.8vw;left:-3%}.portrait-stage{margin-top:48px}}
+@media(max-width:760px){.hero{overflow:visible}.portrait-stage{aspect-ratio:1;height:auto;min-height:0;margin:20px 0 0}.portrait-word{font-size:clamp(73px,23vw,148px);left:-2%;top:0}.portrait-field{inset:24% 12% 0}.portrait-photo{inset:0}.portrait{width:110%;height:110%;left:-5%;bottom:-5%}.portrait-track{inset:2%;width:96%;height:96%}.section-trail{width:45%;height:100px;top:-35px;opacity:.15}.contact-finale{margin-bottom:36px;border-radius:12px}.collage-piece--merch{width:49%;height:53%;right:0}.hero-copy{padding-bottom:0}}

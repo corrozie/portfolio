@@ -149,12 +149,11 @@ export default {
     },
     "previewPause": "Pause previews",
     "previewResume": "Play previews",
-    "motionOn": "Motion: on",
-    "motionOff": "Motion: off",
-    "enableMotion": "Enable animation",
-    "disableMotion": "Reduce animation",
     "playPreview": "Play preview: {title}",
-    "pausePreview": "Pause preview: {title}"
+    "pausePreview": "Pause preview: {title}",
+    "cursorProject": "View project",
+    "cursorPlay": "Play",
+    "cursorPause": "Pause"
   },
   "v2": {
     "works": {
@@ -187,10 +186,6 @@ export default {
     "viewWork": "View work",
     "film": "Watch the film",
     "source": "Project link",
-    "motionOn": "Motion: on",
-    "motionOff": "Motion: off",
-    "enableMotion": "Enable animation",
-    "disableMotion": "Reduce animation",
     "playPreview": "Play preview: {title}",
     "pausePreview": "Pause preview: {title}",
     "allInCategory": "Explore the category",
