@@ -2,7 +2,7 @@
 
 Personal portfolio: https://corrozie.github.io/portfolio/ · repository: https://github.com/corrozie/portfolio
 
-Static, fully bilingual portfolio. The December 2026 source review accounts for **43 Notion records, 22 source-flagged favorites and 30 case studies**. The source flags remain intact. The homepage now presents an editorial selection of 18 works in six discipline/series groups; the user explicitly excluded sports-club work, Urban photo studio and the standalone EchoWave logo tile from that selection. The catalog contains all 43 works and links to the appropriate section of each case.
+Static, fully bilingual portfolio. The December 2026 source review accounts for **44 transferred Notion records, 23 source-flagged favorites and 31 case studies**. The source flags remain intact. The homepage now presents an editorial selection of 19 works in seven discipline/series groups; the user explicitly excluded sports-club work, Urban photo studio and the standalone EchoWave logo tile from that selection. The catalog contains all 44 works and links to the appropriate section of each case.
 
 ## Run
 
@@ -18,10 +18,10 @@ Open http://127.0.0.1:4173/portfolio/. `dist` is generated and excluded from Git
 
 ## Content
 
-- `src/data/portfolio.json`: the central bilingual content source. `records` preserve the 43 source entries, category, favorite property, stable anchor, image alternatives/captions, external design links and local video. `cases` group record IDs and provide bilingual context, task, contribution and outcome. New work needs both English and Russian copy here.
+- `src/data/portfolio.json`: the central bilingual content source. `records` preserve the 44 transferred source entries, category, favorite property, stable anchor, image alternatives/captions, external design links and local video. `cases` group record IDs and provide bilingual context, task, contribution and outcome. New work needs both English and Russian copy here.
 - `src/i18n/en.js` and `ru.js`: navigation, homepage, contact, filters, controls and metadata. Always update both languages together. Graphics, project coverage and interactions must stay equivalent; Russian copy should read naturally.
 - `src/content.js`: verified email and Telegram.
-- `scripts/build.mjs`: shared layouts and static routing. Existing project slugs remain stable. `src/data/home.json` controls the editorial homepage groups, order, record anchors and About collage. It is intentionally separate from Notion favorite flags. The build catches missing or duplicate selected previews.
+- `scripts/build.mjs`: shared layouts and static routing. Existing project slugs remain stable. `src/data/home.json` controls the editorial homepage groups, order, record anchors and About collage. It is intentionally separate from Notion favorite flags. The build catches missing or duplicate selected previews. For a single-record series, `previewImages` selects several zero-based image indices inside one homepage card; image `full: true` gives that asset a full gallery row.
 - `public/assets/v2/`: optimized local images, responsive small variants, ten controlled films and ten lightweight silent previews. Keep original artwork colors. Avoid expiring Notion media URLs.
 - `public/files/anastasia-daricheva-resume-en.pdf` and `-ru.pdf`: one-page, selectable-text résumés with portrait and links. Each site language links to its corresponding file.
 - `src/styles.css`: layout, type, color and motion; `DESIGN.md` describes the system. Self-hosted Manrope supports Latin/Cyrillic; display type uses Barlow Condensed and a corresponding Oswald Cyrillic subset, with font licenses in `public/fonts`.
@@ -30,9 +30,9 @@ The surname is **Дарьичева** in Russian and **Daricheva** in English. E
 
 ## Groups and source coverage
 
-EchoWave groups 5 records, Saint Petersburg 4, Koty sports club 2, and TouchDesigner experiments 6. The remaining 26 records each have their own case: 43 records become 30 cases without duplicating files as projects. There are 22 source-flagged favorites; 18 are currently shown in Selected Work according to the user’s editorial corrections. All 43 records remain in the catalog. Category keys retain the source semantics: UX/UI, Printing, Digital, Motion, 3D.
+EchoWave groups 5 records, Saint Petersburg 4, Koty sports club 2, and TouchDesigner experiments 6. The remaining 27 records each have their own case: 44 records become 31 cases without duplicating files as projects. There are 23 source-flagged favorites; 19 are currently shown in Selected Work according to the user’s editorial corrections. All 44 records remain in the catalog. Category keys retain the source semantics: UX/UI, Printing, Digital, Motion, 3D.
 
-Fresh source review read all 43 pages and both complete catalog/favorite query result sets. Three PDF blocks inside the student communications record could not be read: `Резюме предвыборная программа.pdf`, `Резюме Ася финал.pdf`, `презентация Студсовет.pdf`. Notion exposes them as unsupported external-object blocks without a download reference; their fallback Super page is unavailable. Their contents were not inferred. That case's six available images are included. Other records' two readable PDF decks contributed sixteen rendered slides. Coursework, test assignments, team attribution, fictional brands and AI-assisted Vespera production are identified honestly.
+The earlier full source review read all 43 pages and both complete catalog/favorite query result sets. Three PDF blocks inside the student communications record could not be read: `Резюме предвыборная программа.pdf`, `Резюме Ася финал.pdf`, `презентация Студсовет.pdf`. Notion exposes them as unsupported external-object blocks without a download reference; their fallback Super page is unavailable. Their contents were not inferred. That case's six available images are included. Other records' two readable PDF decks contributed sixteen rendered slides. Coursework, test assignments, team attribution, fictional brands and AI-assisted Vespera production are identified honestly.
 
 ## Language and accessibility
 
@@ -56,4 +56,8 @@ Artwork has one rounded aperture without grey backgrounds, borders or padding. C
 
 Hover zooms inner media by2.5% and applies20% black dimming, without moving labels or click targets. Reduced motion keeps dimming and focus feedback while removing spatial zoom. Corrozie is slightly smaller; Russian name typography is independently fitted to provide more space beside the portrait.
 
-Prepared collage assets remain in public/assets/collage and are mapped in src/data/home.json. Original source mapping: notebook record350309bba77f800baec9f372df782cc8 (third6000×4500 mockup); tote350309bba77f80229b17d2509926c231 (first6000×4500 mockup, revised alpha in echowave-tote-cutout.webp). The five-object collage and real flower excerpt remain clickable and unchanged in content.
+Prepared collage assets remain in public/assets/collage and are mapped in src/data/home.json. Original source mapping: notebook record350309bba77f800baec9f372df782cc8 (third6000×4500 mockup); tote350309bba77f80229b17d2509926c231 (first6000×4500 mockup, revised alpha in echowave-tote-cutout.webp). The rear poster is now The Final Glorious Evolution; the five-object collage and real flower excerpt remain clickable.
+
+## VITIUM sync — 8 December 2026
+
+VITIUM adds one source record and one case, with all ten available image assets (three AI fashion presentations, six front/back print artworks and the original SVG logo). The owner corrected its context to a self-initiated concept; the Notion description and both site languages reflect that correction. All previous43 transferred records are retained as requested. This scoped sync does not claim a new full reconciliation with the live Notion catalog. Art Direction remains source metadata, without introducing a tag interface.

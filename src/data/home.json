@@ -51,6 +51,27 @@
       ]
     },
     {
+      "id": "vitium",
+      "caseSlug": "vitium",
+      "category": {
+        "en": "Fashion / Print",
+        "ru": "Мода / Принты"
+      },
+      "layout": "three",
+      "anchors": [
+        "vitium"
+      ],
+      "previewImages": [
+        0,
+        1,
+        2
+      ],
+      "title": {
+        "en": "VITIUM",
+        "ru": "VITIUM"
+      }
+    },
+    {
       "id": "posters",
       "title": {
         "en": "Posters",

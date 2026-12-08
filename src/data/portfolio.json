@@ -3079,6 +3079,198 @@
         "bytes": 8019410,
         "preview": "v2/vespera-preview.mp4"
       }
+    },
+    {
+      "id": "42f309bba77f80af9967cc8d4abc93ab",
+      "sourceUrl": "https://app.notion.com/p/42f309bba77f80af9967cc8d4abc93ab",
+      "title": {
+        "en": "VITIUM — Alternative Fashion Brand",
+        "ru": "VITIUM — Alternative Fashion Brand"
+      },
+      "category": "Printing",
+      "tags": [
+        "2026",
+        "Photoshop",
+        "Mockup",
+        "Branding",
+        "AI",
+        "Art Direction"
+      ],
+      "year": "2026",
+      "favorite": true,
+      "favoriteOrder": 22,
+      "caseSlug": "vitium",
+      "anchor": "vitium",
+      "summary": {
+        "en": "An original alternative fashion brand concept: a collection of prints for oversized T-shirts, presented through AI fashion imagery.",
+        "ru": "Авторская концепция альтернативного бренда одежды: коллекция принтов для oversize-футболок и её визуальная презентация в формате AI fashion-съёмки."
+      },
+      "images": [
+        {
+          "file": "vitium/look-01.webp",
+          "small": "vitium/look-01-small.webp",
+          "width": 1086,
+          "height": 1448,
+          "alt": {
+            "en": "VITIUM — T-Shirt 001 · AI fashion presentation",
+            "ru": "VITIUM — T-Shirt 001 · Fashion-презентация с использованием AI"
+          },
+          "caption": {
+            "en": "T-Shirt 001 · AI fashion presentation",
+            "ru": "T-Shirt 001 · Fashion-презентация с использованием AI"
+          },
+          "kind": "artwork",
+          "fit": "contain",
+          "full": true
+        },
+        {
+          "file": "vitium/look-02.webp",
+          "small": "vitium/look-02-small.webp",
+          "width": 1199,
+          "height": 1312,
+          "alt": {
+            "en": "VITIUM — T-Shirt 002 · AI fashion presentation",
+            "ru": "VITIUM — T-Shirt 002 · Fashion-презентация с использованием AI"
+          },
+          "caption": {
+            "en": "T-Shirt 002 · AI fashion presentation",
+            "ru": "T-Shirt 002 · Fashion-презентация с использованием AI"
+          },
+          "kind": "artwork",
+          "fit": "contain",
+          "full": true
+        },
+        {
+          "file": "vitium/look-03.webp",
+          "small": "vitium/look-03-small.webp",
+          "width": 1086,
+          "height": 1448,
+          "alt": {
+            "en": "VITIUM — T-Shirt 003 · AI fashion presentation",
+            "ru": "VITIUM — T-Shirt 003 · Fashion-презентация с использованием AI"
+          },
+          "caption": {
+            "en": "T-Shirt 003 · AI fashion presentation",
+            "ru": "T-Shirt 003 · Fashion-презентация с использованием AI"
+          },
+          "kind": "artwork",
+          "fit": "contain",
+          "full": true
+        },
+        {
+          "file": "vitium/look-04.webp",
+          "small": "vitium/look-04-small.webp",
+          "width": 2000,
+          "height": 2400,
+          "alt": {
+            "en": "VITIUM — Print 001 · Back",
+            "ru": "VITIUM — Принт 001 · Спина"
+          },
+          "caption": {
+            "en": "Print 001 · Back",
+            "ru": "Принт 001 · Спина"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "vitium/look-05.webp",
+          "small": "vitium/look-05-small.webp",
+          "width": 2000,
+          "height": 2400,
+          "alt": {
+            "en": "VITIUM — Print 001 · Front",
+            "ru": "VITIUM — Принт 001 · Перед"
+          },
+          "caption": {
+            "en": "Print 001 · Front",
+            "ru": "Принт 001 · Перед"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "vitium/look-06.webp",
+          "small": "vitium/look-06-small.webp",
+          "width": 2000,
+          "height": 2400,
+          "alt": {
+            "en": "VITIUM — Print 002 · Back",
+            "ru": "VITIUM — Принт 002 · Спина"
+          },
+          "caption": {
+            "en": "Print 002 · Back",
+            "ru": "Принт 002 · Спина"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "vitium/look-07.webp",
+          "small": "vitium/look-07-small.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": {
+            "en": "VITIUM — Print 002 · Front",
+            "ru": "VITIUM — Принт 002 · Перед"
+          },
+          "caption": {
+            "en": "Print 002 · Front",
+            "ru": "Принт 002 · Перед"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "vitium/look-08.webp",
+          "small": "vitium/look-08-small.webp",
+          "width": 2000,
+          "height": 2400,
+          "alt": {
+            "en": "VITIUM — Print 003 · Back",
+            "ru": "VITIUM — Принт 003 · Спина"
+          },
+          "caption": {
+            "en": "Print 003 · Back",
+            "ru": "Принт 003 · Спина"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "vitium/look-09.webp",
+          "small": "vitium/look-09-small.webp",
+          "width": 1200,
+          "height": 1200,
+          "alt": {
+            "en": "VITIUM — Print 003 · Front",
+            "ru": "VITIUM — Принт 003 · Перед"
+          },
+          "caption": {
+            "en": "Print 003 · Front",
+            "ru": "Принт 003 · Перед"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "vitium/logo.svg",
+          "width": 1774,
+          "height": 887,
+          "alt": {
+            "en": "VITIUM — VITIUM · Logo",
+            "ru": "VITIUM — VITIUM · Логотип"
+          },
+          "caption": {
+            "en": "VITIUM · Logo",
+            "ru": "VITIUM · Логотип"
+          },
+          "kind": "logo",
+          "fit": "contain",
+          "full": true
+        }
+      ],
+      "links": []
     }
   ],
   "cases": [
@@ -4353,6 +4545,50 @@
       "outcome": {
         "en": "A complete conceptual perfume promo, combining art direction, AI visual generation, typography and motion editing.",
         "ru": "Завершённый концептуальный проморолик, объединяющий арт-дирекшн, генерацию визуальных материалов, типографику и моушн-дизайн."
+      }
+    },
+    {
+      "slug": "vitium",
+      "recordIds": [
+        "42f309bba77f80af9967cc8d4abc93ab"
+      ],
+      "title": {
+        "en": "VITIUM — Alternative Fashion Brand",
+        "ru": "VITIUM — Alternative Fashion Brand"
+      },
+      "year": "2026",
+      "categories": [
+        "Printing"
+      ],
+      "summary": {
+        "en": "An original fashion concept shaped by alternative culture, dark aesthetics and the underground music scene.",
+        "ru": "Авторская концепция бренда одежды, вдохновлённая альтернативной культурой, тёмной эстетикой и андеграундной музыкальной сценой."
+      },
+      "coverRecordId": "42f309bba77f80af9967cc8d4abc93ab",
+      "decisions": [],
+      "format": {
+        "en": "Self-initiated concept",
+        "ru": "Авторская концепция"
+      },
+      "role": {
+        "en": "Original print collection and visual presentation",
+        "ru": "Коллекция авторских принтов и визуальная презентация"
+      },
+      "context": {
+        "en": "VITIUM is an original concept for an independent clothing brand inspired by alternative culture, dark aesthetics and the underground music scene. It centres on individuality, freedom of expression and a reinterpretation of Gothic aesthetics within contemporary streetwear.",
+        "ru": "VITIUM — авторская концепция независимого бренда одежды, вдохновлённая альтернативной культурой, тёмной эстетикой и андеграундной музыкальной сценой. В основе — индивидуальность, свобода самовыражения и переосмысление готической эстетики в контексте современной уличной моды."
+      },
+      "task": {
+        "en": "Develop a collection of original prints for oversized T-shirts and present it through fashion-style imagery.",
+        "ru": "Разработать коллекцию авторских принтов для oversize-футболок и представить её в формате fashion-съёмки."
+      },
+      "scope": {
+        "en": "A self-initiated fashion concept combining original print designs with a visual presentation created using AI.",
+        "ru": "Самостоятельная авторская концепция, объединяющая дизайн принтов и визуальную презентацию, созданную с использованием AI."
+      },
+      "outcome": {
+        "en": "Three T-shirt designs, their front and back prints, the VITIUM logo and an AI fashion presentation of the collection.",
+        "ru": "Три дизайна футболок, принты для передней и задней сторон, логотип VITIUM и AI fashion-презентация коллекции."
       }
     }
   ]

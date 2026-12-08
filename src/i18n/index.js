@@ -25,7 +25,10 @@ export function getContent(lang) {
   });
   const homeGroups = localize(home.groups, lang).map(group => {
     const project = projects.find(project => project.slug === group.caseSlug);
-    return { ...group, title: group.title || project.title, summary: group.summary || project.summary, records: group.anchors.map(anchor => records.find(record => record.anchor === anchor)) };
+    return { ...group, title: group.title || project.title, summary: group.summary || project.summary, records: group.anchors.map(anchor => {
+      const record = records.find(record => record.anchor === anchor);
+      return group.previewImages ? { ...record, previewImages: group.previewImages.map(index => record.images[index]) } : record;
+    }) };
   });
   const collage = home.collage.map(item => {
     const record = records.find(record => record.anchor === item.anchor);

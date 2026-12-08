@@ -259,6 +259,11 @@ html[lang=ru] .hero h1{font-size:clamp(70px,7.4vw,122px)}
 @media(max-width:760px){html[lang=ru] .hero h1{font-size:clamp(48px,13.9vw,90px)}}
 @media(max-width:380px){html[lang=ru] .hero h1{font-size:46px}}
 
+/* A single case can show its related looks without duplicating catalog records. */
+.project-card--series{grid-column:1/-1}
+.project-series{display:grid;grid-template-columns:var(--series-columns);gap:28px;align-items:start}
+@media(max-width:760px){.project-series{gap:12px}}
+
 /* A bounded red fill travels from the centre; labels and hit areas stay still. */
 .action-fill{position:relative;isolation:isolate;overflow:hidden;border-radius:6px;transition:color .25s,border-color .25s,box-shadow .12s}
 .action-fill::before{content:'';position:absolute;inset:var(--action-inset,0px);z-index:-1;border-radius:inherit;background:var(--accent);clip-path:circle(0% at 50% 50%);pointer-events:none;transition:clip-path .28s cubic-bezier(.22,.61,.36,1),box-shadow .12s}
