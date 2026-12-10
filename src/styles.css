@@ -259,35 +259,39 @@ html[lang=ru] .hero h1{font-size:clamp(70px,7.4vw,122px)}
 @media(max-width:760px){html[lang=ru] .hero h1{font-size:clamp(48px,13.9vw,90px)}}
 @media(max-width:380px){html[lang=ru] .hero h1{font-size:46px}}
 
-/* A single case can show its related looks without duplicating catalog records. */
-.project-card--series{grid-column:1/-1}
-.project-series{display:grid;grid-template-columns:var(--series-columns);gap:28px;align-items:start}
-@media(max-width:760px){.project-series{gap:12px}}
+/* Related looks share a case but retain independent hover and keyboard targets. */
+.work-grid--series{grid-template-columns:var(--preview-columns)}
+@media(max-width:760px){.work-grid--series{grid-template-columns:1fr}}
 
 /* A bounded red fill travels from the centre; labels and hit areas stay still. */
 .action-fill{position:relative;isolation:isolate;overflow:hidden;border-radius:6px;transition:color .25s,border-color .25s,box-shadow .12s}
-.action-fill::before{content:'';position:absolute;inset:var(--action-inset,0px);z-index:-1;border-radius:inherit;background:var(--accent);clip-path:circle(0% at 50% 50%);pointer-events:none;transition:clip-path .28s cubic-bezier(.22,.61,.36,1),box-shadow .12s}
-.action-fill:is(:hover,:focus-visible)::before{clip-path:circle(72% at 50% 50%);transition-duration:.68s,.12s}
-.action-fill:is(:hover,:focus-visible){color:var(--ground);border-color:var(--accent);transform:none}
+.action-fill::before{content:'';position:absolute;inset:var(--action-inset,0px);z-index:-1;border-radius:inherit;background:var(--accent);clip-path:circle(0% at 50% 50%);pointer-events:none;transition:clip-path .28s cubic-bezier(.22,.45,.25,1),box-shadow .12s}
+.action-fill:is(:hover,:focus-visible)::before{clip-path:circle(72% at 50% 50%);transition-duration:.8s,.12s}
+.action-fill:is(:hover,:focus-visible){border-color:var(--accent);transform:none}
 .action-fill:active{transform:none;box-shadow:inset 0 3px 6px #0005}
 .action-fill:active::before{box-shadow:inset 0 3px 6px #0005}
 .button.action-fill:is(:hover,:focus-visible,:active){background:var(--ink)}
 .button--outline.action-fill{border-color:#77716a}
 .button--outline.action-fill:is(:hover,:focus-visible,:active),.nav-contact.action-fill:is(:hover,:focus-visible,:active){background:transparent}
-.text-link.action-fill{padding-inline:10px}
-.text-link.action-fill:is(:hover,:focus-visible){color:var(--ground);border-color:var(--accent)}
+.text-link.action-fill{padding:10px 16px;border:1px solid #6c6761}
+.text-link.action-fill:is(:hover,:focus-visible){color:var(--ink);border-color:var(--accent)}
 .menu-button.action-fill{padding-inline:10px}
 .menu-button.action-fill .menu-lines:before,.menu-button.action-fill .menu-lines:after{background:currentColor}
-.filters .action-fill:is(:hover,:focus-visible){color:var(--ground)}
+
 .preview-toggle.action-fill{padding-inline:10px;border:1px solid var(--line);border-radius:6px}
-.preview-toggle.action-fill:is(:hover,:focus-visible){color:var(--ground);border-color:var(--accent)}
-.project-card .preview-play.action-fill:is(:hover,:focus-visible,:active){background:transparent;color:var(--ground);box-shadow:none}
+.preview-toggle.action-fill:is(:hover,:focus-visible){color:var(--ink);border-color:var(--accent)}
+.project-card .preview-play.action-fill:is(:hover,:focus-visible,:active){background:transparent;color:var(--ink);box-shadow:none}
 .lightbox .lightbox-close.action-fill{position:absolute;min-width:44px;min-height:44px;background:var(--ground);color:var(--ink)}
-.lightbox .lightbox-close.action-fill:is(:hover,:focus-visible){color:var(--ground)}
-.image-zoom:is(:hover,:focus-visible) .zoom-label.action-fill{color:var(--ground)}
-.image-zoom:is(:hover,:focus-visible) .zoom-label.action-fill::before{clip-path:circle(72% at 50% 50%);transition-duration:.68s,.12s}
-@media(prefers-reduced-motion:reduce){
- .action-fill::before{clip-path:none;opacity:0;transition:opacity .15s,box-shadow .12s}
- .action-fill:is(:hover,:focus-visible)::before{clip-path:none;opacity:1;transition-duration:.15s,.12s}
- .image-zoom:is(:hover,:focus-visible) .zoom-label.action-fill::before{clip-path:none;opacity:1;transition-duration:.15s,.12s}
-}
+
+
+.image-zoom:is(:hover,:focus-visible) .zoom-label.action-fill::before{clip-path:circle(72% at 50% 50%);transition-duration:.8s,.12s}
+/* The owner explicitly requests this bounded button feedback in both system modes. */
+
+/* A light base label remains readable until the red circle brings its dark copy. */
+.action-label{display:contents}
+.action-ink{position:absolute;inset:var(--action-inset,0px);z-index:1;display:flex;align-items:center;justify-content:inherit;gap:inherit;padding:inherit;border-radius:inherit;background:var(--accent);color:var(--ground);font:inherit;line-height:inherit;letter-spacing:inherit;white-space:inherit;pointer-events:none;user-select:none;clip-path:circle(0% at 50% 50%);transition:clip-path .28s cubic-bezier(.22,.45,.25,1),box-shadow .12s}
+.action-fill:is(:hover,:focus-visible)>.action-ink,.image-zoom:is(:hover,:focus-visible) .zoom-label>.action-ink{clip-path:circle(72% at 50% 50%);transition-duration:.8s}
+.nav-contact.action-fill:is(:hover,:focus-visible,:active){color:var(--ink)}
+.filters .action-ink,.lightbox-close .action-ink,.preview-play .action-ink{justify-content:center}
+.preview-play .action-ink{padding:0}
+.action-fill:active>.action-ink{box-shadow:inset 0 3px 6px #0005}

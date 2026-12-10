@@ -25,7 +25,7 @@ for(const [file,html] of cache){
  for(const code of languageCodes)assert(html.includes(`rel="alternate" hreflang="${code}"`),label+': alternate '+code);
  assert((html.match(/<h1\b/g)||[]).length===1,label+': heading hierarchy');
  assert(/<meta name="description" content="[^"]+"/.test(html),label+': description');
- const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
+ const ids=[...html.matchAll(/\sid="([^"]+)"/g)].map(m=>m[1]);
  assert(new Set(ids).size===ids.length,label+': duplicate ids');
  assert(!/https?:[^"'<>\s]*(?:amazonaws|X-Amz-|secure.notion-static)/i.test(html),label+': temporary media URL');
  for(const m of html.matchAll(/(?:href|src|poster|data-src|data-image|data-collage-animation)="([^"]+)"/g)){
@@ -50,9 +50,17 @@ for(const lang of languageCodes){
  const home=cache.get(path.join(root,prefix,'index.html'));
  const catalog=cache.get(path.join(root,prefix,'work/index.html'));
  const selected=[...home.matchAll(/data-record-id="([^"]+)"/g)].map(m=>m[1]);
- const expected=homeSelection.groups.flatMap(group=>group.anchors).map(anchor=>data.records.find(record=>record.anchor===anchor)?.id);
+ const expected=homeSelection.groups.flatMap(group=>group.anchors.flatMap(anchor=>{
+  const id=data.records.find(record=>record.anchor===anchor)?.id;
+  return group.previewImages ? group.previewImages.map(()=>id) : [id];
+ }));
+ const expectedPreviews=homeSelection.groups.flatMap(group=>group.anchors.flatMap(anchor=>{
+  const id=data.records.find(record=>record.anchor===anchor)?.id;
+  return group.previewImages ? group.previewImages.map(index=>id+':'+index) : [id];
+ }));
+ const selectedPreviews=[...home.matchAll(/data-preview-id="([^"]+)"/g)].map(m=>m[1]);
  assert(expected.every(Boolean),lang+': unknown editorial selection');
- assert(selected.length===expected.length&&new Set(selected).size===expected.length&&expected.every(id=>selected.includes(id)),lang+': editorial previews');
+ assert(JSON.stringify(selected)===JSON.stringify(expected)&&JSON.stringify(selectedPreviews)===JSON.stringify(expectedPreviews)&&new Set(selectedPreviews).size===expectedPreviews.length,lang+': editorial source coverage and unique preview slots');
  assert(!homeSelection.groups.flatMap(group=>group.anchors).some(anchor=>['sports-club-merch','sports-club-displays','urban-photo-studio','echowave-logo'].includes(anchor)),lang+': excluded homepage work');
  const entries=[...catalog.matchAll(/data-record-id="([^"]+)"/g)].map(m=>m[1]);
  assert(entries.length===recordIds.length&&recordIds.every(id=>entries.includes(id)),lang+': catalog completeness');

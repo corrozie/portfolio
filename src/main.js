@@ -77,7 +77,8 @@ document.querySelectorAll('[data-preview-toggle]').forEach(button => button.addE
   if (previewsPaused) manual.clear();
   document.querySelectorAll('[data-preview-toggle]').forEach(toggle => {
     toggle.setAttribute('aria-pressed',String(previewsPaused));
-    toggle.textContent = previewsPaused ? copy.previewResume : copy.previewPause;
+    const label = previewsPaused ? copy.previewResume : copy.previewPause;
+    for (const layer of toggle.querySelectorAll('.action-label,.action-ink')) layer.textContent = label;
   });
   syncPreviews();
 }));

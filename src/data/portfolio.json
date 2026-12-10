@@ -3121,7 +3121,8 @@
           },
           "kind": "artwork",
           "fit": "contain",
-          "full": true
+          "full": true,
+          "anchor": "vitium-print-001"
         },
         {
           "file": "vitium/look-02.webp",
@@ -3138,7 +3139,8 @@
           },
           "kind": "artwork",
           "fit": "contain",
-          "full": true
+          "full": true,
+          "anchor": "vitium-print-002"
         },
         {
           "file": "vitium/look-03.webp",
@@ -3155,7 +3157,8 @@
           },
           "kind": "artwork",
           "fit": "contain",
-          "full": true
+          "full": true,
+          "anchor": "vitium-print-003"
         },
         {
           "file": "vitium/look-04.webp",

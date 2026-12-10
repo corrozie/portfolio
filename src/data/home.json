@@ -57,7 +57,7 @@
         "en": "Fashion / Print",
         "ru": "Мода / Принты"
       },
-      "layout": "three",
+      "layout": "series",
       "anchors": [
         "vitium"
       ],
@@ -69,7 +69,21 @@
       "title": {
         "en": "VITIUM",
         "ru": "VITIUM"
-      }
+      },
+      "previewTitles": [
+        {
+          "en": "Print 001",
+          "ru": "Принт 001"
+        },
+        {
+          "en": "Print 002",
+          "ru": "Принт 002"
+        },
+        {
+          "en": "Print 003",
+          "ru": "Принт 003"
+        }
+      ]
     },
     {
       "id": "posters",
