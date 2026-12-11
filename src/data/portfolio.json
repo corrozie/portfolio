@@ -156,57 +156,6 @@
       ]
     },
     {
-      "id": "350309bba77f80178a29cddcecc175f2",
-      "sourceUrl": "https://app.notion.com/p/350309bba77f80178a29cddcecc175f2",
-      "title": {
-        "en": "Subscription form",
-        "ru": "Форма подписки"
-      },
-      "category": "UX/UI",
-      "tags": [
-        "2025",
-        "Figma",
-        "Web",
-        "Prototype"
-      ],
-      "year": "2025",
-      "favorite": false,
-      "favoriteOrder": null,
-      "caseSlug": "subscription-form",
-      "anchor": "subscription-form",
-      "summary": {
-        "en": "A subscription form interface created as an internship test assignment.",
-        "ru": "Интерфейс формы подписки, созданный в рамках тестового задания для стажировки."
-      },
-      "images": [
-        {
-          "file": "v2/subscription-form-01.webp",
-          "small": "v2/subscription-form-01-small.webp",
-          "width": 1920,
-          "height": 1162,
-          "alt": {
-            "en": "Subscription form — Project visual",
-            "ru": "Форма подписки — Визуальный результат"
-          },
-          "caption": {
-            "en": "Project visual",
-            "ru": "Визуальный результат"
-          },
-          "kind": "artwork",
-          "fit": "contain"
-        }
-      ],
-      "links": [
-        {
-          "href": "https://www.figma.com/design/sHwBYCQyRo8tbwKGKnY3RC/%D0%9A%D0%B5%D0%B9%D1%81-%D1%84%D0%BE%D1%80%D0%BC%D0%B0-%D0%BF%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D0%BA%D0%B8.-UX-UI?node-id=1-60&t=Q9RG9pjOdqt78u5q-1",
-          "label": {
-            "en": "Open Figma design",
-            "ru": "Открыть дизайн в Figma"
-          }
-        }
-      ]
-    },
-    {
       "id": "350309bba77f80229b17d2509926c231",
       "sourceUrl": "https://app.notion.com/p/350309bba77f80229b17d2509926c231",
       "title": {
@@ -551,7 +500,8 @@
           "fit": "contain"
         }
       ],
-      "links": []
+      "links": [],
+      "caseOnly": true
     },
     {
       "id": "350309bba77f809496f8eab5391361de",
@@ -594,7 +544,8 @@
           "fit": "contain"
         }
       ],
-      "links": []
+      "links": [],
+      "caseOnly": true
     },
     {
       "id": "350309bba77f807b80a8c17dc1587993",
@@ -994,7 +945,8 @@
           "fit": "contain"
         }
       ],
-      "links": []
+      "links": [],
+      "caseOnly": true
     },
     {
       "id": "350309bba77f8016805ff1e4568d921f",
@@ -1169,90 +1121,6 @@
           "alt": {
             "en": "Collapse — Poster artwork",
             "ru": "Collapse — Постер"
-          },
-          "caption": {
-            "en": "Poster artwork",
-            "ru": "Постер"
-          },
-          "kind": "artwork",
-          "fit": "contain"
-        }
-      ],
-      "links": []
-    },
-    {
-      "id": "350309bba77f8087b15af924c5df7cf0",
-      "sourceUrl": "https://app.notion.com/p/350309bba77f8087b15af924c5df7cf0",
-      "title": {
-        "en": "Neurohub",
-        "ru": "Нейрохаб"
-      },
-      "category": "Digital",
-      "tags": [
-        "2025",
-        "Photoshop",
-        "Poster"
-      ],
-      "year": "2025",
-      "favorite": false,
-      "favoriteOrder": null,
-      "caseSlug": "neurohub",
-      "anchor": "neurohub",
-      "summary": {
-        "en": "A digital promotional poster study made in Photoshop.",
-        "ru": "Цифровой рекламный постер в Photoshop."
-      },
-      "images": [
-        {
-          "file": "v2/neurohub-01.webp",
-          "small": "v2/neurohub-01-small.webp",
-          "width": 1920,
-          "height": 1080,
-          "alt": {
-            "en": "Neurohub — Poster artwork",
-            "ru": "Нейрохаб — Постер"
-          },
-          "caption": {
-            "en": "Poster artwork",
-            "ru": "Постер"
-          },
-          "kind": "artwork",
-          "fit": "contain"
-        }
-      ],
-      "links": []
-    },
-    {
-      "id": "350309bba77f80ceb7e2fd2223cdd786",
-      "sourceUrl": "https://app.notion.com/p/350309bba77f80ceb7e2fd2223cdd786",
-      "title": {
-        "en": "Evgeny Schwartz",
-        "ru": "Евгений Шварц"
-      },
-      "category": "Digital",
-      "tags": [
-        "2024",
-        "Figma",
-        "Poster"
-      ],
-      "year": "2024",
-      "favorite": false,
-      "favoriteOrder": null,
-      "caseSlug": "evgeny-schwartz",
-      "anchor": "evgeny-schwartz",
-      "summary": {
-        "en": "A typographic digital poster created in Figma.",
-        "ru": "Типографический цифровой постер, созданный в Figma."
-      },
-      "images": [
-        {
-          "file": "v2/evgeny-schwartz-01.webp",
-          "small": "v2/evgeny-schwartz-01-small.webp",
-          "width": 2000,
-          "height": 2500,
-          "alt": {
-            "en": "Evgeny Schwartz — Poster artwork",
-            "ru": "Евгений Шварц — Постер"
           },
           "caption": {
             "en": "Poster artwork",
@@ -1873,7 +1741,8 @@
           "fit": "contain"
         }
       ],
-      "links": []
+      "links": [],
+      "coverImageIndex": 1
     },
     {
       "id": "350309bba77f80248f6fdea5a9a91799",
@@ -2382,7 +2251,20 @@
         "height": 720,
         "hasAudio": true,
         "bytes": 7487663,
-        "preview": "v2/fashion-film-preview.mp4"
+        "preview": "v2/fashion-film-preview-v12.mp4",
+        "previewPoster": "v2/fashion-film-preview-v12.webp",
+        "previewSegments": [
+          [
+            15,
+            22
+          ],
+          [
+            33,
+            41
+          ]
+        ],
+        "previewWidth": 960,
+        "previewHeight": 540
       }
     },
     {
@@ -3077,7 +2959,24 @@
         "height": 720,
         "hasAudio": true,
         "bytes": 8019410,
-        "preview": "v2/vespera-preview.mp4"
+        "preview": "v2/vespera-preview-v12.mp4",
+        "previewPoster": "v2/vespera-preview-v12.webp",
+        "previewSegments": [
+          [
+            27.1,
+            33.3
+          ],
+          [
+            7.2,
+            12
+          ],
+          [
+            33.3,
+            43
+          ]
+        ],
+        "previewWidth": 960,
+        "previewHeight": 540
       }
     },
     {
@@ -3473,38 +3372,6 @@
       }
     },
     {
-      "slug": "subscription-form",
-      "recordIds": [
-        "350309bba77f80178a29cddcecc175f2"
-      ],
-      "title": {
-        "en": "Subscription form",
-        "ru": "Форма подписки"
-      },
-      "year": "2025",
-      "categories": [
-        "UX/UI"
-      ],
-      "summary": {
-        "en": "A subscription form interface created as an internship test assignment.",
-        "ru": "Интерфейс формы подписки, созданный в рамках тестового задания для стажировки."
-      },
-      "coverRecordId": "350309bba77f80178a29cddcecc175f2",
-      "decisions": [],
-      "format": {
-        "en": "Internship test assignment",
-        "ru": "Тестовое задание для стажировки"
-      },
-      "role": {
-        "en": "Interface design",
-        "ru": "Дизайн интерфейса"
-      },
-      "context": {
-        "en": "A subscription form interface created as an internship test assignment.",
-        "ru": "Интерфейс формы подписки, созданный в рамках тестового задания для стажировки."
-      }
-    },
-    {
       "slug": "echowave",
       "recordIds": [
         "350309bba77f80229b17d2509926c231",
@@ -3582,6 +3449,14 @@
       "outcome": {
         "en": "A connected identity system with a logo, palette, typography and a set of print and merchandise mockups.",
         "ru": "Цельная система айдентики: логотип, палитра, типографика, печатные носители и мокапы мерча."
+      },
+      "identityTitle": {
+        "en": "Logo & visual identity",
+        "ru": "Логотип и айдентика"
+      },
+      "identityIntro": {
+        "en": "The EchoWave name is connected to a waveform and continuous musical movement. Minimalism, digital graphics and the idea of music as art bring the logo and visual identity together.",
+        "ru": "Название EchoWave связано со звуковой волной и непрерывным движением музыки. Минимализм, цифровая графика и идея музыки как искусства объединяют логотип и визуальную систему."
       }
     },
     {
@@ -3651,6 +3526,14 @@
       "outcome": {
         "en": "A visual system extended into a poster series, notebooks and textile merchandise concepts.",
         "ru": "Визуальная система, продолженная в серии плакатов, блокнотах и концепции текстильного мерча."
+      },
+      "identityTitle": {
+        "en": "Identity system",
+        "ru": "Система айдентики"
+      },
+      "identityIntro": {
+        "en": "Architecture, typography and decorative motifs form the underlying tourism identity, connecting the posters, notebooks and textile collection.",
+        "ru": "Архитектура, типографика и декоративные мотивы формируют основу туристической айдентики, объединяя постеры, блокноты и текстильную коллекцию."
       }
     },
     {
@@ -3779,70 +3662,6 @@
       "context": {
         "en": "A digital poster study made in Photoshop.",
         "ru": "Исследование цифрового постера в Photoshop."
-      }
-    },
-    {
-      "slug": "neurohub",
-      "recordIds": [
-        "350309bba77f8087b15af924c5df7cf0"
-      ],
-      "title": {
-        "en": "Neurohub",
-        "ru": "Нейрохаб"
-      },
-      "year": "2025",
-      "categories": [
-        "Digital"
-      ],
-      "summary": {
-        "en": "A digital promotional poster study made in Photoshop.",
-        "ru": "Цифровой рекламный постер в Photoshop."
-      },
-      "coverRecordId": "350309bba77f8087b15af924c5df7cf0",
-      "decisions": [],
-      "format": {
-        "en": "Graphic design study",
-        "ru": "Графический дизайн"
-      },
-      "role": {
-        "en": "Graphic design",
-        "ru": "Графический дизайн"
-      },
-      "context": {
-        "en": "A digital promotional poster study made in Photoshop.",
-        "ru": "Цифровой рекламный постер в Photoshop."
-      }
-    },
-    {
-      "slug": "evgeny-schwartz",
-      "recordIds": [
-        "350309bba77f80ceb7e2fd2223cdd786"
-      ],
-      "title": {
-        "en": "Evgeny Schwartz",
-        "ru": "Евгений Шварц"
-      },
-      "year": "2024",
-      "categories": [
-        "Digital"
-      ],
-      "summary": {
-        "en": "A typographic digital poster created in Figma.",
-        "ru": "Типографический цифровой постер, созданный в Figma."
-      },
-      "coverRecordId": "350309bba77f80ceb7e2fd2223cdd786",
-      "decisions": [],
-      "format": {
-        "en": "Graphic design study",
-        "ru": "Графический дизайн"
-      },
-      "role": {
-        "en": "Graphic design",
-        "ru": "Графический дизайн"
-      },
-      "context": {
-        "en": "A typographic digital poster created in Figma.",
-        "ru": "Типографический цифровой постер, созданный в Figma."
       }
     },
     {
@@ -4594,5 +4413,10 @@
         "ru": "Три дизайна футболок, принты для передней и задней сторон, логотип VITIUM и AI fashion-презентация коллекции."
       }
     }
+  ],
+  "excludedAnchors": [
+    "subscription-form",
+    "evgeny-schwartz",
+    "neurohub"
   ]
 }

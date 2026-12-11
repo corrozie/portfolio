@@ -2,7 +2,7 @@
 
 Personal portfolio: https://corrozie.github.io/portfolio/ · repository: https://github.com/corrozie/portfolio
 
-Static, fully bilingual portfolio. The December 2026 source review accounts for **44 transferred Notion records, 23 source-flagged favorites and 31 case studies**. The source flags remain intact. The homepage now presents an editorial selection of 19 works in seven discipline/series groups; the user explicitly excluded sports-club work, Urban photo studio and the standalone EchoWave logo tile from that selection. The catalog contains all 44 works and links to the appropriate section of each case.
+Static, fully bilingual portfolio. The December 2026 source review accounts for **41 retained source records, 38 catalog entries, 23 source-flagged favorites and 28 case studies**. The source flags remain intact. The homepage now presents an editorial selection of 19 works in seven discipline/series groups; the user explicitly excluded sports-club work, Urban photo studio and the standalone EchoWave logo tile from that selection. The catalog contains 38 works and links to the appropriate section of each case.
 
 ## Run
 
@@ -18,7 +18,7 @@ Open http://127.0.0.1:4173/portfolio/. `dist` is generated and excluded from Git
 
 ## Content
 
-- `src/data/portfolio.json`: the central bilingual content source. `records` preserve the 44 transferred source entries, category, favorite property, stable anchor, image alternatives/captions, external design links and local video. `cases` group record IDs and provide bilingual context, task, contribution and outcome. New work needs both English and Russian copy here.
+- `src/data/portfolio.json`: the central bilingual content source. `records` preserve the 41 retained source entries, categories, favorite flags, anchors, bilingual image captions, external links and local video. Records marked `caseOnly` appear within their parent case explanations. `cases` group record IDs and provide bilingual context, task, contribution and outcome. New work needs both English and Russian copy here.
 - `src/i18n/en.js` and `ru.js`: navigation, homepage, contact, filters, controls and metadata. Always update both languages together. Graphics, project coverage and interactions must stay equivalent; Russian copy should read naturally.
 - `src/content.js`: verified email and Telegram.
 - `scripts/build.mjs`: shared layouts and static routing. Existing project slugs remain stable. `src/data/home.json` controls the editorial homepage groups, order, record anchors and About collage. It is intentionally separate from Notion favorite flags. The build catches missing or duplicate selected previews. For a single-record series, `previewImages` and bilingual `previewTitles` select independent homepage cards with unique preview IDs. They share one catalog record; image anchors link each card to its own case detail. Image `full: true` gives that asset a full gallery row.
@@ -30,7 +30,7 @@ The surname is **Дарьичева** in Russian and **Daricheva** in English. E
 
 ## Groups and source coverage
 
-EchoWave groups 5 records, Saint Petersburg 4, Koty sports club 2, and TouchDesigner experiments 6. The remaining 27 records each have their own case: 44 records become 31 cases without duplicating files as projects. There are 23 source-flagged favorites; 19 are currently shown in Selected Work according to the user’s editorial corrections. All 44 records remain in the catalog. Category keys retain the source semantics: UX/UI, Printing, Digital, Motion, 3D.
+EchoWave groups 5 records, Saint Petersburg 4, Koty sports club 2, and TouchDesigner experiments 6. The remaining 24 records each have their own case: 41 source records become 28 cases without duplicating files as projects. There are 23 source-flagged favorites; 19 are currently shown in Selected Work according to the user’s editorial corrections. The catalog presents 38 entries; three logo/identity records remain inside their parent cases. Category keys retain the source semantics: UX/UI, Printing, Digital, Motion, 3D.
 
 The earlier full source review read all 43 pages and both complete catalog/favorite query result sets. Three PDF blocks inside the student communications record could not be read: `Резюме предвыборная программа.pdf`, `Резюме Ася финал.pdf`, `презентация Студсовет.pdf`. Notion exposes them as unsupported external-object blocks without a download reference; their fallback Super page is unavailable. Their contents were not inferred. That case's six available images are included. Other records' two readable PDF decks contributed sixteen rendered slides. Coursework, test assignments, team attribution, fictional brands and AI-assisted Vespera production are identified honestly.
 
@@ -60,4 +60,10 @@ Prepared collage assets remain in public/assets/collage and are mapped in src/da
 
 ## VITIUM sync — 8 December 2026
 
-VITIUM adds one source record and one case, with all ten available image assets (three AI fashion presentations, six front/back print artworks and the original SVG logo). The owner corrected its context to a self-initiated concept; the Notion description and both site languages reflect that correction. All previous43 transferred records are retained as requested. This scoped sync does not claim a new full reconciliation with the live Notion catalog. Art Direction remains source metadata, without introducing a tag interface.
+VITIUM adds one source record and one case, with all ten available image assets (three AI fashion presentations, six front/back print artworks and the original SVG logo). The owner corrected its context to a self-initiated concept; the Notion description and both site languages reflect that correction. At that sync, all previous 43 transferred records were retained as requested. This scoped sync does not claim a new full reconciliation with the live Notion catalog. Art Direction remains source metadata, without introducing a tag interface.
+
+## Editorial refinement — 11 December 2026
+
+Subscription form, Evgeny Schwartz and Neurohub are removed from publication and their unused public images deleted. Their anchors remain in excludedAnchors to preserve the owner’s decision during future syncs. EchoWave logo and identity records form one explanatory section after the case applications; Saint Petersburg identity is likewise case-only. These three source rows do not become catalog cards. University communications now uses the Student council election image as its cover. All counts derive from visible records and current cases.
+
+The About tote uses echowave-tote-clean.webp: the built-in cleanup supplied only a new alpha silhouette, intersected with the original alpha; original artwork RGB remains untouched. It hangs behind the framed poster fragments. The full-film files are unchanged. Preview segments: Vespera 27.1–33.3, wet black stone 7.2–12.0, then 33.3–43.0 (amber excluded); Fashion 15–22 and 33–41. Silent versioned MP4 previews and matching first-frame posters are local assets.

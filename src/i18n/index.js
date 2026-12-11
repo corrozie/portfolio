@@ -21,7 +21,7 @@ export function getContent(lang) {
   const projects = localize(data.cases, lang).map(project => {
     const works = project.recordIds.map(id => records.find(record => record.id === id));
     const cover = works.find(record => record.id === project.coverRecordId) || works[0];
-    return { ...project, records: works, cover: cover.images[0], categoryLabel: project.categories.map(category => t.categories[category]).join(' / ') };
+    return { ...project, records: works.filter(record=>!record.caseOnly), identityRecords:works.filter(record=>record.caseOnly), cover: cover.images[cover.coverImageIndex || 0], categoryLabel: project.categories.map(category => t.categories[category]).join(' / ') };
   });
   const homeGroups = localize(home.groups, lang).map(group => {
     const project = projects.find(project => project.slug === group.caseSlug);
@@ -37,7 +37,7 @@ export function getContent(lang) {
     const record = records.find(record => record.anchor === item.anchor);
     return { ...item, record, image: record.images[item.image] };
   });
-  return { t, profile: { ...profile, name: t.name }, projects, records, favorites: records.filter(record => record.favorite), homeGroups, collage };
+  return { t, profile: { ...profile, name: t.name }, projects, records:records.filter(record=>!record.caseOnly), sourceRecords:records, favorites: records.filter(record => record.favorite), homeGroups, collage };
 }
 
 function localize(value, lang) {

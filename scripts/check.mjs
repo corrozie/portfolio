@@ -44,6 +44,7 @@ for(const [file,html] of cache){
 const recordIds=data.records.map(r=>r.id);
 assert(new Set(recordIds).size===recordIds.length,'Duplicate source records');
 const mapped=data.cases.flatMap(c=>c.recordIds);
+assert(!(data.excludedAnchors||[]).some(anchor=>data.records.some(record=>record.anchor===anchor)||data.cases.some(project=>project.slug===anchor)),'Editorially removed works must stay unpublished');
 assert(mapped.length===recordIds.length&&new Set(mapped).size===recordIds.length&&recordIds.every(id=>mapped.includes(id)),'Source record coverage');
 for(const lang of languageCodes){
  const prefix=lang==='en'?'':'ru/';
@@ -63,11 +64,12 @@ for(const lang of languageCodes){
  assert(JSON.stringify(selected)===JSON.stringify(expected)&&JSON.stringify(selectedPreviews)===JSON.stringify(expectedPreviews)&&new Set(selectedPreviews).size===expectedPreviews.length,lang+': editorial source coverage and unique preview slots');
  assert(!homeSelection.groups.flatMap(group=>group.anchors).some(anchor=>['sports-club-merch','sports-club-displays','urban-photo-studio','echowave-logo'].includes(anchor)),lang+': excluded homepage work');
  const entries=[...catalog.matchAll(/data-record-id="([^"]+)"/g)].map(m=>m[1]);
- assert(entries.length===recordIds.length&&recordIds.every(id=>entries.includes(id)),lang+': catalog completeness');
+ const catalogIds=data.records.filter(record=>!record.caseOnly).map(record=>record.id);
+ assert(entries.length===catalogIds.length&&catalogIds.every(id=>entries.includes(id)),lang+': catalog completeness');
  for(const project of getContent(lang).projects){
   const html=cache.get(path.join(root,prefix,'work',project.slug,'index.html'));
-  assert(project.records.every(r=>html.includes(`data-source-record="${r.id}"`)),lang+': missing case record '+project.slug);
-  if(['echowave','saint-petersburg'].includes(project.slug))assert(project.records.at(-1).anchor.endsWith('identity'),project.slug+': identity after applications');
+  assert([...project.records,...project.identityRecords].every(r=>html.includes(`data-source-record="${r.id}"`)),lang+': missing case record '+project.slug);
+  if(['echowave','saint-petersburg'].includes(project.slug))assert(project.identityRecords.at(-1)?.anchor.endsWith('identity')&&html.indexOf('id="identity"')>html.indexOf('id="'+project.records.at(-1).anchor+'"'),project.slug+': identity after applications');
  }
  assert(home.includes(`files/anastasia-daricheva-resume-${lang}.pdf`),lang+': résumé language');
  assert(!locales[lang].home.tools.some(tool=>/HTML|CSS/.test(tool)),lang+': tools');
@@ -79,4 +81,4 @@ for(const record of data.records){
  if(record.category==='Motion')assert(record.video?.file&&record.video.preview,record.id+': playable motion');
 }
 if(problems.length){console.error(problems.join('\n'));process.exit(1);}
-console.log(`Checked ${pages.length} pages, ${data.records.length} source records, ${data.records.filter(r=>r.favorite).length} favorites, ${data.cases.length} cases, both languages and all local targets.`);
+console.log(`Checked ${pages.length} pages, ${data.records.length} source records, ${data.records.filter(r=>!r.caseOnly).length} catalog entries, ${data.records.filter(r=>r.favorite).length} favorites, ${data.cases.length} cases, both languages and all local targets.`);

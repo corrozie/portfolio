@@ -264,7 +264,7 @@ html[lang=ru] .hero h1{font-size:clamp(70px,7.4vw,122px)}
 @media(max-width:760px){.work-grid--series{grid-template-columns:1fr}}
 
 /* A bounded red fill travels from the centre; labels and hit areas stay still. */
-.action-fill{position:relative;isolation:isolate;overflow:hidden;border-radius:6px;transition:color .25s,border-color .25s,box-shadow .12s}
+.action-fill{--action-radius:6px;--action-border:0px;position:relative;isolation:isolate;overflow:hidden;border-radius:var(--action-radius);transition:color .25s,border-color .25s,box-shadow .12s}
 .action-fill::before{content:'';position:absolute;inset:var(--action-inset,0px);z-index:-1;border-radius:inherit;background:var(--accent);clip-path:circle(0% at 50% 50%);pointer-events:none;transition:clip-path .28s cubic-bezier(.22,.45,.25,1),box-shadow .12s}
 .action-fill:is(:hover,:focus-visible)::before{clip-path:circle(72% at 50% 50%);transition-duration:.8s,.12s}
 .action-fill:is(:hover,:focus-visible){border-color:var(--accent);transform:none}
@@ -295,3 +295,26 @@ html[lang=ru] .hero h1{font-size:clamp(70px,7.4vw,122px)}
 .filters .action-ink,.lightbox-close .action-ink,.preview-play .action-ink{justify-content:center}
 .preview-play .action-ink{padding:0}
 .action-fill:active>.action-ink{box-shadow:inset 0 3px 6px #0005}
+
+/* Inner curves follow the border's inner edge, so no unfilled corner slivers remain. */
+.action-fill::before,.action-fill>.action-ink{border-radius:calc(var(--action-radius) - var(--action-border))}
+.text-link.action-fill,.nav-contact.action-fill,.filters .action-fill,.preview-toggle.action-fill,.button--outline.action-fill{--action-border:1px}
+.button.action-fill:not(.button--outline){border:0}
+.project-card .preview-play{--action-radius:7px}
+
+/* The inner corner markers echo the inset curve of the actual media aperture. */
+.project-card .focus-corners{--focus-radius:calc(var(--media-radius,14px) - 7px);inset:7px}
+.focus-corners i:nth-child(1){border-top-left-radius:var(--focus-radius)}
+.focus-corners i:nth-child(2){border-top-right-radius:var(--focus-radius)}
+.focus-corners i:nth-child(3){border-bottom-right-radius:var(--focus-radius)}
+.focus-corners i:nth-child(4){border-bottom-left-radius:var(--focus-radius)}
+
+/* Enlargement stays inside the artwork, without adding a full-width footer bar. */
+.image-zoom .zoom-label{--action-border:1px;position:absolute;inset:auto 10px 10px auto;display:inline-flex;min-height:36px;width:max-content;max-width:calc(100% - 20px);padding:7px 11px;border:1px solid #ffffff50;border-radius:6px;background:#101010e8;color:var(--ink);font-size:10px;justify-content:center;align-items:center}
+.case-identity{margin-top:64px;padding-top:36px;border-top:1px solid var(--line)}
+.case-identity h3{margin-bottom:20px}
+
+/* The tote hangs behind the posters, with its handle clear of the portrait. */
+.collage-piece--merch{--angle:-6deg;left:44%;right:auto;top:21%;z-index:0}
+.collage-piece--poster,.collage-piece--poster-back{border:3px solid #3a3733;background:#252321}
+@media(max-width:760px){.collage-piece--merch{left:44%;right:auto;top:24%}.collage-piece--poster,.collage-piece--poster-back{border-width:2px}.image-zoom .zoom-label{inset:auto 8px 8px auto;min-height:34px;padding:6px 9px}}
