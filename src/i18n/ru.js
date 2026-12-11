@@ -15,6 +15,7 @@ export default {
     "UX/UI": "UX/UI",
     "Printing": "Печать",
     "Digital": "Цифровая графика",
+    "Posters": "Постеры",
     "Motion": "Motion",
     "3D": "3D"
   },

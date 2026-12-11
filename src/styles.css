@@ -334,3 +334,10 @@ html[lang=ru] .hero h1{font-size:clamp(70px,7.4vw,122px)}
 /* Hang from the rear poster edge: the handle tip is the fixed rotation point. */
 .collage-piece--merch{--angle:6deg;left:52.5%;right:auto;top:23%;bottom:auto;width:40%;height:auto;aspect-ratio:674/1250;transform-origin:52% 0%;z-index:4}
 @media(max-width:760px){.collage-piece--merch{left:52.5%;top:28%;width:44%;height:auto}}
+
+/* Separate the context from its supporting brief; omit empty columns in the template. */
+.brief-grid{margin-block-start:48px;gap:32px}
+.brief-grid--single{grid-template-columns:1fr}
+.portrait{bottom:calc(-5% - 1px)}
+.collage-piece--flower{left:59%;bottom:-10%;width:42%;height:44%}
+@media(max-width:760px){.brief-grid{margin-block-start:36px;gap:28px}.collage-piece--flower{left:61%;bottom:-1%;width:42%;height:42%}}

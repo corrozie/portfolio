@@ -73,3 +73,9 @@ The About tote uses echowave-tote-clean.webp: the built-in cleanup supplied only
 The supplied official EN/RU resumes replace the previous PDFs without content edits. The hero Scroll to explore band is removed. Selected Work uses the first chapter’s rule as its single divider. The poster section uses the existing portrait Glorious Evolution artwork to show three vertical posters above Excellent Shot’s landscape artwork, capped at500px on desktop and stacked on phones. No works were added.
 
 Visible HTML text uses centralized nonbreaking spacing for English/Russian short function words and prose em dashes. Descriptive heading separators use colons; the Vespera/VITIUM branded titles retain their original dashes. About’s English lead uses a colon, and the long Russian VITIUM clause is rephrased naturally. URLs, metadata and PDF bytes are not typeset.
+
+## Playback and navigation refinement — 12 December 2026
+
+Fashion’s silent preview now uses16–21s and33–41s. Its original full film is unchanged. Project cards and About objects open the case at its beginning; in-case section anchors remain available. Posters opens a dedicated catalogue filter; central home data defines its complete poster/application membership. Original source categories and the main all-projects destination remain intact.
+
+Context-to-brief separation is48px desktop/36px phone. Empty brief labels/columns are omitted. The red hero disc is slightly inset beneath the coat clip, with a one-pixel photo adjustment. About uses echowave-tote-v14.webp: an extracted matte with original dark handle opacity restored and original artwork RGB preserved. A larger flower shares the tote’s depth and sits at its lower-right corner.

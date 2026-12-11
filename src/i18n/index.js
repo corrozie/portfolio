@@ -17,7 +17,7 @@ export function projectCount(count, lang) {
 export function getContent(lang) {
   const t = locales[lang];
   if (!t) throw new Error(`Unsupported language: ${lang}`);
-  const records = localize(data.records, lang).map(record => ({ ...record, categoryLabel: t.categories[record.category] }));
+  const records = localize(data.records, lang).map(record => ({ ...record, categoryLabel: t.categories[record.category], filterCategories:[record.category,...home.groups.filter(group=>group.catalogFilter&&(group.catalogAnchors||group.anchors).includes(record.anchor)).map(group=>group.catalogFilter)] }));
   const projects = localize(data.cases, lang).map(project => {
     const works = project.recordIds.map(id => records.find(record => record.id === id));
     const cover = works.find(record => record.id === project.coverRecordId) || works[0];
@@ -29,7 +29,7 @@ export function getContent(lang) {
       const record = records.find(record => record.anchor === anchor);
       return group.previewImages ? group.previewImages.map((index,position) => ({
         ...record, images:[record.images[index]], title:group.previewTitles[position], categoryLabel:record.title,
-        previewId:record.id+':'+index, linkAnchor:record.images[index].anchor
+        previewId:record.id+':'+index
       })) : group.previewImagesByAnchor?.[anchor] !== undefined ? [{...record,images:[record.images[group.previewImagesByAnchor[anchor]]]}] : [record];
     }) };
   });

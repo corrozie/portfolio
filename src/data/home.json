@@ -106,7 +106,17 @@
         "metalcore-poster",
         "excellent-shot"
       ],
-      "route": "work/",
+      "route": "work/?category=Posters",
+      "catalogFilter": "Posters",
+      "catalogAnchors": [
+        "glorious-evolution",
+        "departing-the-body",
+        "metalcore-poster",
+        "excellent-shot",
+        "collapse",
+        "saint-petersburg-posters",
+        "echowave-outdoor"
+      ],
       "previewImagesByAnchor": {
         "glorious-evolution": 1
       }
@@ -179,7 +189,7 @@
       "anchor": "echowave-merch",
       "image": 0,
       "position": "merch",
-      "asset": "collage/echowave-tote-clean.webp",
+      "asset": "collage/echowave-tote-v14.webp",
       "width": 674,
       "height": 1250,
       "depth": 10
@@ -192,7 +202,7 @@
       "animation": "collage/audio-reactive-flowers-loop.webp",
       "width": 474,
       "height": 359,
-      "depth": 94
+      "depth": 10
     }
   ]
 }
