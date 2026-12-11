@@ -173,7 +173,6 @@ export default {
     "previewPause": "Pause previews",
     "previewResume": "Play previews",
     "practice": "Different media. One visual language.",
-    "practiceNote": "The Final Glorious Evolution and Departing the Body, a Saint Petersburg notebook, an EchoWave tote and a moving excerpt from Audio Reactive Flowers.",
     "scope": "My contribution",
     "context": "Context",
     "image": "Image",

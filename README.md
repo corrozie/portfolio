@@ -79,3 +79,9 @@ Visible HTML text uses centralized nonbreaking spacing for English/Russian short
 Fashion’s silent preview now uses16–21s and33–41s. Its original full film is unchanged. Project cards and About objects open the case at its beginning; in-case section anchors remain available. Posters opens a dedicated catalogue filter; central home data defines its complete poster/application membership. Original source categories and the main all-projects destination remain intact.
 
 Context-to-brief separation is48px desktop/36px phone. Empty brief labels/columns are omitted. The red hero disc is slightly inset beneath the coat clip, with a one-pixel photo adjustment. About uses echowave-tote-v14.webp: an extracted matte with original dark handle opacity restored and original artwork RGB preserved. A larger flower shares the tote’s depth and sits at its lower-right corner.
+
+## Contextual entries and exclusive catalogue — 12 December 2026
+
+Case buttons open the case beginning. Multi-part previews point to source sections, and VITIUM preview cards point to their print; standalone projects start at the beginning. Catalogue classification is exclusive: standalone posters have Posters as their catalogue category and are omitted from Digital/Print filters. Original source disciplines are retained in data and case content. Brand-series applications stay with their existing series rather than the standalone poster group.
+
+Fashion now cuts16–20s directly into33.25–41s, removing the group-shot flash. The collage caption/rule is removed. Its repaired handle uses a newly extracted silhouette registered per row to the photographed outer edges, preserving original artwork RGB. Whole-word title wrapping and brand/subtitle blocks remove arbitrary internal word breaks; source metadata titles remain unchanged.

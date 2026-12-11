@@ -2251,15 +2251,15 @@
         "height": 720,
         "hasAudio": true,
         "bytes": 7487663,
-        "preview": "v2/fashion-film-preview-v14.mp4",
-        "previewPoster": "v2/fashion-film-preview-v14.webp",
+        "preview": "v2/fashion-film-preview-v15.mp4",
+        "previewPoster": "v2/fashion-film-preview-v15.webp",
         "previewSegments": [
           [
             16,
-            21
+            20
           ],
           [
-            33,
+            33.25,
             41
           ]
         ],

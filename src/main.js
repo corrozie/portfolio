@@ -92,7 +92,7 @@ function applyFilter(category, updateURL = true) {
   const selected = filterButtons.some(button => button.dataset.filter === category) ? category : 'All';
   filterButtons.forEach(button => button.setAttribute('aria-pressed',String(button.dataset.filter === selected)));
   let total = 0;
-  cards.forEach(card => { card.hidden = selected !== 'All' && !(card.dataset.filters || card.dataset.category).split('|').includes(selected); if (!card.hidden) total++; });
+  cards.forEach(card => { card.hidden = selected !== 'All' && card.dataset.category !== selected; if (!card.hidden) total++; });
   if (count) {
     const form = new Intl.PluralRules(root.lang).select(total);
     count.textContent = (copy.projectsShown[form] || copy.projectsShown.other).replace('{count}',total);
