@@ -23,7 +23,7 @@ Open http://127.0.0.1:4173/portfolio/. `dist` is generated and excluded from Git
 - `src/content.js`: verified email and Telegram.
 - `scripts/build.mjs`: shared layouts and static routing. Existing project slugs remain stable. `src/data/home.json` controls the editorial homepage groups, order, record anchors and About collage. It is intentionally separate from Notion favorite flags. The build catches missing or duplicate selected previews. For a single-record series, `previewImages` and bilingual `previewTitles` select independent homepage cards with unique preview IDs. They share one catalog record; image anchors link each card to its own case detail. Image `full: true` gives that asset a full gallery row.
 - `public/assets/v2/`: optimized local images, responsive small variants, ten controlled films and ten lightweight silent previews. Keep original artwork colors. Avoid expiring Notion media URLs.
-- `public/files/anastasia-daricheva-resume-en.pdf` and `-ru.pdf`: one-page, selectable-text résumés with portrait and links. Each site language links to its corresponding file.
+- `public/files/anastasia-daricheva-resume-en.pdf` and `-ru.pdf`: the owner-provided official EN/RU PDFs, copied byte-for-byte. Do not regenerate or edit them. Each site language links to the matching file with its own content-hash query to avoid stale downloads.
 - `src/styles.css`: layout, type, color and motion; `DESIGN.md` describes the system. Self-hosted Manrope supports Latin/Cyrillic; display type uses Barlow Condensed and a corresponding Oswald Cyrillic subset, with font licenses in `public/fonts`.
 
 The surname is **Дарьичева** in Russian and **Daricheva** in English. Education: IT in the Media Industry at Kosygin Russian State University / профиль «IT в медиаиндустрии», РГУ имени А. Н. Косыгина. HTML/CSS are not listed as design tools.
@@ -52,7 +52,7 @@ Commit and push to `main`. `.github/workflows/pages.yml` builds, checks and publ
 
 Decorative About loops and contact stars are removed, along with their observers and styles. Card arrows remain absent. The native cursor, focus corners, functional video controls and both languages are preserved.
 
-Artwork has one rounded aperture without grey backgrounds, borders or padding. Cards use their source proportions, and poster pairs share displayed heights with proportionate widths. Case covers/gallery images size to their real artwork bounds; the lightbox container is transparent. Original project colours and artwork remain untouched.
+Artwork has one rounded aperture without grey backgrounds, borders or padding. Cards use their source proportions, and the homepage poster section presents three portrait works above one landscape work, with proportionate widths. Case covers/gallery images size to their real artwork bounds; the lightbox container is transparent. Original project colours and artwork remain untouched.
 
 Hover zooms inner media by2.5% and applies20% black dimming, without moving labels or click targets. Reduced motion keeps dimming and focus feedback while removing spatial zoom. Corrozie is slightly smaller; Russian name typography is independently fitted to provide more space beside the portrait.
 
@@ -66,4 +66,10 @@ VITIUM adds one source record and one case, with all ten available image assets 
 
 Subscription form, Evgeny Schwartz and Neurohub are removed from publication and their unused public images deleted. Their anchors remain in excludedAnchors to preserve the owner’s decision during future syncs. EchoWave logo and identity records form one explanatory section after the case applications; Saint Petersburg identity is likewise case-only. These three source rows do not become catalog cards. University communications now uses the Student council election image as its cover. All counts derive from visible records and current cases.
 
-The About tote uses echowave-tote-clean.webp: the built-in cleanup supplied only a new alpha silhouette, intersected with the original alpha; original artwork RGB remains untouched. It hangs behind the framed poster fragments. The full-film files are unchanged. Preview segments: Vespera 27.1–33.3, wet black stone 7.2–12.0, then 33.3–43.0 (amber excluded); Fashion 15–22 and 33–41. Silent versioned MP4 previews and matching first-frame posters are local assets.
+The About tote uses echowave-tote-clean.webp: the built-in cleanup supplied only a new alpha silhouette, intersected with the original alpha; original artwork RGB remains untouched. It sits in front of both posters, with a slight clockwise tilt around its handle tip at the rear poster edge. Matching scroll depth keeps the handle attached to that edge. The full-film files are unchanged. Preview segments: Vespera 27.1–33.3, wet black stone 7.2–12.0, then 33.3–43.0 (amber excluded); Fashion 15–22 and 33–41. Silent versioned MP4 previews and matching first-frame posters are local assets.
+
+## Resume and typography refinement — 11 December 2026
+
+The supplied official EN/RU resumes replace the previous PDFs without content edits. The hero Scroll to explore band is removed. Selected Work uses the first chapter’s rule as its single divider. The poster section uses the existing portrait Glorious Evolution artwork to show three vertical posters above Excellent Shot’s landscape artwork, capped at500px on desktop and stacked on phones. No works were added.
+
+Visible HTML text uses centralized nonbreaking spacing for English/Russian short function words and prose em dashes. Descriptive heading separators use colons; the Vespera/VITIUM branded titles retain their original dashes. About’s English lead uses a colon, and the long Russian VITIUM clause is rephrased naturally. URLs, metadata and PDF bytes are not typeset.

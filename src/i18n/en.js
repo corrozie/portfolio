@@ -56,7 +56,7 @@ export default {
         "the pixels."
       ]
     ],
-    "aboutLead": "I like finding the visual logic in a project — how it works, what it says and how it feels.",
+    "aboutLead": "I like finding the visual logic in a project: how it works, what it says and how it feels.",
     "aboutBody": [
       "I’m Anastasia, a digital and graphic designer. I study Information Technology in the Media Industry at Kosygin Russian State University. My practice spans interfaces, visual identity and motion — bringing structure and a consistent visual language to each medium.",
       "Designing for a student information team taught me to work with shared templates, everyday deadlines and other people’s contributions. My portfolio brings together that practice, academic work and independent explorations."

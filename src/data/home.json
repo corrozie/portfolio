@@ -102,11 +102,14 @@
       "layout": "posters",
       "anchors": [
         "glorious-evolution",
-        "excellent-shot",
         "departing-the-body",
-        "metalcore-poster"
+        "metalcore-poster",
+        "excellent-shot"
       ],
-      "route": "work/"
+      "route": "work/",
+      "previewImagesByAnchor": {
+        "glorious-evolution": 1
+      }
     },
     {
       "id": "motion",
@@ -179,7 +182,7 @@
       "asset": "collage/echowave-tote-clean.webp",
       "width": 674,
       "height": 1250,
-      "depth": 66
+      "depth": 10
     },
     {
       "anchor": "audio-reactive-flowers",

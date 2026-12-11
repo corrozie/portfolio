@@ -30,7 +30,7 @@ export function getContent(lang) {
       return group.previewImages ? group.previewImages.map((index,position) => ({
         ...record, images:[record.images[index]], title:group.previewTitles[position], categoryLabel:record.title,
         previewId:record.id+':'+index, linkAnchor:record.images[index].anchor
-      })) : [record];
+      })) : group.previewImagesByAnchor?.[anchor] !== undefined ? [{...record,images:[record.images[group.previewImagesByAnchor[anchor]]]}] : [record];
     }) };
   });
   const collage = home.collage.map(item => {
