@@ -90,8 +90,7 @@
         "university-communications",
         "headphones-infographics"
       ],
-      "layout": "applied",
-      "route": "work/?category=Digital"
+      "layout": "applied"
     },
     {
       "id": "posters",
