@@ -1,7 +1,7 @@
 import en from './en.js';
 import ru from './ru.js';
 import data from '../data/portfolio.json' with { type: 'json' };
-import catalogOrder from '../data/catalog-order.json' with { type: 'json' };
+import { catalogOrder } from '../catalog-layout.js';
 import home from '../data/home.json' with { type: 'json' };
 import { profile } from '../content.js';
 

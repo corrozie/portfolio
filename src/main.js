@@ -88,9 +88,11 @@ document.addEventListener('visibilitychange',() => {root.classList.toggle('motio
 const filterButtons = [...document.querySelectorAll('[data-filter]')];
 const cards = [...document.querySelectorAll('[data-category]')];
 const count = document.querySelector('[data-count]');
+const catalogGrid = document.querySelector('.catalog-grid');
 function applyFilter(category, updateURL = true) {
   const selected = filterButtons.some(button => button.dataset.filter === category) ? category : 'All';
   filterButtons.forEach(button => button.setAttribute('aria-pressed',String(button.dataset.filter === selected)));
+  catalogGrid.toggleAttribute('data-filtered', selected !== 'All');
   let total = 0;
   cards.forEach(card => { card.hidden = selected !== 'All' && card.dataset.category !== selected; if (!card.hidden) total++; });
   if (count) {
