@@ -129,13 +129,53 @@ if (catalogGrid) {
   });
 }
 const dialog = document.querySelector('.lightbox');
-let previousFocus;
-document.querySelectorAll('[data-image]').forEach(button => button.addEventListener('click',() => {
-  previousFocus = button;
-  const image = dialog.querySelector('img'); image.src = button.dataset.image; image.alt = button.dataset.alt;
-  dialog.querySelector('p').textContent = button.dataset.alt; dialog.showModal();
-  document.body.classList.add('image-open'); dialog.querySelector('[data-close]').focus();
-}));
-dialog?.querySelector('[data-close]').addEventListener('click',() => dialog.close());
-dialog?.addEventListener('click',event => { if (event.target === dialog) dialog.close(); });
-dialog?.addEventListener('close',() => { document.body.classList.remove('image-open'); previousFocus?.focus({preventScroll:true}); });
+if (dialog) {
+  const fullImage = dialog.querySelector('img');
+  const caption = dialog.querySelector('.lightbox-caption p');
+  const original = dialog.querySelector('[data-original]');
+  const previous = dialog.querySelector('[data-previous]');
+  const next = dialog.querySelector('[data-next]');
+  const close = dialog.querySelector('[data-close]');
+  const counter = dialog.querySelector('[data-image-count]');
+  let opener;
+  let images = [];
+  let index = 0;
+  function showImage(position) {
+    index = (position + images.length) % images.length;
+    const { image, alt, caption:label } = images[index].dataset;
+    fullImage.src = image;
+    fullImage.alt = alt;
+    caption.textContent = label || alt;
+    original.href = image;
+    counter.textContent = copy.position.replace('{current}',index+1).replace('{total}',images.length);
+    previous.hidden = next.hidden = images.length < 2;
+  }
+  document.querySelectorAll('[data-image]').forEach(button => button.addEventListener('click',() => {
+    opener = button;
+    const gallery = button.closest('[data-gallery]');
+    images = gallery ? [...gallery.querySelectorAll('[data-image]')] : [button];
+    showImage(images.indexOf(button));
+    dialog.showModal();
+    document.body.classList.add('image-open');
+    close.focus();
+  }));
+  previous.addEventListener('click',() => showImage(index-1));
+  next.addEventListener('click',() => showImage(index+1));
+  close.addEventListener('click',() => dialog.close());
+  dialog.addEventListener('keydown',event => {
+    if (images.length < 2 || !['ArrowLeft','ArrowRight'].includes(event.key)) return;
+    event.preventDefault();
+    showImage(index + (event.key === 'ArrowRight' ? 1 : -1));
+  });
+  dialog.addEventListener('click',event => { if (event.target === dialog) dialog.close(); });
+  dialog.addEventListener('close',() => {
+    document.body.classList.remove('image-open');
+    opener?.focus({preventScroll:true});
+  });
+}
+document.addEventListener('play',event => {
+  if (!event.target.matches?.('video.case-video')) return;
+  for (const player of document.querySelectorAll('video.case-video')) {
+    if (player !== event.target) player.pause();
+  }
+},true);

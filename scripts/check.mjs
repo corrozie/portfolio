@@ -79,6 +79,7 @@ for(const lang of languageCodes){
  for(const project of getContent(lang).projects){
   const html=cache.get(path.join(root,prefix,'work',project.slug,'index.html'));
   assert([...project.records,...project.identityRecords].every(r=>html.includes(`data-source-record="${r.id}"`)),lang+': missing case record '+project.slug);
+  assert(!html.includes('href="#outcome"') || project.outcome,lang+': blank outcome '+project.slug);
  }
  assert(home.includes(`files/anastasia-daricheva-resume-${lang}.pdf`),lang+': résumé language');
  assert(!locales[lang].home.tools.some(tool=>/HTML|CSS/.test(tool)),lang+': tools');

@@ -1,3 +1,4 @@
+import { caseContent } from './case-layout.mjs';
 import { catalogRows } from '../src/catalog-layout.js';
 import fs from 'node:fs/promises';
 import path from 'node:path';
@@ -111,22 +112,40 @@ function renderSite(lang) {
     <div class="catalog-count"><p data-count role="status" aria-live="polite">${projectCount(projects.length,lang)}</p>${previewToggle()}</div>
     <div class="catalog-grid">${catalogRows.All.map(catalogRow).join('')}</div>
     <script type="application/json" id="catalog-rows">${json(catalogRows)}</script></main>` });
-  const zoom = (image, full = false) => `<figure${image.anchor ? ` id="${esc(image.anchor)}"` : ''}${full ? ' class="full"' : ''}><button class="image-zoom" style="--art-width:${Math.min(image.width,image.width/image.height*1050)}px" data-image="${asset('assets/' + image.file)}" data-alt="${esc(image.alt)}" aria-label="${esc(t.case.enlarge.replace('{alt}',image.alt))}">${img(image)}<span class="zoom-label action-fill">${esc(t.case.viewImage)}</span></button><figcaption>${esc(image.caption)}</figcaption></figure>`;
+  const zoom = (image, eager = false) => `<figure${image.anchor ? ` id="${esc(image.anchor)}"` : ''}>
+    <button class="image-zoom" data-image="${asset('assets/' + image.file)}" data-alt="${esc(image.alt)}" data-caption="${esc(image.caption)}" aria-label="${esc(t.case.enlarge.replace('{alt}',image.alt))}">
+      ${img(image,{lazy:!eager})}<span class="zoom-label action-fill">${esc(t.case.viewImage)}</span>
+    </button>${image.caption ? `<figcaption>${esc(image.caption)}</figcaption>` : ''}</figure>`;
   const film = record => record.video ? `<figure class="film"><video class="case-video" controls playsinline preload="none" poster="${asset('assets/' + record.video.poster)}" aria-label="${esc(record.title)}"><source src="${asset('assets/' + record.video.file)}" type="video/mp4">${esc(t.case.videoUnsupported)}</video><figcaption class="video-note">${esc(t.v2.play)} · <a href="${asset('assets/' + record.video.file)}" download>${esc(t.case.downloadFilm)}</a></figcaption></figure>` : '';
   const links = record => record.links?.length ? `<div class="case-links">${record.links.map(link => `<a class="text-link action-fill" href="${esc(link.href)}" target="_blank" rel="noopener noreferrer">${esc(link.label)}</a>`).join('')}</div>` : '';
-  const identity = project => project.identityRecords.length ? `<section class="case-identity" id="identity"><h3>${esc(project.identityTitle)}</h3><p>${esc(project.identityIntro)}</p>${project.identityRecords.map(record=>`<div id="${record.anchor}" data-source-record="${record.id}"><div class="gallery gallery--pair">${record.images.map((image,i)=>zoom(image,i===0||record.anchor.endsWith('identity')||image.width/image.height>2.2)).join('')}</div></div>`).join('')}</section>` : '';
-  const casePage = (project, position) => {
-    const next = projects[(position + 1) % projects.length];
+  const lightbox = () => `<dialog class="lightbox composition-lightbox" aria-label="${esc(t.case.dialog)}">
+    <div class="lightbox-toolbar">
+      <button type="button" class="text-link action-fill" data-previous>${esc(t.edition.previous)}</button>
+      <span data-image-count role="status"></span>
+      <button type="button" class="text-link action-fill" data-next>${esc(t.edition.next)}</button>
+      <button type="button" class="text-link action-fill" data-close>${esc(t.case.closeImage)}</button>
+    </div>
+    <div class="lightbox-stage"><img alt=""></div>
+    <div class="lightbox-caption"><p></p><a class="text-link action-fill" data-original target="_blank" rel="noopener">${esc(t.edition.original)}</a></div>
+  </dialog>`;
+  const casePage = project => {
+    const related = projects.filter(item => item.filters.includes(project.primary));
+    const next = related[(related.indexOf(project)+1)%related.length];
     const c = t.case;
-    return layout({ title:`${project.title} — ${profile.name}`, description:project.summary, route:`work/${project.slug}/`, image:'assets/' + project.cover.file, type:'article', body:`<main id="main"><section class="case-top wrap"><a class="back-link" href="${url('work/')}">${esc(c.all)}</a><div class="case-title-row case-title-row--${project.slug}"><h1>${projectHeading(project.title)}</h1><p>${esc(project.summary)}</p></div>
-      <dl class="case-meta">${[[c.discipline,project.categoryLabel],[c.year,project.year],[c.role,project.role],[c.type,project.format]].map(([label,value]) => `<div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join('')}</dl><div class="case-cover" style="--art-width:${Math.min(project.cover.width,project.cover.width/project.cover.height*840)}px">${img(project.cover,{lazy:false})}</div></section>
-      <div class="case-body wrap"><nav class="case-nav" aria-label="${esc(c.sections)}"><a href="#context">01 / ${esc(c.context)}</a><a href="#visuals">02 / ${esc(c.closer)}</a>${project.records.length > 1 ? project.records.map(record => `<a class="case-nav-record" href="#${record.anchor}">${esc(record.title)}</a>`).join('') : ''}${project.identityRecords.length ? `<a href="#identity">${esc(project.identityTitle)}</a>` : ''}<a href="#outcome">03 / ${esc(c.outcome)}</a></nav>
-      <article class="case-narrative"><section class="case-section" id="context"><p class="eyebrow">${esc(t.v2.context)}</p><h2>${esc(c.context)}</h2><p class="lead">${esc(project.context)}</p>${project.task || project.scope ? `<div class="brief-grid${project.task && project.scope ? '' : ' brief-grid--single'}">${project.task ? `<div><h3>${esc(c.brief)}</h3><p>${esc(project.task)}</p></div>` : ''}${project.scope ? `<div><h3>${esc(t.v2.scope)}</h3><p>${esc(project.scope)}</p></div>` : ''}</div>` : ''}${project.decisions?.length ? `<div class="decisions">${project.decisions.map(item => `<div class="decision"><h3>${esc(item.title)}</h3><p>${esc(item.text)}</p></div>`).join('')}</div>` : ''}</section>
-      <section class="case-section" id="visuals"><p class="eyebrow">${esc(c.closer)}</p><h2>${esc(c.visuals)}</h2><p>${esc(c.visualNote)}</p>
-      ${project.records.map(record => `<section class="record-section" id="${record.anchor}" data-source-record="${record.id}"><p class="record-tag">${esc(record.categoryLabel)}</p><h3>${esc(record.title)}</h3><p>${esc(record.summary)}</p>${film(record)}<div class="gallery ${record.images.length > 1 ? 'gallery--pair' : ''}">${record.images.map((image,i) => zoom(image, image.full || (i === 0 && record.galleryLayout !== 'pairs') || image.width / image.height > 2.2)).join('')}</div>${links(record)}</section>`).join('')}${identity(project)}</section>
-      <section class="case-section case-result" id="outcome"><p class="eyebrow">${esc(c.outcome)}</p><h2>${esc(c.result)}</h2><p class="lead">${esc(project.outcome)}</p></section></article></div>
-      <a class="next-project wrap" href="${url('work/' + next.slug + '/')}"><span>${esc(c.next)}</span><strong>${esc(next.title)}</strong></a></main>
-      <dialog class="lightbox" aria-label="${esc(c.dialog)}"><button class="lightbox-close action-fill" data-close aria-label="${esc(c.closeImage)}">×</button><img alt=""><p></p></dialog>` });
+    const mediaCover = project.coverRecord.video?.poster || project.cover.file;
+    const catalogUrl = url('work/?category='+project.primary);
+    const meta=[[c.discipline,project.categoryLabel],[c.year,project.year],[c.role,project.role],[c.type,project.format]];
+    return layout({title:`${project.title} — ${profile.name}`,description:project.summary,
+      route:`work/${project.slug}/`,image:'assets/'+mediaCover,type:'article',body:`<main id="main" class="composition-case">
+      <section class="case-top wrap">
+        <a class="back-link" href="${catalogUrl}">${esc(project.categoryLabel)}</a>
+        <div class="case-title-row case-title-row--${project.slug}"><h1>${projectHeading(project.title)}</h1><p>${esc(project.summary)}</p></div>
+        ${project.award ? `<p class="case-award">${esc(project.award)}</p>` : ''}
+        <dl class="case-meta">${meta.filter(([,value])=>value).map(([label,value]) => `<div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join('')}</dl>
+      </section>
+      <div class="case-story wrap">${caseContent(project,{t,esc,zoom,film,links})}</div>
+      <a class="next-project wrap" href="${url('work/'+next.slug+'/')}"><span>${esc(c.next)}</span><strong>${esc(next.title)}</strong></a></main>
+      ${lightbox()}`});
   };
   const notFound = () => layout({title:t.error.title,description:t.error.description,route:'404.html',body:`<main class="wrap error-page" id="main"><h1>${esc(t.error.heading)}</h1><p>${esc(t.error.text)}</p><a class="button action-fill" href="${url('work/')}">${esc(t.error.back)}</a></main>`});
   return { home, index, casePage, notFound, projects, hidden };
@@ -149,8 +168,8 @@ for (const lang of languageCodes) {
   const site = renderSite(lang);
   await write(lang,'',site.home());
   await write(lang,'work',site.index());
-  for (const [i,project] of site.projects.entries()) {
-    await write(lang,'work/' + project.slug,site.casePage(project,i));
+  for (const project of site.projects) {
+    await write(lang,'work/' + project.slug,site.casePage(project));
     if (lang === 'en') routes.push('work/' + project.slug + '/');
   }
   const catalog = localizedPath(lang,'work/');
