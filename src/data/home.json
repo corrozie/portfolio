@@ -3,87 +3,95 @@
     {
       "id": "interfaces",
       "title": {
-        "en": "Web & interfaces",
+        "en": "Web & Interfaces",
         "ru": "Сайты и интерфейсы"
       },
-      "category": {
-        "en": "UX/UI",
-        "ru": "UX/UI"
-      },
-      "summary": {
-        "en": "A monitoring dashboard, a literary journal and a travel website.",
-        "ru": "Система мониторинга, литературный журнал и сайт путешествий."
-      },
-      "layout": "three",
       "anchors": [
         "taxi-monitoring",
-        "prolitkult",
-        "atletour"
+        "prolitkult"
       ],
-      "route": "work/?category=UX%2FUI"
+      "layout": "two",
+      "route": "work/?category=Web"
     },
     {
-      "id": "saint-petersburg",
-      "caseSlug": "saint-petersburg",
-      "category": {
-        "en": "Identity / Print",
-        "ru": "Айдентика / Печать"
+      "id": "identity",
+      "title": {
+        "en": "Identity & Print",
+        "ru": "Айдентика и печать"
       },
-      "layout": "three",
       "anchors": [
         "saint-petersburg-posters",
-        "saint-petersburg-notebooks",
-        "white-nights-flowers"
-      ]
-    },
-    {
-      "id": "echowave",
-      "caseSlug": "echowave",
-      "category": {
-        "en": "Identity / Print",
-        "ru": "Айдентика / Печать"
-      },
-      "layout": "three",
-      "anchors": [
-        "echowave-merch",
-        "echowave-print",
-        "echowave-outdoor"
+        "echowave-merch"
+      ],
+      "layout": "two",
+      "route": "work/?category=Identity",
+      "caseLinks": true,
+      "previewTitles": [
+        {
+          "en": "Saint Petersburg",
+          "ru": "Санкт-Петербург"
+        },
+        {
+          "en": "EchoWave",
+          "ru": "EchoWave"
+        }
+      ],
+      "previewLabels": [
+        {
+          "en": "Tourism identity, print & textiles",
+          "ru": "Туристическая айдентика, печать и текстиль"
+        },
+        {
+          "en": "Music label identity & applications",
+          "ru": "Айдентика лейбла и её носители"
+        }
       ]
     },
     {
       "id": "vitium",
-      "caseSlug": "vitium",
-      "category": {
-        "en": "Fashion / Print",
-        "ru": "Мода / Принты"
+      "title": {
+        "en": "VITIUM",
+        "ru": "VITIUM"
       },
-      "layout": "series",
       "anchors": [
         "vitium"
       ],
+      "layout": "series",
+      "route": null,
+      "caseSlug": "vitium",
       "previewImages": [
         0,
         1,
         2
       ],
-      "title": {
-        "en": "VITIUM",
-        "ru": "VITIUM"
-      },
       "previewTitles": [
         {
-          "en": "Print 001",
-          "ru": "Принт 001"
+          "en": "Look 001",
+          "ru": "Образ 001"
         },
         {
-          "en": "Print 002",
-          "ru": "Принт 002"
+          "en": "Look 002",
+          "ru": "Образ 002"
         },
         {
-          "en": "Print 003",
-          "ru": "Принт 003"
+          "en": "Look 003",
+          "ru": "Образ 003"
         }
       ]
+    },
+    {
+      "id": "applied",
+      "title": {
+        "en": "Digital & Print",
+        "ru": "Цифровая графика и печать"
+      },
+      "anchors": [
+        "homakoll-elastic",
+        "university-communications",
+        "headphones-infographics"
+      ],
+      "layout": "applied",
+      "route": "work/?category=Digital"
     },
     {
       "id": "posters",
@@ -91,30 +99,13 @@
         "en": "Posters",
         "ru": "Постеры"
       },
-      "category": {
-        "en": "Digital / Print",
-        "ru": "Цифровая графика / Печать"
-      },
-      "summary": {
-        "en": "Typography, characters and atmosphere — across digital and print.",
-        "ru": "Типографика, персонажи и атмосфера — в цифровой и печатной графике."
-      },
-      "layout": "posters",
       "anchors": [
-        "glorious-evolution",
         "departing-the-body",
         "metalcore-poster",
-        "excellent-shot"
+        "glorious-evolution"
       ],
+      "layout": "posters",
       "route": "work/?category=Posters",
-      "catalogFilter": "Posters",
-      "catalogAnchors": [
-        "glorious-evolution",
-        "departing-the-body",
-        "metalcore-poster",
-        "excellent-shot",
-        "collapse"
-      ],
       "previewImagesByAnchor": {
         "glorious-evolution": 1
       }
@@ -122,37 +113,28 @@
     {
       "id": "motion",
       "title": {
-        "en": "Films & motion",
+        "en": "Films & Motion",
         "ru": "Видео и motion"
       },
-      "category": {
-        "en": "Motion",
-        "ru": "Motion"
-      },
-      "summary": {
-        "en": "A perfume concept and a fashion collection, told through moving images.",
-        "ru": "Концепция парфюма и коллекция одежды — через движение, монтаж и образ."
-      },
-      "layout": "two",
       "anchors": [
         "vespera",
         "fashion-film"
       ],
+      "layout": "two",
       "route": "work/?category=Motion"
     },
     {
       "id": "touchdesigner",
-      "caseSlug": "touchdesigner-lab",
-      "category": {
-        "en": "Motion / TouchDesigner",
-        "ru": "Motion / TouchDesigner"
+      "title": {
+        "en": "Creative Lab",
+        "ru": "Creative Lab"
       },
-      "layout": "three",
       "anchors": [
         "audio-reactive-flowers",
-        "particles-red",
-        "blob-tracking"
-      ]
+        "particles-red"
+      ],
+      "layout": "two",
+      "route": "work/?category=Lab"
     }
   ],
   "collage": [

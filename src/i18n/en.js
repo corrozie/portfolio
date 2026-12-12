@@ -5,7 +5,7 @@ export default {
     "Anastasia",
     "Daricheva."
   ],
-  "job": "Digital and graphic designer",
+  "job": "Multidisciplinary designer",
   "language": {
     "label": "Site language",
     "en": "English",
@@ -30,12 +30,11 @@ export default {
     "contact": "Let’s talk"
   },
   "home": {
-    "title": "Anastasia Daricheva — Digital & Graphic Designer",
-    "description": "Interfaces, visual identities and motion. Selected projects by Anastasia Daricheva, a digital and graphic designer.",
-    "discipline": "Digital & graphic designer",
+    "title": "Anastasia Daricheva — Multidisciplinary designer",
+    "description": "Interfaces, visual identity, print and motion by Anastasia Daricheva, a multidisciplinary designer.",
+    "discipline": "Multidisciplinary designer",
     "intro": [
-      "Interfaces, identity, print & motion.",
-      "A clear structure. A distinct visual voice."
+      "Interfaces, identity, print & motion."
     ],
     "explore": "Explore my work",
     "aboutLink": "A little about me",
@@ -59,7 +58,7 @@ export default {
     ],
     "aboutLead": "I like finding the visual logic in a project: how it works, what it says and how it feels.",
     "aboutBody": [
-      "I’m Anastasia, a digital and graphic designer. I study Information Technology in the Media Industry at Kosygin Russian State University. My practice spans interfaces, visual identity and motion — bringing structure and a consistent visual language to each medium.",
+      "I’m Anastasia, a multidisciplinary designer studying IT in the Media Industry at Kosygin Russian State University. I work across interfaces, visual identity, print and motion.",
       "Designing for a student information team taught me to work with shared templates, everyday deadlines and other people’s contributions. My portfolio brings together that practice, academic work and independent explorations."
     ],
     "skillsTitle": "What I work on",
@@ -98,16 +97,24 @@ export default {
       "Let’s start with a conversation."
     ],
     "telegram": "Telegram",
-    "discipline": "Digital & graphic design",
+    "discipline": "Multidisciplinary designer",
     "top": "Back to top"
   },
   "catalog": {
     "title": "Work — Anastasia Daricheva",
     "description": "Explore interface design, visual identity and motion projects, with detailed case studies and clear project roles.",
     "heading": "Work",
-    "intro": "Interfaces, print, digital graphics, motion and 3D. Follow an idea from the first visual to its applications.",
+    "intro": "Interfaces, visual identities, print, digital graphics and motion.",
     "filters": "Filter projects",
-    "all": "All projects"
+    "all": "All projects",
+    "directions": {
+      "Web": "Web & Interfaces",
+      "Identity": "Identity & Print",
+      "Digital": "Digital",
+      "Posters": "Posters",
+      "Motion": "Motion",
+      "Lab": "Creative Lab"
+    }
   },
   "case": {
     "all": "All projects",
@@ -150,7 +157,8 @@ export default {
     "previewPause": "Pause previews",
     "previewResume": "Play previews",
     "playPreview": "Play preview: {title}",
-    "pausePreview": "Pause preview: {title}"
+    "pausePreview": "Pause preview: {title}",
+    "position": "{current} of {total}"
   },
   "v2": {
     "works": {
@@ -186,5 +194,22 @@ export default {
     "pausePreview": "Pause preview: {title}",
     "allInCategory": "Explore the category",
     "portraitPractice": "Digital / Graphic / Motion"
+  },
+  "edition": {
+    "jump": "Jump to a discipline",
+    "materials": "Project materials",
+    "details": "More views",
+    "fullBoard": "Complete brand board",
+    "system": "Visual system",
+    "design": "Design decisions",
+    "artwork": "Final artwork",
+    "frames": "Frames from the finished film",
+    "original": "Open original",
+    "previous": "Previous image",
+    "next": "Next image",
+    "position": "{current} of {total}",
+    "look": "Look",
+    "prints": "Original prints",
+    "redirect": "Go to the project catalog"
   }
 };

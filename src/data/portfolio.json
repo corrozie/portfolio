@@ -1888,13 +1888,14 @@
       "links": [],
       "video": {
         "file": "v2/motion-350309bba77f806d8d65cbaf3d7594b2.mp4",
-        "poster": "v2/motion-350309bba77f806d8d65cbaf3d7594b2-poster.webp",
+        "poster": "composition/audio-reactive-white-frame-8.webp",
         "duration": 154.18,
         "width": 1280,
         "height": 720,
         "hasAudio": true,
         "bytes": 9847857,
-        "preview": "v2/audio-reactive-white-preview.mp4"
+        "preview": "v2/audio-reactive-white-preview.mp4",
+        "previewPoster": "composition/audio-reactive-white-frame-8.webp"
       }
     },
     {
@@ -1940,13 +1941,14 @@
       "links": [],
       "video": {
         "file": "v2/motion-350309bba77f803e9eb4f67c982e2db2.mp4",
-        "poster": "v2/motion-350309bba77f803e9eb4f67c982e2db2-poster.webp",
+        "poster": "composition/audio-reactive-violet-frame-4.webp",
         "duration": 82.75,
         "width": 1280,
         "height": 720,
         "hasAudio": true,
         "bytes": 4511519,
-        "preview": "v2/audio-reactive-violet-preview.mp4"
+        "preview": "v2/audio-reactive-violet-preview.mp4",
+        "previewPoster": "composition/audio-reactive-violet-frame-4.webp"
       }
     },
     {
@@ -2096,13 +2098,14 @@
       "links": [],
       "video": {
         "file": "v2/motion-350309bba77f80f1a160d53f03978e49.mp4",
-        "poster": "v2/motion-350309bba77f80f1a160d53f03978e49-poster.webp",
+        "poster": "composition/particles-blue-frame-8.webp",
         "duration": 9.43,
         "width": 1280,
         "height": 720,
         "hasAudio": true,
         "bytes": 3002650,
-        "preview": "v2/particles-blue-preview.mp4"
+        "preview": "v2/particles-blue-preview.mp4",
+        "previewPoster": "composition/particles-blue-frame-8.webp"
       }
     },
     {
@@ -2462,7 +2465,8 @@
           "fit": "contain"
         }
       ],
-      "links": []
+      "links": [],
+      "coverImageIndex": 3
     },
     {
       "id": "df2309bba77f834c9b67011ea556963f",
@@ -3012,14 +3016,14 @@
       "links": [],
       "video": {
         "file": "v2/motion-406309bba77f8069a899f360fb3a48a9.mp4",
-        "poster": "v2/motion-406309bba77f8069a899f360fb3a48a9-poster.webp",
+        "poster": "composition/vespera-frame-43.webp",
         "duration": 46,
         "width": 1280,
         "height": 720,
         "hasAudio": true,
         "bytes": 8019410,
         "preview": "v2/vespera-preview-v12.mp4",
-        "previewPoster": "v2/vespera-preview-v12.webp",
+        "previewPoster": "composition/vespera-frame-43.webp",
         "previewSegments": [
           [
             27.1,
@@ -3349,7 +3353,35 @@
       "outcome": {
         "en": "Delivered a desktop interface concept focused on fleet status and priority problems.",
         "ru": "Разработана концепция десктопного интерфейса с акцентом на состояние автопарка и приоритетные проблемы."
-      }
+      },
+      "detailImages": [
+        {
+          "file": "composition/taxi-alerts.webp",
+          "width": 477,
+          "height": 781,
+          "alt": {
+            "en": "Interface detail: incidents and vehicle statuses",
+            "ru": "Фрагмент интерфейса: инциденты и статусы автомобилей"
+          },
+          "caption": {
+            "en": "Interface detail: incidents and vehicle statuses",
+            "ru": "Фрагмент интерфейса: инциденты и статусы автомобилей"
+          }
+        },
+        {
+          "file": "composition/taxi-map.webp",
+          "width": 735,
+          "height": 723,
+          "alt": {
+            "en": "Interface detail: fleet map and markers",
+            "ru": "Фрагмент интерфейса: карта автопарка и маркеры"
+          },
+          "caption": {
+            "en": "Interface detail: fleet map and markers",
+            "ru": "Фрагмент интерфейса: карта автопарка и маркеры"
+          }
+        }
+      ]
     },
     {
       "slug": "prolitkult",
@@ -3414,6 +3446,10 @@
       "outcome": {
         "en": "Our team placed first in the hackathon's Web Development track. My contribution was the typography, composition and visual system.",
         "ru": "Наша команда заняла первое место в треке «Разработка сайта». Мой вклад — типографика, композиция и визуальная система."
+      },
+      "award": {
+        "en": "First place · Learning through Service hackathon, Web Development track",
+        "ru": "Первое место · хакатон «Обучение служением», трек «Разработка сайта»"
       }
     },
     {
@@ -3644,7 +3680,58 @@
       "identityIntro": {
         "en": "Architecture, typography and decorative motifs form the underlying tourism identity, connecting the posters, notebooks and textile collection.",
         "ru": "Архитектура, типографика и декоративные мотивы формируют основу туристической айдентики, объединяя постеры, блокноты и текстильную коллекцию."
-      }
+      },
+      "detailImages": [
+        {
+          "file": "composition/petersburg-symbol.webp",
+          "width": 784,
+          "height": 406,
+          "alt": {
+            "en": "Brand board detail: wordmark",
+            "ru": "Фрагмент брендборда: логотип"
+          },
+          "caption": {
+            "en": "Brand board detail: wordmark",
+            "ru": "Фрагмент брендборда: логотип"
+          }
+        },
+        {
+          "file": "composition/petersburg-type.webp",
+          "width": 778,
+          "height": 395,
+          "alt": {
+            "en": "Brand board detail: architectural typography",
+            "ru": "Фрагмент брендборда: архитектурная типографика"
+          },
+          "caption": {
+            "en": "Brand board detail: architectural typography",
+            "ru": "Фрагмент брендборда: архитектурная типографика"
+          }
+        }
+      ],
+      "palette": [
+        {
+          "hex": "#f9f4ea",
+          "name": {
+            "en": "Ivory",
+            "ru": "Молочный"
+          }
+        },
+        {
+          "hex": "#000b35",
+          "name": {
+            "en": "Midnight blue",
+            "ru": "Глубокий синий"
+          }
+        },
+        {
+          "hex": "#c77d34",
+          "name": {
+            "en": "Ochre",
+            "ru": "Охра"
+          }
+        }
+      ]
     },
     {
       "slug": "glorious-evolution",
@@ -4035,7 +4122,7 @@
         "en": "Six studies spanning audio-reactive forms, particles and blob tracking.",
         "ru": "Шесть экспериментов: аудиореактивные формы, частицы и blob tracking."
       },
-      "coverRecordId": "350309bba77f806d8d65cbaf3d7594b2",
+      "coverRecordId": "350309bba77f80c4a084c56994640a2c",
       "decisions": [
         {
           "title": {
@@ -4083,7 +4170,8 @@
       "scope": {
         "en": "Audio Reactive White, Violet and Flowers; Particles Red and Blue; Blob Tracking.",
         "ru": "Audio Reactive White, Violet и Flowers; Particles Red и Blue; Blob Tracking."
-      }
+      },
+      "primaryFilter": "Lab"
     },
     {
       "slug": "color-grading",
@@ -4147,7 +4235,8 @@
       "context": {
         "en": "A logo animation made in After Effects.",
         "ru": "Анимация логотипа, созданная в After Effects."
-      }
+      },
+      "primaryFilter": "Lab"
     },
     {
       "slug": "fashion-film",
@@ -4173,13 +4262,41 @@
         "ru": "Видеоработа"
       },
       "role": {
-        "en": "Motion design and editing",
-        "ru": "Моушн-дизайн и монтаж"
+        "en": "Video editing · Premiere Pro",
+        "ru": "Видеомонтаж · Premiere Pro"
       },
       "context": {
         "en": "A promotional video for a clothing collection, edited in Premiere Pro.",
         "ru": "Проморолик коллекции одежды, смонтированный в Premiere Pro."
-      }
+      },
+      "detailImages": [
+        {
+          "file": "composition/fashion-film-frame-19.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": {
+            "en": "Pig mask close-up",
+            "ru": "Крупный план маски поросёнка"
+          },
+          "caption": {
+            "en": "Pig mask close-up",
+            "ru": "Крупный план маски поросёнка"
+          }
+        },
+        {
+          "file": "composition/fashion-film-frame-36.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": {
+            "en": "Black mask close-up",
+            "ru": "Крупный план чёрной маски"
+          },
+          "caption": {
+            "en": "Black mask close-up",
+            "ru": "Крупный план чёрной маски"
+          }
+        }
+      ]
     },
     {
       "slug": "urban-photo-studio",
@@ -4327,7 +4444,7 @@
         "en": "An existing sports club identity adapted across merchandise and large-format displays.",
         "ru": "Адаптация существующей айдентики спортивного клуба для мерча и крупноформатных носителей."
       },
-      "coverRecordId": "368309bba77f8018ba87f45dc7e3865a",
+      "coverRecordId": "368309bba77f801bbdd6cdc7b9d0ec48",
       "decisions": [],
       "format": {
         "en": "Academic practice · Existing identity adaptation",
@@ -4477,7 +4594,61 @@
       "outcome": {
         "en": "A complete conceptual perfume promo, combining art direction, AI visual generation, typography and motion editing.",
         "ru": "Завершённый концептуальный проморолик, объединяющий арт-дирекшн, генерацию визуальных материалов, типографику и моушн-дизайн."
-      }
+      },
+      "detailImages": [
+        {
+          "file": "composition/vespera-frame-7.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": {
+            "en": "Wet black stone",
+            "ru": "Мокрый чёрный камень"
+          },
+          "caption": {
+            "en": "Wet black stone",
+            "ru": "Мокрый чёрный камень"
+          }
+        },
+        {
+          "file": "composition/vespera-frame-16.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": {
+            "en": "Burgundy petals",
+            "ru": "Бордовые лепестки"
+          },
+          "caption": {
+            "en": "Burgundy petals",
+            "ru": "Бордовые лепестки"
+          }
+        },
+        {
+          "file": "composition/vespera-frame-22.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": {
+            "en": "Smoke in side light",
+            "ru": "Дым в боковом свете"
+          },
+          "caption": {
+            "en": "Smoke in side light",
+            "ru": "Дым в боковом свете"
+          }
+        },
+        {
+          "file": "composition/vespera-frame-28.webp",
+          "width": 1280,
+          "height": 720,
+          "alt": {
+            "en": "Light on glass",
+            "ru": "Свет на стекле"
+          },
+          "caption": {
+            "en": "Light on glass",
+            "ru": "Свет на стекле"
+          }
+        }
+      ]
     },
     {
       "slug": "vitium",

@@ -1,15 +1,36 @@
-[
-  ["taxi-monitoring","prolitkult","atletour"],
-  ["saint-petersburg-posters","saint-petersburg-notebooks","white-nights-flowers"],
-  ["echowave-merch","echowave-outdoor","echowave-print"],
-  ["vitium","vespera","fashion-film"],
-  ["homakoll-elastic","university-communications","headphones-infographics"],
-  ["departing-the-body","metalcore-poster","collapse"],
-  ["glorious-evolution","excellent-shot","aroma-spray"],
-  ["audio-reactive-flowers","particles-blue","particles-red"],
-  ["blob-tracking","audio-reactive-violet","audio-reactive-white"],
-  ["sports-club-displays","sports-club-merch","da-business-card"],
-  ["urban-photo-studio","light-modern-bathroom","movie-camera"],
-  ["calligraphy","logo-animation","color-grading"],
-  ["engagement-presentation","game-presentation","spool"]
-]
+{
+  "All": [
+    ["taxi-monitoring","prolitkult"],
+    ["saint-petersburg","echowave"],
+    ["vitium","vespera"],
+    ["homakoll-elastic","university-communications","headphones-infographics"],
+    ["fashion-film","departing-the-body","metalcore-poster"],
+    ["glorious-evolution","excellent-shot","collapse"],
+    ["aroma-spray","sports-club","touchdesigner-lab"],
+    ["urban-photo-studio","calligraphy","logo-animation"],
+    ["atletour"]
+  ],
+  "Web": [
+    ["taxi-monitoring","prolitkult"],
+    ["atletour"]
+  ],
+  "Identity": [
+    ["saint-petersburg","echowave"],
+    ["vitium","homakoll-elastic","sports-club"]
+  ],
+  "Digital": [
+    ["university-communications","headphones-infographics","aroma-spray"]
+  ],
+  "Posters": [
+    ["departing-the-body","metalcore-poster","collapse"],
+    ["glorious-evolution","excellent-shot"]
+  ],
+  "Motion": [
+    ["vespera","fashion-film"],
+    ["touchdesigner-lab","logo-animation"]
+  ],
+  "Lab": [
+    ["touchdesigner-lab","urban-photo-studio"],
+    ["calligraphy","logo-animation"]
+  ]
+}
