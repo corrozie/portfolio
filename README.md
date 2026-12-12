@@ -85,3 +85,9 @@ Context-to-brief separation is48px desktop/36px phone. Empty brief labels/column
 Case buttons open the case beginning. Multi-part previews point to source sections, and VITIUM preview cards point to their print; standalone projects start at the beginning. Catalogue classification is exclusive: standalone posters have Posters as their catalogue category and are omitted from Digital/Print filters. Original source disciplines are retained in data and case content. Brand-series applications stay with their existing series rather than the standalone poster group.
 
 Fashion now cuts16–20s directly into33.25–41s, removing the group-shot flash. The collage caption/rule is removed. Its repaired handle uses a newly extracted silhouette registered per row to the photographed outer edges, preserving original artwork RGB. Whole-word title wrapping and brand/subtitle blocks remove arbitrary internal word breaks; source metadata titles remain unchanged.
+
+## T-shirt mockup replacement — 12 December 2026
+
+The owner-supplied EchoWave black/white T-shirt mockups and Saint Petersburg floral T-shirt image replace only their previous flat T-shirt mockups. Native1448×1086 WebP images and780px thumbnails are local; captions and accessible text are bilingual. Tote imagery and case covers are unchanged. The three original PNGs were also uploaded directly to Notion and replaced in the corresponding existing image blocks on source pages350309bba77f80229b17d2509926c231 and350309bba77f806cb5a5d8f0c785aba7.
+
+The collage notebook is above the tote at z-index6, including keyboard focus. Its position, dimensions, angle and scroll depth remain unchanged.

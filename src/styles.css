@@ -355,3 +355,6 @@ html[lang=ru] .case-title-row h1{font-size:clamp(var(--case-title-min,42px),calc
 .case-title-row--touchdesigner-lab{--case-title-min:40px}
 .next-project h2{overflow-wrap:normal;word-break:normal;hyphens:none;text-wrap:balance}
 @media(max-width:1100px){.case-title-row{display:block}.case-title-row>p{margin-top:24px;max-width:60ch}}
+
+/* Preserve the collage geometry; the notebook sits above the tote. */
+.collage-piece--paper,.collage-piece--paper:focus-visible{z-index:6}

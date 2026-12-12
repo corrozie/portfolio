@@ -212,33 +212,33 @@
           "fit": "contain"
         },
         {
-          "file": "v2/echowave-merch-03.webp",
-          "small": "v2/echowave-merch-03-small.webp",
-          "width": 2000,
-          "height": 1290,
+          "file": "v2/echowave-tshirt-dark-v16.webp",
+          "small": "v2/echowave-tshirt-dark-v16-small.webp",
+          "width": 1448,
+          "height": 1086,
           "alt": {
-            "en": "EchoWave — totes & T-shirts — T-shirt mockup",
-            "ru": "EchoWave — шоперы и футболки — Мокап футболки"
+            "en": "EchoWave — totes & T-shirts: Black T-shirt mockup: front and back",
+            "ru": "EchoWave — шоперы и футболки: Чёрная футболка: вид спереди и сзади"
           },
           "caption": {
-            "en": "T-shirt mockup",
-            "ru": "Мокап футболки"
+            "en": "Black T-shirt mockup: front and back",
+            "ru": "Чёрная футболка: вид спереди и сзади"
           },
           "kind": "mockup",
           "fit": "contain"
         },
         {
-          "file": "v2/echowave-merch-04.webp",
-          "small": "v2/echowave-merch-04-small.webp",
-          "width": 2000,
-          "height": 1290,
+          "file": "v2/echowave-tshirt-light-v16.webp",
+          "small": "v2/echowave-tshirt-light-v16-small.webp",
+          "width": 1448,
+          "height": 1086,
           "alt": {
-            "en": "EchoWave — totes & T-shirts — T-shirt mockup",
-            "ru": "EchoWave — шоперы и футболки — Мокап футболки"
+            "en": "EchoWave — totes & T-shirts: White T-shirt mockup: front and back",
+            "ru": "EchoWave — шоперы и футболки: Белая футболка: вид спереди и сзади"
           },
           "caption": {
-            "en": "T-shirt mockup",
-            "ru": "Мокап футболки"
+            "en": "White T-shirt mockup: front and back",
+            "ru": "Белая футболка: вид спереди и сзади"
           },
           "kind": "mockup",
           "fit": "contain"
@@ -886,17 +886,17 @@
           "fit": "contain"
         },
         {
-          "file": "v2/white-nights-flowers-03.webp",
-          "small": "v2/white-nights-flowers-03-small.webp",
-          "width": 2000,
-          "height": 1290,
+          "file": "v2/petersburg-tshirt-v16.webp",
+          "small": "v2/petersburg-tshirt-v16-small.webp",
+          "width": 1448,
+          "height": 1086,
           "alt": {
-            "en": "Flowers of the White Nights — T-shirt mockup",
-            "ru": "«Цветы белых ночей» — Мокап футболки"
+            "en": "Flowers of the White Nights: T-shirt mockup: front and back",
+            "ru": "«Цветы белых ночей»: Футболка: вид спереди и сзади"
           },
           "caption": {
-            "en": "T-shirt mockup",
-            "ru": "Мокап футболки"
+            "en": "T-shirt mockup: front and back",
+            "ru": "Футболка: вид спереди и сзади"
           },
           "kind": "mockup",
           "fit": "contain"
