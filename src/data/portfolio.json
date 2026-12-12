@@ -1,6 +1,64 @@
 {
   "records": [
     {
+      "id": "434309bba77f81bcbfacfa3bb5af1e98",
+      "sourceUrl": "https://app.notion.com/p/434309bba77f81bcbfacfa3bb5af1e98",
+      "title": {
+        "en": "homakoll elastic — packaging design",
+        "ru": "homakoll elastic — дизайн упаковки"
+      },
+      "category": "Printing",
+      "tags": [
+        "2026",
+        "Mockup"
+      ],
+      "year": "2026",
+      "favorite": false,
+      "favoriteOrder": null,
+      "caseSlug": "homakoll-elastic",
+      "anchor": "homakoll-elastic",
+      "summary": {
+        "en": "Packaging concept for homa’s tile adhesive, shown as a bucket mockup and a full wraparound label.",
+        "ru": "Концепция упаковки плиточного клея бренда homa. В кейсе — мокап ведра и полная развёртка этикетки."
+      },
+      "images": [
+        {
+          "file": "v2/homakoll-elastic-bucket.webp",
+          "small": "v2/homakoll-elastic-bucket-small.webp",
+          "width": 1672,
+          "height": 941,
+          "alt": {
+            "en": "homakoll elastic bucket with a red lid and stone-textured label",
+            "ru": "Ведро homakoll elastic с красной крышкой и этикеткой с каменной фактурой"
+          },
+          "caption": {
+            "en": "Bucket mockup",
+            "ru": "Мокап ведра"
+          },
+          "kind": "mockup",
+          "fit": "contain"
+        },
+        {
+          "file": "v2/homakoll-elastic-label.webp",
+          "small": "v2/homakoll-elastic-label-small.webp",
+          "width": 6094,
+          "height": 1252,
+          "alt": {
+            "en": "Flat homakoll elastic label with product name, pictograms and technical specifications",
+            "ru": "Развёртка этикетки homakoll elastic с названием, пиктограммами и техническими характеристиками"
+          },
+          "caption": {
+            "en": "Full wraparound label",
+            "ru": "Полная развёртка этикетки"
+          },
+          "kind": "artwork",
+          "fit": "contain",
+          "full": true
+        }
+      ],
+      "links": []
+    },
+    {
       "id": "3d2309bba77f809a97eac59081372314",
       "sourceUrl": "https://app.notion.com/p/3d2309bba77f809a97eac59081372314",
       "title": {
@@ -3177,6 +3235,57 @@
     }
   ],
   "cases": [
+    {
+      "slug": "homakoll-elastic",
+      "recordIds": [
+        "434309bba77f81bcbfacfa3bb5af1e98"
+      ],
+      "title": {
+        "en": "homakoll elastic — packaging design",
+        "ru": "homakoll elastic — дизайн упаковки"
+      },
+      "year": "2026",
+      "categories": [
+        "Printing"
+      ],
+      "summary": {
+        "en": "Packaging concept for homa’s tile adhesive, shown as a bucket mockup and a full wraparound label.",
+        "ru": "Концепция упаковки плиточного клея бренда homa. В кейсе — мокап ведра и полная развёртка этикетки."
+      },
+      "coverRecordId": "434309bba77f81bcbfacfa3bb5af1e98",
+      "decisions": [
+        {
+          "title": {
+            "en": "Texture and geometry",
+            "ru": "Фактура и геометрия"
+          },
+          "text": {
+            "en": "Stone textures reference the material the adhesive is used with. Diagonal bands echo the geometry of the homa logo, and a red accent draws attention to the product category.",
+            "ru": "Каменная фактура отсылает к материалу, с которым используют клей. Диагонали повторяют геометрию знака homa, а красный акцент выделяет назначение продукта."
+          }
+        }
+      ],
+      "format": {
+        "en": "Packaging concept",
+        "ru": "Концепция упаковки"
+      },
+      "role": {
+        "en": "Packaging and label design",
+        "ru": "Дизайн упаковки и вёрстка этикетки"
+      },
+      "context": {
+        "en": "homakoll elastic is a tile adhesive from homa. I designed a wraparound label that puts the product name and its intended use up front and groups the technical information on the side.",
+        "ru": "homakoll elastic — плиточный клей бренда homa. Я разработала круговую этикетку, на которой название и назначение продукта считываются с лицевой стороны, а технические характеристики собраны в отдельном боковом блоке."
+      },
+      "task": {
+        "en": "Make the product easy to identify and give the specifications a clearly defined place on the wraparound label.",
+        "ru": "Сделать продукт узнаваемым и выделить на круговой этикетке отдельное место для технических характеристик."
+      },
+      "outcome": {
+        "en": "The full label shows how the front panel, pictograms and technical table fit into one layout. The mockup shows how that layout reads on the bucket.",
+        "ru": "На развёртке видно, как лицевая панель, пиктограммы и таблица характеристик складываются в одну композицию. Мокап показывает, как этикетка читается на ведре."
+      }
+    },
     {
       "slug": "taxi-monitoring",
       "recordIds": [
