@@ -151,8 +151,8 @@ export default {
   },
   "client": {
     "projectsShown": {
-      "one": "{count} work shown",
-      "other": "{count} works shown"
+      "one": "{count} project shown",
+      "other": "{count} projects shown"
     },
     "previewPause": "Pause previews",
     "previewResume": "Play previews",

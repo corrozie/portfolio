@@ -150,10 +150,10 @@ export default {
   },
   "client": {
     "projectsShown": {
-      "one": "Показана {count} работа",
-      "few": "Показаны {count} работы",
-      "many": "Показано {count} работ",
-      "other": "Показано {count} работы"
+      "one": "Показан {count} проект",
+      "few": "Показано {count} проекта",
+      "many": "Показано {count} проектов",
+      "other": "Показано {count} проекта"
     },
     "previewPause": "Остановить превью",
     "previewResume": "Запустить превью",

@@ -85,31 +85,48 @@ document.querySelectorAll('[data-preview-toggle]').forEach(button => button.addE
 addEventListener('pageshow',event => { if (event.persisted) {root.dataset.intro='settled';syncPreviews();} });
 document.addEventListener('visibilitychange',() => {root.classList.toggle('motion-suspended',document.hidden);syncPreviews();});
 
-const filterButtons = [...document.querySelectorAll('[data-filter]')];
-const cards = [...document.querySelectorAll('[data-category]')];
-const count = document.querySelector('[data-count]');
 const catalogGrid = document.querySelector('.catalog-grid');
-function applyFilter(category, updateURL = true) {
-  const selected = filterButtons.some(button => button.dataset.filter === category) ? category : 'All';
-  filterButtons.forEach(button => button.setAttribute('aria-pressed',String(button.dataset.filter === selected)));
-  catalogGrid.toggleAttribute('data-filtered', selected !== 'All');
-  let total = 0;
-  cards.forEach(card => { card.hidden = selected !== 'All' && card.dataset.category !== selected; if (!card.hidden) total++; });
-  if (count) {
+if (catalogGrid) {
+  const layouts = JSON.parse(document.querySelector('#catalog-rows').textContent);
+  const filters = [...document.querySelectorAll('[data-filter]')];
+  const cards = new Map([...catalogGrid.querySelectorAll('[data-case-slug]')].map(card => [card.dataset.caseSlug,card]));
+  const count = document.querySelector('[data-count]');
+  const legacy = new Map([['UX/UI','Web'],['Printing','Identity'],['3D','Lab']]);
+  let active = 'All';
+  function applyFilter(category, updateURL) {
+    const key = legacy.get(category) || category;
+    const selected = Object.hasOwn(layouts,key) ? key : 'All';
+    if (selected !== active) {
+      const rows = layouts[selected].map(items => {
+        const row = document.createElement('div');
+        row.className = 'catalog-row';
+        row.style.setProperty('--columns',items.length === 1 ? 3 : items.length);
+        for (const slug of items) row.append(cards.get(slug));
+        return row;
+      });
+      catalogGrid.replaceChildren(...rows);
+      active = selected;
+    }
+    for (const button of filters) button.setAttribute('aria-pressed',String(button.dataset.filter === selected));
+    const total = layouts[selected].flat().length;
     const form = new Intl.PluralRules(root.lang).select(total);
     count.textContent = (copy.projectsShown[form] || copy.projectsShown.other).replace('{count}',total);
+    if (updateURL) {
+      const address = new URL(location.href);
+      if (selected === 'All') address.searchParams.delete('category');
+      else address.searchParams.set('category',selected);
+      if (address.href !== location.href) history.pushState(null,'',address);
+      dispatchEvent(new Event('portfolio:urlchange'));
+    }
+    syncPreviews();
   }
-  if (updateURL) {
-    const address = new URL(location.href);
-    selected === 'All' ? address.searchParams.delete('category') : address.searchParams.set('category',selected);
-    history.replaceState(null,'',address); dispatchEvent(new Event('portfolio:urlchange'));
-  }
-  syncPreviews();
-}
-if (filterButtons.length) {
-  applyFilter(new URL(location.href).searchParams.get('category'),false);
-  filterButtons.forEach(button => button.addEventListener('click',() => applyFilter(button.dataset.filter)));
-  addEventListener('popstate',() => applyFilter(new URL(location.href).searchParams.get('category'),false));
+  const readFilter = () => applyFilter(new URL(location.href).searchParams.get('category'),false);
+  readFilter();
+  for (const button of filters) button.addEventListener('click',() => applyFilter(button.dataset.filter,true));
+  addEventListener('popstate',() => {
+    readFilter();
+    dispatchEvent(new Event('portfolio:urlchange'));
+  });
 }
 const dialog = document.querySelector('.lightbox');
 let previousFocus;
