@@ -128,7 +128,14 @@ if (catalogGrid) {
         const row = document.createElement('div');
         row.className = 'catalog-row';
         row.style.setProperty('--columns',items.length === 1 ? 3 : items.length);
-        for (const slug of items) row.append(cards.get(slug));
+        for (const slug of items) {
+          const card = cards.get(slug);
+          const link = card.querySelector('.project-card-link');
+          const address = new URL(link.href);
+          address.searchParams.set('category',selected);
+          link.href = address.href;
+          row.append(card);
+        }
         return row;
       });
       catalogGrid.replaceChildren(...rows);
@@ -155,6 +162,21 @@ if (catalogGrid) {
     dispatchEvent(new Event('portfolio:urlchange'));
   });
 }
+const caseNavigation = document.querySelector('#case-navigation');
+if (caseNavigation) {
+  const options = JSON.parse(caseNavigation.textContent);
+  const filter = new URL(location.href).searchParams.get('category');
+  if (Object.hasOwn(options,filter)) {
+    const { listing,label,nextUrl,nextTitle } = options[filter];
+    const back = document.querySelector('[data-case-back]');
+    const next = document.querySelector('[data-case-next]');
+    back.href = listing;
+    back.textContent = label;
+    next.href = nextUrl;
+    next.querySelector('strong').textContent = nextTitle;
+  }
+}
+
 const dialog = document.querySelector('.lightbox');
 if (dialog) {
   const fullImage = dialog.querySelector('img');

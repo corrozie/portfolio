@@ -70,7 +70,7 @@ function renderSite(lang) {
     const fit = record.video ? 'cover' : image.fit || 'contain';
     return `<div class="project-media" data-fit="${fit}" style="--ratio:${ratio};--fit:${fit}">${preview(record,image,sizes)}</div>`;
   };
-  const card = (record, catalog = false) => `<article class="project-card" data-record-id="${record.id}" data-preview-id="${record.previewId || record.id}"${catalog ? ` data-case-slug="${record.caseSlug}"` : ''}><a class="project-card-link" href="${workUrl(record)}">
+  const card = (record, catalog = false) => `<article class="project-card" data-record-id="${record.id}" data-preview-id="${record.previewId || record.id}"${catalog ? ` data-case-slug="${record.caseSlug}"` : ''}><a class="project-card-link" href="${workUrl(record)}${catalog ? '?category=All' : ''}">
     ${media(record,catalog)}
     <div class="project-info"><div><${catalog ? 'h2' : 'h4'}>${projectHeading(record.title)}</${catalog ? 'h2' : 'h4'}><p>${esc(record.categoryLabel)}</p></div><span class="project-year">${esc(record.year)}</span></div></a>${record.video ? `<button class="preview-play action-fill" data-preview-play hidden aria-pressed="false" aria-label="${esc(t.v2.playPreview.replace('{title}',record.title))}" data-preview-title="${esc(record.title)}"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path class="play-icon" d="m9 5 10 7-10 7V5Z" stroke="currentColor" stroke-width="1.5"/><path class="pause-icon" d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="2"/></svg></button>` : ''}</article>`;
   const posterRows = records => {
@@ -129,22 +129,30 @@ function renderSite(lang) {
     <div class="lightbox-caption"><p></p><a class="text-link action-fill" data-original target="_blank" rel="noopener">${esc(t.edition.original)}</a></div>
   </dialog>`;
   const casePage = project => {
-    const related = projects.filter(item => item.filters.includes(project.primary));
-    const next = related[(related.indexOf(project)+1)%related.length];
     const c = t.case;
     const mediaCover = project.coverRecord.video?.poster || project.cover.file;
-    const catalogUrl = url('work/?category='+project.primary);
+    const navigation = Object.fromEntries(['All',...project.filters].map(filter => {
+      const related = filter === 'All' ? projects : projects.filter(item => item.filters.includes(filter));
+      const next = related[(related.indexOf(project)+1)%related.length];
+      return [filter,{
+        listing:url(filter === 'All' ? 'work/' : 'work/?category='+filter),
+        label:filter === 'All' ? t.catalog.all : t.catalog.directions[filter],
+        nextUrl:url('work/'+next.slug+'/?category='+filter),
+        nextTitle:next.title
+      }];
+    }));
+    const currentNavigation = navigation[project.primary];
     const meta=[[c.discipline,project.categoryLabel],[c.year,project.year],[c.role,project.role],[c.type,project.format]];
     return layout({title:`${project.title} — ${profile.name}`,description:project.summary,
       route:`work/${project.slug}/`,image:'assets/'+mediaCover,type:'article',body:`<main id="main" class="composition-case">
       <section class="case-top wrap">
-        <a class="back-link" href="${catalogUrl}">${esc(project.categoryLabel)}</a>
+        <a class="back-link" href="${currentNavigation.listing}" data-case-back>${esc(currentNavigation.label)}</a>
         <div class="case-title-row case-title-row--${project.slug}"><h1>${projectHeading(project.title)}</h1><p>${esc(project.summary)}</p></div>
         ${project.award ? `<p class="case-award">${esc(project.award)}</p>` : ''}
         <dl class="case-meta">${meta.filter(([,value])=>value).map(([label,value]) => `<div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join('')}</dl>
       </section>
       <div class="case-story wrap">${caseContent(project,{t,esc,zoom,film,links})}</div>
-      <a class="next-project wrap" href="${url('work/'+next.slug+'/')}"><span>${esc(c.next)}</span><strong>${esc(next.title)}</strong></a></main>
+      <a class="next-project wrap" href="${currentNavigation.nextUrl}" data-case-next><span>${esc(c.next)}</span><strong>${esc(currentNavigation.nextTitle)}</strong></a>\n      <script type="application/json" id="case-navigation">${json(navigation)}</script></main>
       ${lightbox()}`});
   };
   const notFound = () => layout({title:t.error.title,description:t.error.description,route:'404.html',body:`<main class="wrap error-page" id="main"><h1>${esc(t.error.heading)}</h1><p>${esc(t.error.text)}</p><a class="button action-fill" href="${url('work/')}">${esc(t.error.back)}</a></main>`});
