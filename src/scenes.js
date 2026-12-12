@@ -37,7 +37,10 @@
         const p=decorActive?clamp((vh*.5-(box.top+box.height*.5))/(vh+box.height)*2,-1,1):0;
         collage.querySelectorAll('.collage-piece').forEach((piece,i)=>{
           const depth=Number(piece.dataset.depth)||0;
-          set(piece,'--collage-y',p*depth*factor+'px');set(piece,'--collage-x',p*depth*.25*factor+'px');
+          const pixel = 1/(devicePixelRatio || 1);
+          const offset = p*depth*factor;
+          set(piece,'--collage-y',Math.round(offset/pixel)*pixel+'px');
+          set(piece,'--collage-x',Math.round(offset*.25/pixel)*pixel+'px');
         });
       }
     }
@@ -67,8 +70,26 @@
   });
   const movingObjects=[...document.querySelectorAll('[data-collage-animation]')];
   const onScreen=new Set();
+  const animatedAssets=new WeakMap();
   movingObjects.forEach(img=>img.dataset.still=img.getAttribute('src'));
-  function syncObjects(){for(const img of movingObjects){const src=!document.hidden&&!calm.matches&&onScreen.has(img)?img.dataset.collageAnimation:img.dataset.still;if(img.getAttribute('src')!==src)img.src=src;}}
+  function syncObjects() {
+    for (const img of movingObjects) {
+      const active = !document.hidden && !calm.matches && onScreen.has(img);
+      let animation = animatedAssets.get(img);
+      if (active && !animation) {
+        const preload = new Image();
+        animation = {ready:false,preload};
+        animatedAssets.set(img,animation);
+        preload.src = img.dataset.collageAnimation;
+        preload.decode().then(() => {
+          animation.ready = true;
+          syncObjects();
+        }).catch(() => { /* Keep the original still when the animation fails to load. */ });
+      }
+      const src = active && animation?.ready ? img.dataset.collageAnimation : img.dataset.still;
+      if (img.getAttribute('src') !== src) img.src = src;
+    }
+  }
   const observer=new IntersectionObserver(entries=>{for(const entry of entries){if(entry.isIntersecting)onScreen.add(entry.target);else onScreen.delete(entry.target);}syncObjects();});
   movingObjects.forEach(img=>observer.observe(img));
   // CSS entrance is finite and leaves the content visible even if this script fails.

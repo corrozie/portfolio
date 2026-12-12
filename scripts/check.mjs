@@ -57,18 +57,13 @@ for(const lang of languageCodes){
  const home=cache.get(path.join(root,prefix,'index.html'));
  const catalog=cache.get(path.join(root,prefix,'work/index.html'));
  const selected=[...home.matchAll(/data-record-id="([^"]+)"/g)].map(m=>m[1]);
- const expected=homeSelection.groups.flatMap(group=>group.anchors.flatMap(anchor=>{
-  const id=data.records.find(record=>record.anchor===anchor)?.id;
-  return group.previewImages ? group.previewImages.map(()=>id) : [id];
- }));
- const expectedPreviews=homeSelection.groups.flatMap(group=>group.anchors.flatMap(anchor=>{
-  const id=data.records.find(record=>record.anchor===anchor)?.id;
-  return group.previewImages ? group.previewImages.map(index=>id+':'+index) : [id];
- }));
+ const previews = homeSelection.groups.flatMap(group => group.previews);
+ const expected = previews.map(({anchor}) => data.records.find(record => record.anchor === anchor)?.id);
+ const expectedPreviews = previews.map(({image},i) => image === undefined ? expected[i] : expected[i]+':'+image);
  const selectedPreviews=[...home.matchAll(/data-preview-id="([^"]+)"/g)].map(m=>m[1]);
  assert(expected.every(Boolean),lang+': unknown editorial selection');
- assert(JSON.stringify([...selected].sort())===JSON.stringify([...expected].sort())&&JSON.stringify([...selectedPreviews].sort())===JSON.stringify([...expectedPreviews].sort())&&new Set(selectedPreviews).size===expectedPreviews.length,lang+': editorial source coverage and unique preview slots');
- assert(!homeSelection.groups.flatMap(group=>group.anchors).some(anchor=>['sports-club-merch','sports-club-displays','urban-photo-studio','echowave-logo'].includes(anchor)),lang+': excluded homepage work');
+ assert(JSON.stringify(selected)===JSON.stringify(expected)&&JSON.stringify(selectedPreviews)===JSON.stringify(expectedPreviews)&&new Set(selectedPreviews).size===expectedPreviews.length,lang+': editorial source coverage and unique preview slots');
+ assert(!previews.some(({anchor})=>['sports-club-merch','sports-club-displays','urban-photo-studio','echowave-logo','headphones-infographics','university-communications'].includes(anchor)),lang+': excluded homepage work');
  const entries=[...catalog.matchAll(/data-case-slug="([^"]+)"/g)].map(m=>m[1]);
  assert(JSON.stringify(entries)===JSON.stringify(publicCaseOrder),lang+': exact public catalog order');
  assert(new Set(entries).size===entries.length,lang+': unique public cases');

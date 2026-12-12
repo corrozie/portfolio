@@ -1,5 +1,4 @@
 const root = document.documentElement;
-const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const copy = JSON.parse(document.querySelector('#client-i18n')?.textContent || '{}');
 root.classList.add('motion-ready');
 
@@ -26,7 +25,8 @@ const reveal = 'IntersectionObserver' in window ? new IntersectionObserver(entri
 document.querySelectorAll('[data-reveal]').forEach(element => reveal ? reveal.observe(element) : element.classList.add('is-visible'));
 
 const previews = [...document.querySelectorAll('video[data-preview]')];
-const visible = new Set();
+const blockedPreviews = new WeakSet();
+let previewFrame = 0;
 let manualPreview;
 const individuallyPaused = new Set();
 let previewsPaused = false;
@@ -40,46 +40,64 @@ function updatePreviewControl(video) {
 function playPreview(video) {
   if (!video.src) { video.src = video.dataset.src; video.load(); }
   video.muted = true;
-  return video.play().catch(() => {
+  return video.play().catch(error => {
+    if (error.name === 'AbortError') return;
+    blockedPreviews.add(video);
     video.closest('.project-card').classList.add('autoplay-blocked');
     updatePreviewControl(video);
   });
 }
 function syncPreviews() {
-  const onScreen = video => {
-    if (!video.isConnected) return false;
+  const view = video => {
+    if (!video.isConnected) return {fraction:0,distance:Infinity};
     const rect = video.getBoundingClientRect();
-    return rect.width > 0 && rect.bottom > 0 && rect.top < innerHeight;
+    const seen = Math.max(0,Math.min(innerHeight,rect.bottom)-Math.max(0,rect.top));
+    const fraction = rect.width && rect.height ? seen/rect.height : 0;
+    return {fraction,distance:Math.abs(rect.top + rect.height/2 - innerHeight/2)};
   };
-  if (manualPreview && !onScreen(manualPreview)) manualPreview = null;
+  if (manualPreview && !view(manualPreview).fraction) manualPreview = null;
   let active;
   if (!document.hidden && !previewsPaused) {
     active = manualPreview;
-    if (!active && !reducedMotion.matches) {
-      active = previews.find(video => visible.has(video) && !individuallyPaused.has(video) && onScreen(video));
+    if (!active) {
+      let best = -Infinity;
+      for (const video of previews) {
+        if (individuallyPaused.has(video) || blockedPreviews.has(video)) continue;
+        const {fraction,distance} = view(video);
+        if (fraction < .15) continue;
+        const score = fraction-distance/innerHeight*.1;
+        if (score > best) { best = score; active = video; }
+      }
     }
   }
   for (const video of previews) {
-    if (video === active) continue;
-    video.pause();
-    if (reducedMotion.matches) {
-      video.classList.remove('is-playing');
-      video.parentElement.classList.remove('has-live-frame');
-    }
+    if (video !== active) video.pause();
   }
   if (active?.paused) playPreview(active);
 }
-const videoObserver = 'IntersectionObserver' in window ? new IntersectionObserver(entries => {
-  for (const entry of entries) entry.intersectionRatio >= .15 ? visible.add(entry.target) : visible.delete(entry.target);
-  syncPreviews();
-},{threshold:[0,.15]}) : null;
+function schedulePreviews() {
+  if (previewFrame) return;
+  previewFrame = requestAnimationFrame(() => { previewFrame = 0; syncPreviews(); });
+}
+const videoObserver = 'IntersectionObserver' in window ? new IntersectionObserver(schedulePreviews,{
+  threshold:[0,.15,.5,1]
+}) : null;
+if (previews.length) {
+  addEventListener('scroll',schedulePreviews,{passive:true});
+  addEventListener('resize',schedulePreviews,{passive:true});
+  schedulePreviews();
+}
 previews.forEach(video => {
   if (control(video)) control(video).hidden = false;
   video.addEventListener('playing',() => {
     video.classList.add('is-playing'); video.parentElement.classList.add('has-live-frame');
     video.closest('.project-card').classList.remove('autoplay-blocked'); updatePreviewControl(video);
   });
-  video.addEventListener('pause',() => updatePreviewControl(video));
+  video.addEventListener('pause',() => {
+    video.classList.remove('is-playing');
+    video.parentElement.classList.remove('has-live-frame');
+    updatePreviewControl(video);
+  });
   videoObserver?.observe(video);
   control(video)?.addEventListener('click',() => {
     if (!video.paused) {
@@ -87,6 +105,7 @@ previews.forEach(video => {
       if (manualPreview === video) manualPreview = null;
     } else {
       individuallyPaused.delete(video);
+      blockedPreviews.delete(video);
       manualPreview = video;
       setPreviewsPaused(false);
     }
@@ -108,7 +127,6 @@ for (const toggle of document.querySelectorAll('[data-preview-toggle]')) {
     syncPreviews();
   });
 }
-reducedMotion.addEventListener('change',syncPreviews);
 addEventListener('pageshow',event => { if (event.persisted) {root.dataset.intro='settled';syncPreviews();} });
 document.addEventListener('visibilitychange',() => {root.classList.toggle('motion-suspended',document.hidden);syncPreviews();});
 
@@ -124,10 +142,11 @@ if (catalogGrid) {
     const key = legacy.get(category) || category;
     const selected = Object.hasOwn(layouts,key) ? key : 'All';
     if (selected !== active) {
-      const rows = layouts[selected].map(items => {
+      const rows = layouts[selected].map(({items,style}) => {
         const row = document.createElement('div');
         row.className = 'catalog-row';
-        row.style.setProperty('--columns',items.length === 1 ? 3 : items.length);
+        row.classList.toggle('catalog-row--three',items.length === 3);
+        row.style.cssText = style;
         for (const slug of items) {
           const card = cards.get(slug);
           const link = card.querySelector('.project-card-link');
@@ -142,7 +161,7 @@ if (catalogGrid) {
       active = selected;
     }
     for (const button of filters) button.setAttribute('aria-pressed',String(button.dataset.filter === selected));
-    const total = layouts[selected].flat().length;
+    const total = layouts[selected].reduce((sum,row)=>sum+row.items.length,0);
     const form = new Intl.PluralRules(root.lang).select(total);
     count.textContent = (copy.projectsShown[form] || copy.projectsShown.other).replace('{count}',total);
     if (updateURL) {

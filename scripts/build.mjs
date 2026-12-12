@@ -63,25 +63,34 @@ function renderSite(lang) {
   const preview = (record, image = previewImage(record), sizes) => {
     return `<div class="media-aperture"><div class="media-surface">${img(image, { sizes })}${record.video ? `<video data-preview data-src="${asset('assets/' + (record.video.preview || record.video.file))}" poster="${asset('assets/' + (record.video.previewPoster || record.video.poster))}" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>` : ''}</div></div><span class="focus-corners" aria-hidden="true"><i></i><i></i><i></i><i></i></span>`;
   };
+  function cardRatio(record) {
+    if (record.category === 'UX/UI') return 16/9;
+    if (record.caseSlug === 'homakoll-elastic') return 3/2;
+    const image = previewImage(record);
+    return image.width / image.height;
+  }
+  function cardRowStyle(records, catalog = false) {
+    const ratios = records.map(cardRatio);
+    const singleCatalogCard = catalog && ratios.length === 1;
+    const tracks = singleCatalogCard ? [ratios[0],ratios[0]] : ratios;
+    const heightLimit = records.length === 3 ? 480 : 540;
+    const maxWidth = Math.round(tracks.reduce((sum,ratio)=>sum+ratio,0)*heightLimit);
+    const columns = tracks.map(ratio=>`minmax(0,${ratio}fr)`).join(' ');
+    return `--media-columns:${columns};--media-limit:${maxWidth}px;--media-gaps:${tracks.length-1}`;
+  }
   const media = (record, catalog) => {
     const image = previewImage(record);
-    const sizes = catalog ? '(max-width:599px) 90vw, (max-width:1000px) 45vw, 44vw' : '(max-width:760px) 90vw, 48vw';
-    const ratio = catalog && record.caseSlug === 'homakoll-elastic' ? 1.5 : image.width / image.height;
-    const fit = record.video ? 'cover' : image.fit || 'contain';
-    return `<div class="project-media" data-fit="${fit}" style="--ratio:${ratio};--fit:${fit}">${preview(record,image,sizes)}</div>`;
+    const sizes = catalog ? '(max-width:599px) 90vw, (max-width:1000px) 45vw, 48vw' : '(max-width:760px) 90vw, 48vw';
+    return `<div class="project-media" data-fit="cover" style="--ratio:${cardRatio(record)};--fit:cover">${preview(record,image,sizes)}</div>`;
   };
-  const card = (record, catalog = false) => `<article class="project-card" data-record-id="${record.id}" data-preview-id="${record.previewId || record.id}"${catalog ? ` data-case-slug="${record.caseSlug}"` : ''}><a class="project-card-link" href="${workUrl(record)}${catalog ? '?category=All' : ''}">
+  const card = (record, catalog = false) => `<article class="project-card" style="--card-ratio:${cardRatio(record)}" data-record-id="${record.id}" data-preview-id="${record.previewId || record.id}"${catalog ? ` data-case-slug="${record.caseSlug}"` : ''}><a class="project-card-link" href="${workUrl(record)}${catalog ? '?category=All' : ''}">
     ${media(record,catalog)}
     <div class="project-info"><div><${catalog ? 'h2' : 'h4'}>${projectHeading(record.title)}</${catalog ? 'h2' : 'h4'}><p>${esc(record.categoryLabel)}</p></div><span class="project-year">${esc(record.year)}</span></div></a>${record.video ? `<button class="preview-play action-fill" data-preview-play hidden aria-pressed="false" aria-label="${esc(t.v2.playPreview.replace('{title}',record.title))}" data-preview-title="${esc(record.title)}"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path class="play-icon" d="m9 5 10 7-10 7V5Z" stroke="currentColor" stroke-width="1.5"/><path class="pause-icon" d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="2"/></svg></button>` : ''}</article>`;
-  const posterRows = records => {
-    const row=(items,portrait)=>{if(!items.length)return '';const ratios=items.map(record=>previewImage(record).width/previewImage(record).height);return `<div class="poster-row ${portrait?'poster-row--portrait':'poster-row--landscape'}" style="--poster-columns:${ratios.map(r=>r+'fr').join(' ')};--row-max-width:${Math.round(ratios.reduce((a,b)=>a+b,0)*500+(items.length-1)*24)}px">${items.map(record=>card(record)).join('')}</div>`};
-    return row(records.filter(record=>previewImage(record).width<previewImage(record).height),true)+row(records.filter(record=>previewImage(record).width>=previewImage(record).height),false);
-  };
   const selected = () => homeGroups.map(group => {
     const destination = group.caseSlug ? 'work/' + group.caseSlug + '/' : group.route;
-    return `<section class="work-group" id="selected-${group.id}" aria-labelledby="${group.id}-title">
-      <div class="work-group-header"><h3 id="${group.id}-title">${esc(group.title)}</h3>${destination ? `<a class="text-link action-fill" href="${url(destination)}">${esc(group.caseSlug ? t.v2.openCase : t.v2.allInCategory)}</a>` : ''}</div>
-      <div class="work-grid work-grid--${group.layout}">${group.layout==='posters'?posterRows(group.records):group.records.map(record=>card(record)).join('')}</div>
+    return `<section class="work-group work-group--${group.layout}" id="selected-${group.id}" aria-labelledby="${group.id}-title">
+      <div class="work-group-header"><h3 id="${group.id}-title">${esc(group.title)}</h3><a class="text-link action-fill" href="${url(destination)}">${esc(group.caseSlug ? t.v2.openCase : t.v2.allInCategory)}</a></div>
+      <div class="work-grid work-grid--${group.layout}" style="${cardRowStyle(group.records)}">${group.records.map(record=>card(record)).join('')}</div>
     </section>`;
   }).join('');
   const previewToggle = () => `<button class="preview-toggle action-fill" data-preview-toggle aria-pressed="false">${esc(t.v2.previewPause)}</button>`;
@@ -98,7 +107,7 @@ function renderSite(lang) {
       <nav class="work-jumps" aria-label="${esc(t.edition.jump)}">${homeGroups.map(group=>`<a href="#selected-${group.id}">${esc(group.title)}</a>`).join('')}</nav>
       <div class="work-groups">${selected()}</div><div class="section-end"><a class="button action-fill" href="${url('work/')}">${esc(t.home.viewAll)}</a></div>
     </section>
-    <section class="about wrap section" id="about" aria-labelledby="about-title"><div class="about-visual" data-reveal><h2 id="about-title">${esc(t.home.aboutTitle[0])}<br><span class="accent ${lang === 'ru' ? 'keep-line' : ''}">${t.home.aboutTitle[1].map(esc).join('<br>')}</span></h2>
+    <section class="about wrap section" id="about" aria-labelledby="about-title"><div class="about-visual"><h2 id="about-title" data-reveal>${esc(t.home.aboutTitle[0])}<br><span class="accent ${lang === 'ru' ? 'keep-line' : ''}">${t.home.aboutTitle[1].map(esc).join('<br>')}</span></h2>
       <div class="practice-collage">${collage.map(item=>`<a class="collage-piece collage-piece--${item.position}" data-depth="${item.depth}" style="--poster-ratio:${item.width}/${item.height}" href="${workUrl(item.record)}" aria-label="${esc(item.record.title)}"><img src="${asset('assets/'+item.asset)}"${item.animation ? ` data-collage-animation="${asset('assets/'+item.animation)}"` : ''} alt="${esc(item.record.title)}" loading="lazy" decoding="async" width="${item.width}" height="${item.height}"></a>`).join('')}</div>
     </div><div class="about-copy" data-reveal><p class="about-lead">${esc(t.home.aboutLead)}</p>${t.home.aboutBody.map(p => `<p>${esc(p)}</p>`).join('')}<div class="skills"><div><h3>${esc(t.home.skillsTitle)}</h3>${t.home.skills.map(p => `<p>${esc(p)}</p>`).join('')}</div><div><h3>${esc(t.home.toolsTitle)}</h3>${t.home.tools.map(p => `<p>${esc(p)}</p>`).join('')}</div></div><div class="experience">${t.home.experience.map(item => `<div><span>${esc(item.period)}</span><h3>${esc(item.title)}</h3><p>${esc(item.text)}</p></div>`).join('')}</div><a class="text-link action-fill" href="${resume}" download>${esc(t.home.resume)}</a></div></section>
   </main>` });
@@ -106,12 +115,15 @@ function renderSite(lang) {
     ...project.coverRecord, coverImageIndex:project.coverRecord.coverImageIndex ?? (project.slug==='metalcore-poster' ? 1 : 0), title:project.title,
     year:project.year, categoryLabel:project.categoryLabel, caseLink:true
   }]));
-  const catalogRow = row => `<div class="catalog-row" style="--columns:${row.length === 1 ? 3 : row.length}">${row.map(slug=>card(cardsByCase.get(slug),true)).join('')}</div>`;
+  const catalogLayouts = Object.fromEntries(Object.entries(catalogRows).map(([category,rows])=>[
+    category,rows.map(items=>({items,style:cardRowStyle(items.map(slug=>cardsByCase.get(slug)),true)}))
+  ]));
+  const catalogRow = ({items,style}) => `<div class="catalog-row${items.length===3 ? ' catalog-row--three' : ''}" style="${style}">${items.map(slug=>card(cardsByCase.get(slug),true)).join('')}</div>`;
   const index = () => layout({ title:t.catalog.title, description:t.catalog.description, route:'work/', body:`<main id="main" class="wrap section catalog"><div class="catalog-header"><h1>${esc(t.catalog.heading)}<span class="accent">.</span></h1><p>${esc(t.catalog.intro)}</p></div>
     <div class="filters" role="group" aria-label="${esc(t.catalog.filters)}">${Object.keys(catalogRows).map(category => `<button class="action-fill" data-filter="${category}" aria-pressed="${category === 'All'}">${esc(category === 'All' ? t.catalog.all : t.catalog.directions[category])}</button>`).join('')}</div>
     <div class="catalog-count"><p data-count role="status" aria-live="polite">${projectCount(projects.length,lang)}</p>${previewToggle()}</div>
-    <div class="catalog-grid">${catalogRows.All.map(catalogRow).join('')}</div>
-    <script type="application/json" id="catalog-rows">${json(catalogRows)}</script></main>` });
+    <div class="catalog-grid">${catalogLayouts.All.map(catalogRow).join('')}</div>
+    <script type="application/json" id="catalog-rows">${json(catalogLayouts)}</script></main>` });
   const zoom = (image, eager = false) => `<figure class="case-art" style="--art-ratio:${image.width/image.height};--natural-width:${image.width}px"${image.anchor ? ` id="${esc(image.anchor)}"` : ''}>
     <button class="image-zoom" data-image="${asset('assets/' + image.file)}" data-alt="${esc(image.alt)}" data-caption="${esc(image.caption)}" aria-label="${esc(t.case.enlarge.replace('{alt}',image.alt))}">
       ${img(image,{lazy:!eager})}<span class="zoom-label action-fill">${esc(t.case.viewImage)}</span>

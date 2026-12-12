@@ -35,18 +35,16 @@ export function getContent(lang) {
   });
   const homeGroups = localize(home.groups, lang).map(group => ({
     ...group,
-    records: group.anchors.flatMap((anchor, index) => {
-      const record = records.find(record => record.anchor === anchor);
-      if (group.previewImages) return group.previewImages.map((imageIndex, position) => ({
-        ...record, images:[record.images[imageIndex]], title:group.previewTitles[position],
-        categoryLabel:record.title, previewId:record.id+':'+imageIndex, linkAnchor:record.images[imageIndex].anchor
-      }));
-      const imageIndex = group.previewImagesByAnchor?.[anchor];
-      return [{
-        ...record, caseLink:group.caseLinks, title:group.previewTitles?.[index] || record.title,
-        categoryLabel:group.previewLabels?.[index] || record.categoryLabel,
-        ...(imageIndex === undefined ? {} : { images:[record.images[imageIndex]],coverImageIndex:0 })
-      }];
+    records: group.previews.map(preview => {
+      const record = records.find(item => item.anchor === preview.anchor);
+      const artwork = record.images[preview.image];
+      const project = projects.find(item => item.slug === record.caseSlug);
+      return {
+        ...record, title:preview.title || record.title,
+        categoryLabel:preview.label || project.categoryLabel,
+        linkAnchor:preview.linkAnchor,
+        ...(artwork ? { cardImage:artwork,previewId:record.id+':'+preview.image } : {})
+      };
     })
   }));
   const collage = home.collage.map(item => {

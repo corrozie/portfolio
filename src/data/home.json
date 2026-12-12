@@ -6,46 +6,87 @@
         "en": "Web & Interfaces",
         "ru": "Сайты и интерфейсы"
       },
-      "anchors": [
-        "taxi-monitoring",
-        "prolitkult"
-      ],
       "layout": "two",
+      "previews": [
+        {
+          "anchor": "taxi-monitoring"
+        },
+        {
+          "anchor": "prolitkult"
+        }
+      ],
       "route": "work/?category=Web"
     },
     {
-      "id": "identity",
+      "id": "saint-petersburg",
       "title": {
-        "en": "Identity & Print",
-        "ru": "Айдентика и печать"
+        "en": "Saint Petersburg",
+        "ru": "Санкт-Петербург"
       },
-      "anchors": [
-        "saint-petersburg-posters",
-        "echowave-merch"
-      ],
-      "layout": "two",
-      "route": "work/?category=Identity",
-      "caseLinks": true,
-      "previewTitles": [
+      "layout": "series",
+      "previews": [
         {
-          "en": "Saint Petersburg",
-          "ru": "Санкт-Петербург"
+          "anchor": "saint-petersburg-posters",
+          "image": 0,
+          "title": {
+            "en": "Poster series",
+            "ru": "Серия постеров"
+          }
         },
         {
-          "en": "EchoWave",
-          "ru": "EchoWave"
-        }
-      ],
-      "previewLabels": [
-        {
-          "en": "Tourism identity, print & textiles",
-          "ru": "Туристическая айдентика, печать и текстиль"
+          "anchor": "saint-petersburg-notebooks",
+          "image": 0,
+          "title": {
+            "en": "Notebooks",
+            "ru": "Блокноты"
+          }
         },
         {
-          "en": "Music label identity & applications",
-          "ru": "Айдентика лейбла и её носители"
+          "anchor": "white-nights-flowers",
+          "image": 0,
+          "title": {
+            "en": "Flowers of the White Nights",
+            "ru": "Цветы белых ночей"
+          }
         }
-      ]
+      ],
+      "caseSlug": "saint-petersburg"
+    },
+    {
+      "id": "echowave",
+      "title": {
+        "en": "EchoWave",
+        "ru": "EchoWave"
+      },
+      "layout": "series",
+      "previews": [
+        {
+          "anchor": "echowave-merch",
+          "image": 0,
+          "title": {
+            "en": "Tote bags",
+            "ru": "Шоперы"
+          }
+        },
+        {
+          "anchor": "echowave-print",
+          "image": 0,
+          "title": {
+            "en": "Wristbands",
+            "ru": "Браслеты"
+          }
+        },
+        {
+          "anchor": "echowave-merch",
+          "image": 2,
+          "title": {
+            "en": "T-shirts",
+            "ru": "Футболки"
+          },
+          "linkAnchor": "echowave-shirts"
+        }
+      ],
+      "caseSlug": "echowave"
     },
     {
       "id": "vitium",
@@ -53,44 +94,63 @@
         "en": "VITIUM",
         "ru": "VITIUM"
       },
-      "anchors": [
-        "vitium"
-      ],
       "layout": "series",
-      "route": null,
-      "caseSlug": "vitium",
-      "previewImages": [
-        0,
-        1,
-        2
-      ],
-      "previewTitles": [
+      "previews": [
         {
-          "en": "Look 001",
-          "ru": "Образ 001"
+          "anchor": "vitium",
+          "image": 0,
+          "title": {
+            "en": "Look 001",
+            "ru": "Образ 001"
+          },
+          "label": {
+            "en": "VITIUM",
+            "ru": "VITIUM"
+          },
+          "linkAnchor": "vitium-print-001"
         },
         {
-          "en": "Look 002",
-          "ru": "Образ 002"
+          "anchor": "vitium",
+          "image": 1,
+          "title": {
+            "en": "Look 002",
+            "ru": "Образ 002"
+          },
+          "label": {
+            "en": "VITIUM",
+            "ru": "VITIUM"
+          },
+          "linkAnchor": "vitium-print-002"
         },
         {
-          "en": "Look 003",
-          "ru": "Образ 003"
+          "anchor": "vitium",
+          "image": 2,
+          "title": {
+            "en": "Look 003",
+            "ru": "Образ 003"
+          },
+          "label": {
+            "en": "VITIUM",
+            "ru": "VITIUM"
+          },
+          "linkAnchor": "vitium-print-003"
         }
-      ]
+      ],
+      "caseSlug": "vitium"
     },
     {
       "id": "applied",
       "title": {
-        "en": "Digital & Print",
-        "ru": "Цифровая графика и печать"
+        "en": "Packaging",
+        "ru": "Упаковка"
       },
-      "anchors": [
-        "homakoll-elastic",
-        "university-communications",
-        "headphones-infographics"
+      "layout": "feature",
+      "previews": [
+        {
+          "anchor": "homakoll-elastic"
+        }
       ],
-      "layout": "applied"
+      "route": "work/?category=Identity"
     },
     {
       "id": "posters",
@@ -98,16 +158,20 @@
         "en": "Posters",
         "ru": "Постеры"
       },
-      "anchors": [
-        "departing-the-body",
-        "metalcore-poster",
-        "glorious-evolution"
-      ],
       "layout": "posters",
-      "route": "work/?category=Posters",
-      "previewImagesByAnchor": {
-        "glorious-evolution": 1
-      }
+      "previews": [
+        {
+          "anchor": "departing-the-body"
+        },
+        {
+          "anchor": "metalcore-poster"
+        },
+        {
+          "anchor": "glorious-evolution",
+          "image": 1
+        }
+      ],
+      "route": "work/?category=Posters"
     },
     {
       "id": "motion",
@@ -115,11 +179,15 @@
         "en": "Films & Motion",
         "ru": "Видео и motion"
       },
-      "anchors": [
-        "vespera",
-        "fashion-film"
-      ],
       "layout": "two",
+      "previews": [
+        {
+          "anchor": "vespera"
+        },
+        {
+          "anchor": "fashion-film"
+        }
+      ],
       "route": "work/?category=Motion"
     },
     {
@@ -128,11 +196,15 @@
         "en": "Creative Lab",
         "ru": "Creative Lab"
       },
-      "anchors": [
-        "audio-reactive-flowers",
-        "particles-red"
-      ],
       "layout": "two",
+      "previews": [
+        {
+          "anchor": "audio-reactive-flowers"
+        },
+        {
+          "anchor": "particles-red"
+        }
+      ],
       "route": "work/?category=Lab"
     }
   ],

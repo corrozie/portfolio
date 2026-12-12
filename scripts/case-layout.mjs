@@ -52,7 +52,7 @@ export function caseContent(project, ui) {
         return entry(item,text(item.summary)+gallery(main)+gallery(item.images.slice(4),'triple')+more(item.images.slice(1,4)));
       }
       if (city) return entry(item,text(item.summary)+gallery([item.images[0]])+gallery(item.images.slice(1),'pair'));
-      if (index === 0) return entry(item,text(item.summary)+gallery(item.images.slice(0,2),'pair')+gallery(item.images.slice(2),'pair'));
+      if (index === 0) return entry(item,text(item.summary)+gallery(item.images.slice(0,2),'pair')+gallery([{...item.images[2],anchor:'echowave-shirts'},item.images[3]],'pair'));
       if (index === 1) return entry(item,text(item.summary)+gallery(item.images.slice(0,2),'pair')+gallery(item.images.slice(2),'pair'));
       if (index === 2) return entry(item,text(item.summary)+gallery([item.images[0]])+gallery([item.images[1]],'single'));
       return '';
