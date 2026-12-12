@@ -1,8 +1,12 @@
 import en from './en.js';
 import ru from './ru.js';
 import data from '../data/portfolio.json' with { type: 'json' };
+import catalogOrder from '../data/catalog-order.json' with { type: 'json' };
 import home from '../data/home.json' with { type: 'json' };
 import { profile } from '../content.js';
+
+const catalogRanks = new Map(catalogOrder.map((anchor, rank) => [anchor, rank]));
+const catalogRank = record => catalogRanks.get(record.anchor) ?? catalogRanks.size;
 
 export const locales = { en, ru };
 export const languageCodes = Object.keys(locales);
@@ -37,7 +41,9 @@ export function getContent(lang) {
     const record = records.find(record => record.anchor === item.anchor);
     return { ...item, record, image: record.images[item.image] };
   });
-  return { t, profile: { ...profile, name: t.name }, projects, records:records.filter(record=>!record.caseOnly), sourceRecords:records, favorites: records.filter(record => record.favorite), homeGroups, collage };
+  const catalogRecords = records.filter(record => !record.caseOnly);
+  catalogRecords.sort((a, b) => catalogRank(a) - catalogRank(b));
+  return { t, profile: { ...profile, name: t.name }, projects, records:catalogRecords, sourceRecords:records, favorites: records.filter(record => record.favorite), homeGroups, collage };
 }
 
 function localize(value, lang) {
