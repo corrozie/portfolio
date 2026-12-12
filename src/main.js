@@ -1,8 +1,8 @@
 const root = document.documentElement;
-const finePointer = matchMedia('(hover: hover) and (pointer: fine)');
+const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const copy = JSON.parse(document.querySelector('#client-i18n')?.textContent || '{}');
 root.classList.add('motion-ready');
-const motionEnabled = () => root.dataset.motion === 'full';
+
 
 
 const menu = document.querySelector('[data-menu]');
@@ -27,7 +27,7 @@ document.querySelectorAll('[data-reveal]').forEach(element => reveal ? reveal.ob
 
 const previews = [...document.querySelectorAll('video[data-preview]')];
 const visible = new Set();
-const manual = new Set();
+let manualPreview;
 const individuallyPaused = new Set();
 let previewsPaused = false;
 function control(video) { return video.closest('.project-card')?.querySelector('[data-preview-play]'); }
@@ -46,14 +46,28 @@ function playPreview(video) {
   });
 }
 function syncPreviews() {
-  let playing = 0;
-  for (const video of previews) {
-    const box = video.getBoundingClientRect();
-    const onScreen = box.bottom > 0 && box.top < innerHeight && box.width > 0;
-    const allowed = !document.hidden && !video.closest('[hidden]') && !individuallyPaused.has(video) && ((manual.has(video) && onScreen) || (visible.has(video) && motionEnabled() && !previewsPaused && playing < 3));
-    if (allowed) { playing++; if (video.paused) playPreview(video); }
-    else { video.pause(); if (!onScreen) manual.delete(video); }
+  const onScreen = video => {
+    if (!video.isConnected) return false;
+    const rect = video.getBoundingClientRect();
+    return rect.width > 0 && rect.bottom > 0 && rect.top < innerHeight;
+  };
+  if (manualPreview && !onScreen(manualPreview)) manualPreview = null;
+  let active;
+  if (!document.hidden && !previewsPaused) {
+    active = manualPreview;
+    if (!active && !reducedMotion.matches) {
+      active = previews.find(video => visible.has(video) && !individuallyPaused.has(video) && onScreen(video));
+    }
   }
+  for (const video of previews) {
+    if (video === active) continue;
+    video.pause();
+    if (reducedMotion.matches) {
+      video.classList.remove('is-playing');
+      video.parentElement.classList.remove('has-live-frame');
+    }
+  }
+  if (active?.paused) playPreview(active);
 }
 const videoObserver = 'IntersectionObserver' in window ? new IntersectionObserver(entries => {
   for (const entry of entries) entry.intersectionRatio >= .15 ? visible.add(entry.target) : visible.delete(entry.target);
@@ -68,20 +82,33 @@ previews.forEach(video => {
   video.addEventListener('pause',() => updatePreviewControl(video));
   videoObserver?.observe(video);
   control(video)?.addEventListener('click',() => {
-    if (!video.paused) { individuallyPaused.add(video); manual.delete(video); video.pause(); }
-    else { individuallyPaused.delete(video); manual.add(video); playPreview(video); }
+    if (!video.paused) {
+      individuallyPaused.add(video);
+      if (manualPreview === video) manualPreview = null;
+    } else {
+      individuallyPaused.delete(video);
+      manualPreview = video;
+      setPreviewsPaused(false);
+    }
+    syncPreviews();
   });
 });
-document.querySelectorAll('[data-preview-toggle]').forEach(button => button.addEventListener('click',() => {
-  previewsPaused = !previewsPaused;
-  if (previewsPaused) manual.clear();
-  document.querySelectorAll('[data-preview-toggle]').forEach(toggle => {
-    toggle.setAttribute('aria-pressed',String(previewsPaused));
-    const label = previewsPaused ? copy.previewResume : copy.previewPause;
+function setPreviewsPaused(paused) {
+  previewsPaused = paused;
+  if (paused) manualPreview = null;
+  for (const toggle of document.querySelectorAll('[data-preview-toggle]')) {
+    toggle.setAttribute('aria-pressed',String(paused));
+    const label = paused ? copy.previewResume : copy.previewPause;
     for (const layer of toggle.querySelectorAll('.action-label,.action-ink')) layer.textContent = label;
+  }
+}
+for (const toggle of document.querySelectorAll('[data-preview-toggle]')) {
+  toggle.addEventListener('click',() => {
+    setPreviewsPaused(!previewsPaused);
+    syncPreviews();
   });
-  syncPreviews();
-}));
+}
+reducedMotion.addEventListener('change',syncPreviews);
 addEventListener('pageshow',event => { if (event.persisted) {root.dataset.intro='settled';syncPreviews();} });
 document.addEventListener('visibilitychange',() => {root.classList.toggle('motion-suspended',document.hidden);syncPreviews();});
 

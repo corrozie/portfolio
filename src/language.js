@@ -24,9 +24,14 @@
   const read = () => { try { return localStorage.getItem(key); } catch { return null; } };
   const save = lang => { try { localStorage.setItem(key,lang); } catch { /* URLs remain usable. */ } };
   const destination = lang => base + (lang === 'ru' ? 'ru/' : '') + route + location.search + location.hash;
-  // An explicit Russian URL is shareable. English entry URLs restore a previous RU choice.
-  if(current === 'en' && (read() === 'ru' || (route === '404.html' && location.pathname.startsWith(base + 'ru/')))) location.replace(destination('ru'));
-  else save(current);
+  // Restore a saved preference on entry. Direct case and catalog URLs keep
+  // their own language, including when revisiting them from browser history.
+  const navigationType = performance.getEntriesByType('navigation')[0]?.type;
+  if (current === 'en' && route === '' && read() === 'ru' && navigationType !== 'back_forward') {
+    location.replace(destination('ru'));
+  } else if (current === 'en' && route === '404.html' && location.pathname.startsWith(base+'ru/')) {
+    location.replace(destination('ru'));
+  }
   function updateLinks() {
     document.querySelectorAll('[data-language]').forEach(link => { link.href = destination(link.dataset.language); });
   }
@@ -38,10 +43,5 @@
     if(!link || event.defaultPrevented) return;
     link.href = destination(link.dataset.language);
     save(link.dataset.language);
-  });
-  // Back/forward cache restores a DOM without rerunning head scripts.
-  addEventListener('pageshow',event => {
-    const saved = read();
-    if(event.persisted && (saved === 'en' || saved === 'ru') && saved !== current) location.replace(destination(saved));
   });
 })();
