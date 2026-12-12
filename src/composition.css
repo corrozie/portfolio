@@ -90,7 +90,8 @@
 }
 .case-gallery, .case-extras { margin-top: 24px; }
 .case-gallery--pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.case-gallery--triple, .case-gallery--infographics { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.case-gallery--triple { grid-template-columns: var(--art-columns); }
+.case-gallery--infographics { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .case-gallery--infographics { max-width: 1080px; margin-inline: auto; }
 .case-gallery--rollup { grid-template-columns: minmax(0,1.32fr) minmax(0,.68fr); align-items: center; }
 .case-gallery--artwork { grid-template-columns: repeat(2,minmax(0,1fr)); }

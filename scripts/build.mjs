@@ -156,12 +156,20 @@ const output = path.resolve('dist');
 if (path.dirname(output) !== process.cwd() || path.basename(output) !== 'dist') throw new Error('Unsafe output directory');
 await fs.rm(output,{recursive:true,force:true});
 await fs.mkdir(output,{recursive:true});
-await fs.cp('public',output,{recursive:true});
+for (const name of await fs.readdir('public')) {
+  if (name !== 'assets') await fs.cp(path.join('public',name),path.join(output,name),{recursive:true});
+}
+const mediaFiles = new Set();
+function collectMedia(html) {
+  for (const match of html.matchAll(/\/portfolio\/assets\/([^"'<>\s,?#]+)/g)) mediaFiles.add(match[1]);
+}
+
 for (const file of ['styles.css', 'composition.css','main.js','language.js','scenes.js']) await fs.copyFile('src/' + file,path.join(output,file));
 const routes = ['', 'work/'];
 async function write(lang,route,content) {
   const directory = path.join(output,lang === 'en' ? '' : lang,route);
   await fs.mkdir(directory,{recursive:true});
+  collectMedia(content);
   await fs.writeFile(path.join(directory,'index.html'),content);
 }
 for (const lang of languageCodes) {
@@ -177,6 +185,11 @@ for (const lang of languageCodes) {
     await write(lang,'work/'+slug,`<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=${catalog}"><link rel="canonical" href="${origin+catalog}"><title>Corrozie</title></head><body><a href="${catalog}">${esc(getContent(lang).t.edition.redirect)}</a></body></html>`);
   }
   await fs.writeFile(path.join(output,lang === 'en' ? '' : lang,'404.html'),site.notFound());
+}
+for (const name of mediaFiles) {
+  const target = path.join(output,'assets',name);
+  await fs.mkdir(path.dirname(target),{recursive:true});
+  await fs.copyFile(path.join('public','assets',name),target);
 }
 await fs.writeFile(path.join(output,'.nojekyll'),'');
 await fs.writeFile(path.join(output,'sitemap.xml'),`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${languageCodes.flatMap(lang => routes.map(route => `<url><loc>${origin + localizedPath(lang,route)}</loc></url>`)).join('')}</urlset>`);

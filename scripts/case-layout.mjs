@@ -3,8 +3,12 @@ export function caseContent(project, ui) {
   const { case: c, edition: e } = t;
   const record = project.records[0];
   const image = (item, i) => item.images[i];
-  const gallery = (images, variant = 'wide') => images.length
-    ? `<div class="case-gallery case-gallery--${variant}">${images.map(item => zoom(item)).join('')}</div>` : '';
+  function gallery(images, variant = 'wide') {
+    if (!images.length) return '';
+    const columns = variant === 'triple'
+      ? ` style="--art-columns:${images.map(item=>`minmax(0,${item.width/item.height}fr)`).join(' ')}"` : '';
+    return `<div class="case-gallery case-gallery--${variant}"${columns}>${images.map(item => zoom(item)).join('')}</div>`;
+  }
   const more = (images, label = e.details) => images.length
     ? `<details class="case-extras"><summary>${esc(label)}</summary>${gallery(images,'pair')}</details>` : '';
   const text = value => value ? `<p>${esc(value)}</p>` : '';
