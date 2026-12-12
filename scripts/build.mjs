@@ -112,7 +112,7 @@ function renderSite(lang) {
     <div class="catalog-count"><p data-count role="status" aria-live="polite">${projectCount(projects.length,lang)}</p>${previewToggle()}</div>
     <div class="catalog-grid">${catalogRows.All.map(catalogRow).join('')}</div>
     <script type="application/json" id="catalog-rows">${json(catalogRows)}</script></main>` });
-  const zoom = (image, eager = false) => `<figure${image.anchor ? ` id="${esc(image.anchor)}"` : ''}>
+  const zoom = (image, eager = false) => `<figure class="case-art" style="--art-ratio:${image.width/image.height};--natural-width:${image.width}px"${image.anchor ? ` id="${esc(image.anchor)}"` : ''}>
     <button class="image-zoom" data-image="${asset('assets/' + image.file)}" data-alt="${esc(image.alt)}" data-caption="${esc(image.caption)}" aria-label="${esc(t.case.enlarge.replace('{alt}',image.alt))}">
       ${img(image,{lazy:!eager})}<span class="zoom-label action-fill">${esc(t.case.viewImage)}</span>
     </button>${image.caption ? `<figcaption>${esc(image.caption)}</figcaption>` : ''}</figure>`;
