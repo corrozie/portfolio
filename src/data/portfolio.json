@@ -244,7 +244,8 @@
           "fit": "contain"
         }
       ],
-      "links": []
+      "links": [],
+      "galleryLayout": "pairs"
     },
     {
       "id": "834309bba77f82ab8356815da7ef217c",
