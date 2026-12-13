@@ -112,8 +112,7 @@ export default {
       "Identity": "Identity & Print",
       "Digital": "Digital",
       "Posters": "Posters",
-      "Motion": "Motion",
-      "Lab": "Creative Lab"
+      "Motion": "Motion"
     }
   },
   "case": {

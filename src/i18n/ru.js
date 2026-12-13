@@ -111,8 +111,7 @@ export default {
       "Identity": "Айдентика и печать",
       "Digital": "Цифровая графика",
       "Posters": "Постеры",
-      "Motion": "Motion",
-      "Lab": "Creative Lab"
+      "Motion": "Motion"
     }
   },
   "case": {

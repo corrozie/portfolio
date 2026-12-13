@@ -20,8 +20,8 @@
     {
       "id": "saint-petersburg",
       "title": {
-        "en": "Saint Petersburg",
-        "ru": "Санкт-Петербург"
+        "en": "Saint Petersburg Identity",
+        "ru": "Айдентика Санкт-Петербурга"
       },
       "layout": "series",
       "previews": [
@@ -55,8 +55,8 @@
     {
       "id": "echowave",
       "title": {
-        "en": "EchoWave",
-        "ru": "EchoWave"
+        "en": "EchoWave Music Label",
+        "ru": "Музыкальный лейбл EchoWave"
       },
       "layout": "series",
       "previews": [
@@ -91,8 +91,8 @@
     {
       "id": "vitium",
       "title": {
-        "en": "VITIUM",
-        "ru": "VITIUM"
+        "en": "VITIUM Alternative Brand",
+        "ru": "VITIUM — альтернативный бренд одежды"
       },
       "layout": "series",
       "previews": [
@@ -139,20 +139,6 @@
       "caseSlug": "vitium"
     },
     {
-      "id": "applied",
-      "title": {
-        "en": "Packaging",
-        "ru": "Упаковка"
-      },
-      "layout": "feature",
-      "previews": [
-        {
-          "anchor": "homakoll-elastic"
-        }
-      ],
-      "route": "work/?category=Identity"
-    },
-    {
       "id": "posters",
       "title": {
         "en": "Posters",
@@ -193,8 +179,8 @@
     {
       "id": "touchdesigner",
       "title": {
-        "en": "Creative Lab",
-        "ru": "Creative Lab"
+        "en": "TouchDesigner Experiments",
+        "ru": "Эксперименты в TouchDesigner"
       },
       "layout": "two",
       "previews": [
@@ -205,7 +191,7 @@
           "anchor": "particles-red"
         }
       ],
-      "route": "work/?category=Lab"
+      "route": "work/?category=Motion"
     }
   ],
   "collage": [

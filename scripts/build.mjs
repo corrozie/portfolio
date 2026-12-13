@@ -73,19 +73,17 @@ function renderSite(lang) {
     const ratios = records.map(cardRatio);
     const singleCatalogCard = catalog && ratios.length === 1;
     const tracks = singleCatalogCard ? [ratios[0],ratios[0]] : ratios;
-    const heightLimit = records.length === 3 ? 480 : 540;
-    const maxWidth = Math.round(tracks.reduce((sum,ratio)=>sum+ratio,0)*heightLimit);
     const columns = tracks.map(ratio=>`minmax(0,${ratio}fr)`).join(' ');
-    return `--media-columns:${columns};--media-limit:${maxWidth}px;--media-gaps:${tracks.length-1}`;
+    return `--media-columns:${columns}`;
   }
   const media = (record, catalog) => {
     const image = previewImage(record);
     const sizes = catalog ? '(max-width:599px) 90vw, (max-width:1000px) 45vw, 48vw' : '(max-width:760px) 90vw, 48vw';
     return `<div class="project-media" data-fit="cover" style="--ratio:${cardRatio(record)};--fit:cover">${preview(record,image,sizes)}</div>`;
   };
-  const card = (record, catalog = false) => `<article class="project-card" style="--card-ratio:${cardRatio(record)}" data-record-id="${record.id}" data-preview-id="${record.previewId || record.id}"${catalog ? ` data-case-slug="${record.caseSlug}"` : ''}><a class="project-card-link" href="${workUrl(record)}${catalog ? '?category=All' : ''}">
+  const card = (record, catalog = false) => `<article class="project-card" data-record-id="${record.id}" data-preview-id="${record.previewId || record.id}"${catalog ? ` data-case-slug="${record.caseSlug}"` : ''}><a class="project-card-link" href="${workUrl(record)}${catalog ? '?category=All' : ''}">
     ${media(record,catalog)}
-    <div class="project-info"><div><${catalog ? 'h2' : 'h4'}>${projectHeading(record.title)}</${catalog ? 'h2' : 'h4'}><p>${esc(record.categoryLabel)}</p></div><span class="project-year">${esc(record.year)}</span></div></a>${record.video ? `<button class="preview-play action-fill" data-preview-play hidden aria-pressed="false" aria-label="${esc(t.v2.playPreview.replace('{title}',record.title))}" data-preview-title="${esc(record.title)}"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path class="play-icon" d="m9 5 10 7-10 7V5Z" stroke="currentColor" stroke-width="1.5"/><path class="pause-icon" d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="2"/></svg></button>` : ''}</article>`;
+    <div class="project-info"><div><${catalog ? 'h2' : 'h4'}>${!catalog && record.caseSlug === 'vespera' ? esc(record.title) : projectHeading(record.title)}</${catalog ? 'h2' : 'h4'}><p>${esc(record.categoryLabel)}</p></div><span class="project-year">${esc(record.year)}</span></div></a>${record.video ? `<button class="preview-play action-fill" data-preview-play hidden aria-pressed="false" aria-label="${esc(t.v2.playPreview.replace('{title}',record.title))}" data-preview-title="${esc(record.title)}"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path class="play-icon" d="m9 5 10 7-10 7V5Z" stroke="currentColor" stroke-width="1.5"/><path class="pause-icon" d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="2"/></svg></button>` : ''}</article>`;
   const selected = () => homeGroups.map(group => {
     const destination = group.caseSlug ? 'work/' + group.caseSlug + '/' : group.route;
     return `<section class="work-group work-group--${group.layout}" id="selected-${group.id}" aria-labelledby="${group.id}-title">

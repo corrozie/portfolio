@@ -4170,8 +4170,7 @@
       "scope": {
         "en": "Audio Reactive White, Violet and Flowers; Particles Red and Blue; Blob Tracking.",
         "ru": "Audio Reactive White, Violet и Flowers; Particles Red и Blue; Blob Tracking."
-      },
-      "primaryFilter": "Lab"
+      }
     },
     {
       "slug": "color-grading",
@@ -4235,8 +4234,7 @@
       "context": {
         "en": "A logo animation made in After Effects.",
         "ru": "Анимация логотипа, созданная в After Effects."
-      },
-      "primaryFilter": "Lab"
+      }
     },
     {
       "slug": "fashion-film",

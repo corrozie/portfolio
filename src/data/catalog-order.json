@@ -6,8 +6,8 @@
     ["homakoll-elastic","university-communications","headphones-infographics"],
     ["fashion-film","departing-the-body","metalcore-poster"],
     ["glorious-evolution","excellent-shot","collapse"],
-    ["aroma-spray","sports-club","touchdesigner-lab"],
-    ["urban-photo-studio","calligraphy","logo-animation"],
+    ["aroma-spray","sports-club"],
+    ["touchdesigner-lab","logo-animation"],
     ["atletour"]
   ],
   "Web": [
@@ -27,9 +27,5 @@
   "Motion": [
     ["vespera","fashion-film"],
     ["touchdesigner-lab","logo-animation"]
-  ],
-  "Lab": [
-    ["touchdesigner-lab","urban-photo-studio"],
-    ["calligraphy","logo-animation"]
   ]
 }

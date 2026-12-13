@@ -25,9 +25,11 @@ const reveal = 'IntersectionObserver' in window ? new IntersectionObserver(entri
 document.querySelectorAll('[data-reveal]').forEach(element => reveal ? reveal.observe(element) : element.classList.add('is-visible'));
 
 const previews = [...document.querySelectorAll('video[data-preview]')];
+const previewLimit = document.querySelector('.home-main') ? 2 : 1;
 const blockedPreviews = new WeakSet();
 let previewFrame = 0;
 let manualPreview;
+let manualScrollY = 0;
 const individuallyPaused = new Set();
 let previewsPaused = false;
 function control(video) { return video.closest('.project-card')?.querySelector('[data-preview-play]'); }
@@ -55,25 +57,27 @@ function syncPreviews() {
     const fraction = rect.width && rect.height ? seen/rect.height : 0;
     return {fraction,distance:Math.abs(rect.top + rect.height/2 - innerHeight/2)};
   };
-  if (manualPreview && !view(manualPreview).fraction) manualPreview = null;
-  let active;
+  const changedSection = previewLimit > 1 && Math.abs(scrollY-manualScrollY) > innerHeight*.15;
+  if (manualPreview && (!view(manualPreview).fraction || changedSection)) manualPreview = null;
+  const active = [];
   if (!document.hidden && !previewsPaused) {
-    active = manualPreview;
-    if (!active) {
-      let best = -Infinity;
-      for (const video of previews) {
-        if (individuallyPaused.has(video) || blockedPreviews.has(video)) continue;
-        const {fraction,distance} = view(video);
-        if (fraction < .15) continue;
-        const score = fraction-distance/innerHeight*.1;
-        if (score > best) { best = score; active = video; }
-      }
+    if (manualPreview) active.push(manualPreview);
+    const candidates = [];
+    for (const video of previews) {
+      if (video === manualPreview || individuallyPaused.has(video) || blockedPreviews.has(video)) continue;
+      const {fraction,distance} = view(video);
+      if (fraction < .15) continue;
+      candidates.push({video,score:fraction-distance/innerHeight*.1});
     }
+    candidates.sort((a,b)=>b.score-a.score);
+    active.push(...candidates.slice(0,previewLimit-active.length).map(item=>item.video));
   }
   for (const video of previews) {
-    if (video !== active) video.pause();
+    if (!active.includes(video)) video.pause();
   }
-  if (active?.paused) playPreview(active);
+  for (const video of active) {
+    if (video.paused) playPreview(video);
+  }
 }
 function schedulePreviews() {
   if (previewFrame) return;
@@ -107,6 +111,7 @@ previews.forEach(video => {
       individuallyPaused.delete(video);
       blockedPreviews.delete(video);
       manualPreview = video;
+      manualScrollY = scrollY;
       setPreviewsPaused(false);
     }
     syncPreviews();
@@ -136,7 +141,7 @@ if (catalogGrid) {
   const filters = [...document.querySelectorAll('[data-filter]')];
   const cards = new Map([...catalogGrid.querySelectorAll('[data-case-slug]')].map(card => [card.dataset.caseSlug,card]));
   const count = document.querySelector('[data-count]');
-  const legacy = new Map([['UX/UI','Web'],['Printing','Identity'],['3D','Lab']]);
+  const legacy = new Map([['UX/UI','Web'],['Printing','Identity'],['3D','All'],['Lab','Motion']]);
   let active = 'All';
   function applyFilter(category, updateURL) {
     const key = legacy.get(category) || category;
