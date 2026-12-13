@@ -14,10 +14,24 @@ document.addEventListener('keydown',event => {
   if (event.key === 'Escape' && menu?.getAttribute('aria-expanded') === 'true') { closeMenu(); menu.focus(); }
 });
 
+function wantsFullScrollMotion() {
+  const preference = new URLSearchParams(location.search).get('motion');
+  const key = 'corrozie.scrollMotion';
+  try {
+    if (preference === 'on') localStorage.setItem(key,'on');
+    if (preference === 'system') localStorage.removeItem(key);
+    if (preference !== 'on' && preference !== 'system') return localStorage.getItem(key) === 'on';
+  } catch {
+    // The opt-in URL also works when storage is unavailable.
+  }
+  return preference === 'on';
+}
+
 function setupScrollReveal() {
   const home = root.dataset.route === '';
+  const fullMotion = home && wantsFullScrollMotion();
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  if (!('IntersectionObserver' in window) || (home && reduced.matches)) return;
+  if (!('IntersectionObserver' in window) || (home && reduced.matches && !fullMotion)) return;
 
   const pending = new Set(document.querySelectorAll('[data-reveal]'));
   const mobile = matchMedia('(max-width:760px)');
@@ -96,7 +110,7 @@ function setupScrollReveal() {
       if (pending.size) observe();
     },{passive:true});
     reduced.addEventListener('change',event => {
-      if (event.matches) disable();
+      if (event.matches && !fullMotion) disable();
     });
     showViewport(0);
     showAnchor();
@@ -112,6 +126,7 @@ function setupScrollReveal() {
     if (event.animationName === 'scroll-entrance') event.target.classList.remove('is-entering');
   });
   observe();
+  if (fullMotion) root.dataset.scrollMotion = 'full';
   root.classList.add('motion-ready');
 }
 setupScrollReveal();

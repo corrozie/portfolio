@@ -270,8 +270,8 @@ html[data-motion=full].motion-ready [data-reveal]:focus-within { opacity:1; anim
 html[data-motion=full][data-intro=play] .portrait-stage { animation:stage-entrance 800ms ease-out both; }
 @keyframes stage-entrance { from { opacity:0; } to { opacity:1; } }
 @media (prefers-reduced-motion:reduce) {
-  html[data-motion=full].motion-ready [data-reveal].is-entering { --reveal-distance:0px; animation-duration:400ms; }
-  html[data-route=""][data-motion=full].motion-ready [data-reveal]:is(:not(.is-visible),.is-entering) {
+  html:not([data-scroll-motion=full])[data-motion=full].motion-ready [data-reveal].is-entering { --reveal-distance:0px; animation-duration:400ms; }
+  html[data-route=""]:not([data-scroll-motion=full])[data-motion=full].motion-ready [data-reveal]:is(:not(.is-visible),.is-entering) {
     opacity: 1;
     animation: none;
   }
