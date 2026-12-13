@@ -55,7 +55,7 @@ function renderSite(lang) {
     ${languageCodes.map(code => `<link rel="alternate" hreflang="${code}" href="${origin + localizedPath(code, route)}">`).join('')}<link rel="alternate" hreflang="x-default" href="${origin + localizedPath('en', route)}">
     <meta property="og:type" content="${type}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${origin + url(route)}"><meta property="og:image" content="${origin + asset(image)}"><meta property="og:image:alt" content="${esc(title)}"><meta property="og:site_name" content="Corrozie — ${esc(profile.name)}"><meta property="og:locale" content="${lang === 'ru' ? 'ru_RU' : 'en_US'}"><meta property="og:locale:alternate" content="${lang === 'ru' ? 'en_US' : 'ru_RU'}">
     <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title)}"><meta name="twitter:description" content="${esc(description)}"><link rel="icon" href="${asset('favicon.svg')}" type="image/svg+xml">
-    <link rel="preload" href="${asset('fonts/' + (lang === 'ru' ? 'oswald-cyrillic-600.woff2' : 'barlow-condensed-600.woff2'))}" as="font" type="font/woff2" crossorigin><link rel="preload" href="${asset('fonts/manrope-' + (lang === 'ru' ? 'cyrillic' : 'latin') + '.woff2')}" as="font" type="font/woff2" crossorigin>
+    ${(lang === 'ru' ? ['oswald-cyrillic-600.woff2','oswald-latin-600.woff2'] : ['barlow-condensed-600.woff2']).map(file=>`<link rel="preload" href="${asset('fonts/' + file)}" as="font" type="font/woff2" crossorigin>`).join('')}<link rel="preload" href="${asset('fonts/manrope-' + (lang === 'ru' ? 'cyrillic' : 'latin') + '.woff2')}" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="${runtime('styles.css')}"><link rel="stylesheet" href="${runtime('composition.css')}"><script src="${runtime('language.js')}"></script><script src="${runtime('main.js')}" defer></script><script src="${runtime('scenes.js')}" defer></script>
   </head><body>${actionLayers(typeset(header(route)+body+contact()))}<script type="application/json" id="client-i18n">${json(t.client)}</script><script type="application/ld+json">${json({'@context':'https://schema.org','@type':'Person',name:profile.name,url:origin + url(''),jobTitle:t.job,sameAs:[profile.telegram]})}</script></body></html>`;
 
@@ -163,7 +163,6 @@ function renderSite(lang) {
       <section class="case-top wrap">
         <a class="back-link text-link action-fill" href="${currentNavigation.listing}" data-case-back>${esc(currentNavigation.label)}</a>
         <div class="case-title-row case-title-row--${project.slug}" data-reveal><h1>${projectHeading(project.title)}</h1><p>${esc(project.summary)}</p></div>
-        ${project.award ? `<p class="case-award">${esc(project.award)}</p>` : ''}
         <dl class="case-meta${project.tools && project.format ? ' case-meta--with-tools' : ''}">${meta.filter(([,value])=>value).map(([label,value]) => `<div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join('')}</dl>
       </section>
       <div class="case-story wrap">${caseContent(project,{t,esc,zoom,film,links})}</div>

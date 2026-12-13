@@ -12,20 +12,20 @@ export function caseContent(project, ui) {
   const more = (images, label = e.details) => images.length
     ? `<details class="case-extras"><summary>${esc(label)}</summary>${gallery(images,'pair')}</details>` : '';
   const text = value => value ? `<p>${esc(value)}</p>` : '';
-  const section = ({id,title,body,source,kind = ''}) => body
-    ? `<section class="case-chapter ${kind}" id="${id}" data-gallery${source ? ` data-source-record="${source.id}"` : ''}>${title ? `<h2 data-reveal>${esc(title)}</h2>` : ''}${body}</section>` : '';
+  const section = ({id,title,body,source}) => body
+    ? `<section class="case-chapter" id="${id}" data-gallery${source ? ` data-source-record="${source.id}"` : ''}>${title ? `<h2 data-reveal>${esc(title)}</h2>` : ''}${body}</section>` : '';
   const entry = (item, body, title = item.title) => section({id:item.anchor,title,body,source:item});
   const cover = (item = project.cover) => `<div class="project-cover" data-gallery>${zoom(item)}</div>`;
   const decisions = (project.decisions || []).map(({title,text:copy}) =>
     `<div class="decision"><h3>${esc(title)}</h3>${text(copy)}</div>`).join('');
   const context = () => section({
-    id:'context',title:c.context,kind:'case-chapter--text',
+    id:'context',title:c.context,
     body:(project.context !== project.summary ? text(project.context) : '') +
       (project.task ? `<div class="case-brief"><h3>${esc(c.brief)}</h3>${text(project.task)}</div>` : '') +
       (project.scope ? `<div class="case-brief"><h3>${esc(t.v2.scope)}</h3>${text(project.scope)}</div>` : '') +
       (decisions ? `<div class="case-decisions"><h3>${esc(e.design)}</h3><div>${decisions}</div></div>` : '')
   });
-  const result = () => section({id:'outcome',title:c.result,kind:'case-chapter--text',body:text(project.outcome)});
+  const result = () => section({id:'outcome',title:c.result,body:text(project.outcome)});
   const rail = items => `<nav class="case-chapters" aria-label="${esc(c.sections)}">${items.map(([id,title])=>`<a href="#${id}">${esc(title)}</a>`).join('')}</nav>`;
 
   function materials() {

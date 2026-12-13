@@ -3696,8 +3696,8 @@
         "ru": "Типографика, композиция и визуальная система"
       },
       "context": {
-        "en": "A team redesign of the Prolitkult literary journal website, created during the Learning through Service hackathon.",
-        "ru": "Командный редизайн сайта литературного журнала «Пролиткульт» на хакатоне «Обучение служением»."
+        "en": "A team redesign of the Prolitkult literary journal website, created during the Learning through Service hackathon. Our team took first place in the Web Development track.",
+        "ru": "Командный редизайн сайта литературного журнала «Пролиткульт» на хакатоне «Обучение служением». Наша команда заняла первое место в треке «Разработка сайта»."
       },
       "task": {
         "en": "Build a coherent visual direction that gives the writing and the journal's identity room to lead.",
@@ -3706,14 +3706,6 @@
       "scope": {
         "en": "A team hackathon project. My part covered typography, composition and the visual system; the outcome is presented as a redesign prototype.",
         "ru": "Командный проект хакатона. Я отвечала за типографику, композицию и визуальную систему. Здесь представлен прототип редизайна."
-      },
-      "outcome": {
-        "en": "Our team placed first in the hackathon's Web Development track. My contribution was the typography, composition and visual system.",
-        "ru": "Наша команда заняла первое место в треке «Разработка сайта». Мой вклад — типографика, композиция и визуальная система."
-      },
-      "award": {
-        "en": "First place · Learning through Service hackathon, Web Development track",
-        "ru": "Первое место · хакатон «Обучение служением», трек «Разработка сайта»"
       }
     },
     {

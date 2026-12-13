@@ -102,8 +102,6 @@
 @media (max-width:440px) {
   .case-title-row--touchdesigner-lab { --case-title-min: clamp(29px, 8.5vw, 37px); }
 }
-.case-award { color: var(--accent); margin-bottom: 20px; font-size: 15px; }
-.case-story { max-width: 1220px; }
 .case-story > :first-child { margin-top: 0; }
 .case-materials { margin-top: clamp(40px, 6vw, 82px); display: flow-root; }
 .case-materials > :first-child, .case-materials > #visuals > :first-child { margin-top: 0; }
@@ -115,7 +113,6 @@
   margin-bottom: 18px;
 }
 .case-chapter { margin-top: clamp(44px, 6vw, 88px); }
-.case-chapter--text { max-width: 860px; }
 .case-chapter p, .case-story > p { max-width: 70ch; }
 .case-brief { margin-top: 24px; }
 .case-brief h3, .case-decisions h3 { font-size: 16px; }
@@ -152,7 +149,6 @@
 .case-gallery--pair { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .case-gallery--triple { grid-template-columns: var(--art-columns); }
 .case-gallery--infographics { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.case-gallery--infographics { max-width: 1080px; margin-inline: auto; }
 .case-gallery--rollup { grid-template-columns: minmax(0,1.32fr) minmax(0,.68fr); align-items: center; }
 .case-gallery--artwork { grid-template-columns: repeat(2,minmax(0,1fr)); }
 /* Reserve artwork geometry before a lazy image has an intrinsic size. */
