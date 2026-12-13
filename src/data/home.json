@@ -85,13 +85,12 @@
           }
         },
         {
-          "anchor": "echowave-merch",
-          "image": 2,
+          "anchor": "echowave-outdoor",
+          "image": 0,
           "title": {
-            "en": "T-shirts",
-            "ru": "Футболки"
-          },
-          "linkAnchor": "echowave-shirts"
+            "en": "Billboard",
+            "ru": "Билборд"
+          }
         }
       ],
       "caseSlug": "echowave",
@@ -103,8 +102,8 @@
     {
       "id": "vitium",
       "title": {
-        "en": "VITIUM Alternative Brand",
-        "ru": "VITIUM — альтернативный бренд одежды"
+        "en": "VITIUM — Alternative Brand",
+        "ru": "VITIUM — альтернативный бренд"
       },
       "layout": "series",
       "previews": [

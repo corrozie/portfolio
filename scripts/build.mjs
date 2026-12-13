@@ -161,7 +161,7 @@ function renderSite(lang) {
         <a class="back-link text-link action-fill" href="${currentNavigation.listing}" data-case-back>${esc(currentNavigation.label)}</a>
         <div class="case-title-row case-title-row--${project.slug}"><h1>${projectHeading(project.title)}</h1><p>${esc(project.summary)}</p></div>
         ${project.award ? `<p class="case-award">${esc(project.award)}</p>` : ''}
-        <dl class="case-meta">${meta.filter(([,value])=>value).map(([label,value]) => `<div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join('')}</dl>
+        <dl class="case-meta${project.tools && project.format ? ' case-meta--with-tools' : ''}">${meta.filter(([,value])=>value).map(([label,value]) => `<div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join('')}</dl>
       </section>
       <div class="case-story wrap">${caseContent(project,{t,esc,zoom,film,links})}</div>
       <a class="next-project wrap" href="${currentNavigation.nextUrl}" data-case-next><span>${esc(c.next)}</span><strong>${esc(currentNavigation.nextTitle)}</strong></a>\n      <script type="application/json" id="case-navigation">${json(navigation)}</script></main>

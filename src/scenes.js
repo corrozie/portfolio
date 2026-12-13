@@ -7,15 +7,6 @@
   const hero = document.querySelector('.hero');
   const calm = matchMedia('(prefers-reduced-motion: reduce)');
   const collage = document.querySelector('.practice-collage');
-  if (collage && 'IntersectionObserver' in window) {
-    const entrance = new IntersectionObserver(([entry]) => {
-      if (entry.intersectionRatio < .18) return;
-      collage.dataset.layerReveal = 'visible';
-      entrance.disconnect();
-    },{threshold:.18});
-    collage.dataset.layerReveal = 'waiting';
-    entrance.observe(collage);
-  }
   const clamp = (v,a=0,b=1) => Math.min(b,Math.max(a,v));
   const set = (el,key,value) => el?.style.setProperty(key,value);
   const targets = {x:0,y:0};
@@ -82,6 +73,7 @@
   const animatedAssets=new WeakMap();
   movingObjects.forEach(img=>img.dataset.still=img.getAttribute('src'));
   function syncObjects() {
+    if (!collage || collage.dataset.layerReveal !== 'settled') return;
     for (const img of movingObjects) {
       const active = !document.hidden && !calm.matches && onScreen.has(img);
       let animation = animatedAssets.get(img);
@@ -99,8 +91,54 @@
       if (img.getAttribute('src') !== src) img.src = src;
     }
   }
-  const observer=new IntersectionObserver(entries=>{for(const entry of entries){if(entry.isIntersecting)onScreen.add(entry.target);else onScreen.delete(entry.target);}syncObjects();});
-  movingObjects.forEach(img=>observer.observe(img));
+  if (collage && 'IntersectionObserver' in window) {
+    const layers = [...collage.querySelectorAll('.collage-piece img')];
+    let prepared = false;
+    let inView = false;
+    let loading = false;
+    collage.dataset.layerReveal = 'waiting';
+
+    const reveal = () => {
+      if (!prepared || !inView || collage.dataset.layerReveal !== 'waiting') return;
+      collage.dataset.layerReveal = 'entering';
+      entrance.disconnect();
+    };
+    const prepare = async () => {
+      if (loading) return;
+      loading = true;
+      nearby.disconnect();
+      for (const img of layers) img.loading = 'eager';
+      // Decode all the stills before the first layer starts fading in.
+      await Promise.allSettled(layers.map(img => img.decode()));
+      prepared = true;
+      reveal();
+    };
+    const nearby = new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) prepare();
+    }, {rootMargin:'1600px 0px'});
+    const entrance = new IntersectionObserver(([entry]) => {
+      inView = entry.intersectionRatio >= .18;
+      if (inView) prepare();
+      reveal();
+    }, {threshold:.18});
+    const settle = () => {
+      collage.dataset.layerReveal = 'settled';
+      entrance.disconnect();
+      syncObjects();
+    };
+    collage.addEventListener('focusin',settle,{once:true});
+    collage.querySelector('.collage-piece--paper').addEventListener('animationend',settle,{once:true});
+    const observer = new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        if (entry.isIntersecting) onScreen.add(entry.target);
+        else onScreen.delete(entry.target);
+      }
+      syncObjects();
+    });
+    movingObjects.forEach(img => observer.observe(img));
+    nearby.observe(collage);
+    entrance.observe(collage);
+  }
   // CSS entrance is finite and leaves the content visible even if this script fails.
   if(root.dataset.intro==='play')setTimeout(()=>{root.dataset.intro='settled';},1500);
   schedule();

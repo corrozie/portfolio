@@ -92,8 +92,8 @@ export function caseContent(project, ui) {
     const displays = project.records.find(item => item.anchor === 'sports-club-displays');
     const merch = project.records.find(item => item.anchor === 'sports-club-merch');
     return context() + `<div id="visuals">${entry(displays,gallery([image(displays,0),image(displays,2)],'rollup') +
-      gallery([image(displays,1)]) + more([image(displays,3)]))}
-      ${entry(merch,gallery(merch.images.slice(0,4),'pair') + more(merch.images.slice(4)))}</div>`;
+      gallery([image(displays,1),image(displays,3)],'pair'))}
+      ${entry(merch,gallery(merch.images,'pair'))}</div>`;
   }
 
   if (project.slug === 'touchdesigner-lab') {
@@ -114,6 +114,12 @@ export function caseContent(project, ui) {
   if (project.slug === 'urban-photo-studio') {
     return cover() + `<div id="visuals">${entry(record,gallery([image(record,6)]) +
       gallery([0,1,2,4].map(i=>image(record,i)),'pair') + more([image(record,5)]),e.materials)}</div>`;
+  }
+
+  if (record.tags.includes('Presentation')) {
+    const slides = record.images.filter(image => image.kind === 'slide');
+    return context() + `<div id="visuals">${entry(record,links(record) +
+      cover(slides[0]) + gallery(slides.slice(1),'presentation'),'')}</div>`;
   }
 
   const images = project.slug === 'glorious-evolution' ? [image(record,1),image(record,0)] : record.images;

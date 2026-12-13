@@ -3052,8 +3052,8 @@
       "id": "42f309bba77f80af9967cc8d4abc93ab",
       "sourceUrl": "https://app.notion.com/p/42f309bba77f80af9967cc8d4abc93ab",
       "title": {
-        "en": "VITIUM — Alternative Fashion Brand",
-        "ru": "VITIUM — Alternative Fashion Brand"
+        "en": "VITIUM — Alternative Brand",
+        "ru": "VITIUM — альтернативный бренд"
       },
       "category": "Printing",
       "tags": [
@@ -3242,6 +3242,264 @@
         }
       ],
       "links": []
+    },
+    {
+      "id": "435309bba77f8166b375fb5cb2b37d80",
+      "sourceUrl": "https://app.notion.com/p/435309bba77f8166b375fb5cb2b37d80",
+      "title": {
+        "en": "Vespera — Black Reverie: concept presentation",
+        "ru": "Vespera — Black Reverie: презентация концепции"
+      },
+      "category": "Digital",
+      "tags": [
+        "2026",
+        "Presentation"
+      ],
+      "year": "2026",
+      "favorite": false,
+      "favoriteOrder": null,
+      "caseSlug": "vespera-presentation",
+      "anchor": "vespera-presentation",
+      "summary": {
+        "en": "A 14-slide presentation covering the visual concept, references, storyboard and production of the Black Reverie fragrance film.",
+        "ru": "Презентация из 14 слайдов о визуальной концепции, референсах, раскадровке и работе над парфюмерным роликом Black Reverie."
+      },
+      "images": [
+        {
+          "file": "presentations/vespera-slide-01.webp",
+          "width": 1550,
+          "height": 872,
+          "sourceDocumentPage": 1,
+          "alt": {
+            "en": "Vespera — Title slide",
+            "ru": "Vespera — Титульный слайд"
+          },
+          "caption": {
+            "en": "01 · Title slide",
+            "ru": "01 · Титульный слайд"
+          },
+          "kind": "slide",
+          "fit": "contain",
+          "small": "presentations/vespera-slide-01-small.webp"
+        },
+        {
+          "file": "presentations/vespera-slide-02.webp",
+          "width": 1550,
+          "height": 872,
+          "sourceDocumentPage": 2,
+          "alt": {
+            "en": "Vespera — Brand and film concept",
+            "ru": "Vespera — Концепция бренда и ролика"
+          },
+          "caption": {
+            "en": "02 · Brand and film concept",
+            "ru": "02 · Концепция бренда и ролика"
+          },
+          "kind": "slide",
+          "fit": "contain"
+        },
+        {
+          "file": "presentations/vespera-slide-03.webp",
+          "width": 1550,
+          "height": 872,
+          "sourceDocumentPage": 3,
+          "alt": {
+            "en": "Vespera — Visual direction",
+            "ru": "Vespera — Визуальное направление"
+          },
+          "caption": {
+            "en": "03 · Visual direction",
+            "ru": "03 · Визуальное направление"
+          },
+          "kind": "slide",
+          "fit": "contain"
+        },
+        {
+          "file": "presentations/vespera-slide-04.webp",
+          "width": 1550,
+          "height": 872,
+          "sourceDocumentPage": 4,
+          "alt": {
+            "en": "Vespera — References",
+            "ru": "Vespera — Референсы"
+          },
+          "caption": {
+            "en": "04 · References",
+            "ru": "04 · Референсы"
+          },
+          "kind": "slide",
+          "fit": "contain"
+        },
+        {
+          "file": "presentations/vespera-slide-05.webp",
+          "width": 1550,
+          "height": 872,
+          "sourceDocumentPage": 5,
+          "alt": {
+            "en": "Vespera — Storyboard",
+            "ru": "Vespera — Раскадровка"
+          },
+          "caption": {
+            "en": "05 · Storyboard",
+            "ru": "05 · Раскадровка"
+          },
+          "kind": "slide",
+          "fit": "contain"
+        },
+        {
+          "file": "presentations/vespera-slide-06.webp",
+          "width": 1550,
+          "height": 872,
+          "sourceDocumentPage": 6,
+          "alt": {
+            "en": "Vespera — Source images",
+            "ru": "Vespera — Исходные изображения"
+          },
+          "caption": {
+            "en": "06 · Source images",
+            "ru": "06 · Исходные изображения"
+          },
+          "kind": "slide",
+          "fit": "contain"
+        },
+        {
+          "file": "presentations/vespera-slide-07.webp",
+          "width": 1550,
+          "height": 872,
+          "sourceDocumentPage": 7,
+          "alt": {
+            "en": "Vespera — Image-to-video in ComfyUI",
+            "ru": "Vespera — Image-to-video в ComfyUI"
+          },
+          "caption": {
+            "en": "07 · Image-to-video in ComfyUI",
+            "ru": "07 · Image-to-video в ComfyUI"
+          },
+          "kind": "slide",
+          "fit": "contain"
+        },
+        {
+          "file": "presentations/vespera-slide-08.webp",
+          "width": 1550,
+          "height": 872,
+          "sourceDocumentPage": 8,
+          "alt": {
+            "en": "Vespera — Assembly in Adobe After Effects",
+            "ru": "Vespera — Сборка в Adobe After Effects"
+          },
+          "caption": {
+            "en": "08 · Assembly in Adobe After Effects",
+            "ru": "08 · Сборка в Adobe After Effects"
+          },
+          "kind": "slide",
+          "fit": "contain"
+        },
+        {
+          "file": "presentations/vespera-slide-09.webp",
+          "width": 1550,
+          "height": 872,
+          "sourceDocumentPage": 9,
+          "alt": {
+            "en": "Vespera — Music",
+            "ru": "Vespera — Музыка"
+          },
+          "caption": {
+            "en": "09 · Music",
+            "ru": "09 · Музыка"
+          },
+          "kind": "slide",
+          "fit": "contain"
+        },
+        {
+          "file": "presentations/vespera-slide-10.webp",
+          "width": 1550,
+          "height": 872,
+          "sourceDocumentPage": 10,
+          "alt": {
+            "en": "Vespera — On-screen typography",
+            "ru": "Vespera — Типографика в кадре"
+          },
+          "caption": {
+            "en": "10 · On-screen typography",
+            "ru": "10 · Типографика в кадре"
+          },
+          "kind": "slide",
+          "fit": "contain"
+        },
+        {
+          "file": "presentations/vespera-slide-11.webp",
+          "width": 1550,
+          "height": 872,
+          "sourceDocumentPage": 11,
+          "alt": {
+            "en": "Vespera — Transition to the packshot",
+            "ru": "Vespera — Переход к пэкшоту"
+          },
+          "caption": {
+            "en": "11 · Transition to the packshot",
+            "ru": "11 · Переход к пэкшоту"
+          },
+          "kind": "slide",
+          "fit": "contain"
+        },
+        {
+          "file": "presentations/vespera-slide-12.webp",
+          "width": 1550,
+          "height": 872,
+          "sourceDocumentPage": 12,
+          "alt": {
+            "en": "Vespera — Final packshot",
+            "ru": "Vespera — Финальный пэкшот"
+          },
+          "caption": {
+            "en": "12 · Final packshot",
+            "ru": "12 · Финальный пэкшот"
+          },
+          "kind": "slide",
+          "fit": "contain"
+        },
+        {
+          "file": "presentations/vespera-slide-13.webp",
+          "width": 1550,
+          "height": 872,
+          "sourceDocumentPage": 13,
+          "alt": {
+            "en": "Vespera — Production stages",
+            "ru": "Vespera — Этапы производства"
+          },
+          "caption": {
+            "en": "13 · Production stages",
+            "ru": "13 · Этапы производства"
+          },
+          "kind": "slide",
+          "fit": "contain"
+        },
+        {
+          "file": "presentations/vespera-slide-14.webp",
+          "width": 1550,
+          "height": 872,
+          "sourceDocumentPage": 14,
+          "alt": {
+            "en": "Vespera — Project summary",
+            "ru": "Vespera — Итоги работы"
+          },
+          "caption": {
+            "en": "14 · Project summary",
+            "ru": "14 · Итоги работы"
+          },
+          "kind": "slide",
+          "fit": "contain"
+        }
+      ],
+      "links": [
+        {
+          "href": "/portfolio/files/vespera-concept-presentation.pdf",
+          "label": {
+            "en": "Open original PDF",
+            "ru": "Открыть оригинал в PDF"
+          }
+        }
+      ]
     }
   ],
   "cases": [
@@ -3533,8 +3791,8 @@
         "350309bba77f809496f8eab5391361de"
       ],
       "title": {
-        "en": "EchoWave",
-        "ru": "EchoWave"
+        "en": "EchoWave Music Label",
+        "ru": "Музыкальный лейбл EchoWave"
       },
       "year": "2026",
       "categories": [
@@ -3620,8 +3878,8 @@
         "350309bba77f8079acd4e9d0976b762b"
       ],
       "title": {
-        "en": "Saint Petersburg",
-        "ru": "Санкт-Петербург"
+        "en": "Saint Petersburg Identity",
+        "ru": "Айдентика Санкт-Петербурга"
       },
       "year": "2026",
       "categories": [
@@ -4956,8 +5214,8 @@
         "42f309bba77f80af9967cc8d4abc93ab"
       ],
       "title": {
-        "en": "VITIUM — Alternative Fashion Brand",
-        "ru": "VITIUM — Alternative Fashion Brand"
+        "en": "VITIUM — Alternative Brand",
+        "ru": "VITIUM — альтернативный бренд"
       },
       "year": "2026",
       "categories": [
@@ -4992,6 +5250,33 @@
       "outcome": {
         "en": "Three T-shirt designs, their front and back prints, the VITIUM logo and an AI fashion presentation of the collection.",
         "ru": "Три дизайна футболок, принты для передней и задней сторон, логотип VITIUM и AI fashion-презентация коллекции."
+      }
+    },
+    {
+      "slug": "vespera-presentation",
+      "recordIds": [
+        "435309bba77f8166b375fb5cb2b37d80"
+      ],
+      "title": {
+        "en": "Vespera — Black Reverie: concept presentation",
+        "ru": "Vespera — Black Reverie: презентация концепции"
+      },
+      "year": "2026",
+      "categories": [
+        "Digital"
+      ],
+      "summary": {
+        "en": "A 14-slide presentation covering the visual concept, references, storyboard and production of the Black Reverie fragrance film.",
+        "ru": "Презентация из 14 слайдов о визуальной концепции, референсах, раскадровке и работе над парфюмерным роликом Black Reverie."
+      },
+      "coverRecordId": "435309bba77f8166b375fb5cb2b37d80",
+      "format": {
+        "en": "Concept presentation",
+        "ru": "Презентация концепции"
+      },
+      "role": {
+        "en": "Presentation design",
+        "ru": "Дизайн презентации"
       }
     }
   ],
