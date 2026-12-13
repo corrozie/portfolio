@@ -195,7 +195,7 @@ if (caseNavigation) {
     const back = document.querySelector('[data-case-back]');
     const next = document.querySelector('[data-case-next]');
     back.href = listing;
-    back.textContent = label;
+    for (const layer of back.querySelectorAll('.action-label,.action-ink')) layer.textContent = label;
     next.href = nextUrl;
     next.querySelector('strong').textContent = nextTitle;
   }

@@ -156,7 +156,7 @@ function renderSite(lang) {
     return layout({title:`${project.title} — ${profile.name}`,description:project.summary,
       route:`work/${project.slug}/`,image:'assets/'+mediaCover,type:'article',body:`<main id="main" class="composition-case">
       <section class="case-top wrap">
-        <a class="back-link" href="${currentNavigation.listing}" data-case-back>${esc(currentNavigation.label)}</a>
+        <a class="back-link text-link action-fill" href="${currentNavigation.listing}" data-case-back>${esc(currentNavigation.label)}</a>
         <div class="case-title-row case-title-row--${project.slug}"><h1>${projectHeading(project.title)}</h1><p>${esc(project.summary)}</p></div>
         ${project.award ? `<p class="case-award">${esc(project.award)}</p>` : ''}
         <dl class="case-meta">${meta.filter(([,value])=>value).map(([label,value]) => `<div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join('')}</dl>
