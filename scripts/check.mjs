@@ -34,7 +34,7 @@ for(const [file,html] of cache){
  const ids=[...html.matchAll(/\sid="([^"]+)"/g)].map(m=>m[1]);
  assert(new Set(ids).size===ids.length,label+': duplicate ids');
  assert(!/https?:[^"'<>\s]*(?:amazonaws|X-Amz-|secure.notion-static)/i.test(html),label+': temporary media URL');
- for(const m of html.matchAll(/(?:href|src|poster|data-src|data-image|data-collage-animation)="([^"]+)"/g)){
+ for(const m of html.matchAll(/(?:href|src|poster|data-src|data-image)="([^"]+)"/g)){
   const ref=m[1].replace(/&amp;/g,'&');
   if(ref.startsWith('#')){assert(ids.includes(ref.slice(1)),label+': missing anchor '+ref);continue;}
   if(!ref.startsWith('/portfolio/'))continue;
@@ -75,6 +75,9 @@ for(const lang of languageCodes){
   const html=cache.get(path.join(root,prefix,'work',project.slug,'index.html'));
   assert([...project.records,...project.identityRecords].every(r=>html.includes(`data-source-record="${r.id}"`)),lang+': missing case record '+project.slug);
   assert(!html.includes('href="#outcome"') || project.outcome,lang+': blank outcome '+project.slug);
+  const context = html.indexOf('id="context"');
+  const materials = html.indexOf('class="case-materials"');
+  assert(context >= 0 && context < materials,lang+': context must precede the materials for '+project.slug);
  }
  assert(home.includes(`files/anastasia-daricheva-resume-${lang}.pdf`),lang+': résumé language');
  assert(!locales[lang].home.tools.some(tool=>/HTML|CSS/.test(tool)),lang+': tools');

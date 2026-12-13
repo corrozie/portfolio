@@ -99,9 +99,14 @@
 @media (min-width:761px) {
   .case-meta--with-tools { grid-template-columns: minmax(0,1.05fr) minmax(0,.5fr) repeat(3,minmax(0,1.25fr)); }
 }
+@media (max-width:440px) {
+  .case-title-row--touchdesigner-lab { --case-title-min: clamp(29px, 8.5vw, 37px); }
+}
 .case-award { color: var(--accent); margin-bottom: 20px; font-size: 15px; }
 .case-story { max-width: 1220px; }
 .case-story > :first-child { margin-top: 0; }
+.case-materials { margin-top: clamp(40px, 6vw, 82px); display: flow-root; }
+.case-materials > :first-child, .case-materials > #visuals > :first-child { margin-top: 0; }
 .case-story [id] { scroll-margin-block-start: 28px; }
 .case-story .case-chapter > h2 {
   font: 600 clamp(28px, 3.8vw, 56px)/1.08 var(--display);
@@ -208,7 +213,17 @@
 [data-image-count] { color:var(--muted); font-size:13px; }
 .lightbox-stage { display:grid; place-items:center; padding-top:10px; }
 .composition-lightbox .lightbox-stage img { display:block; width:auto; max-width:100%; max-height:calc(100svh - 180px); object-fit:contain; }
-.lightbox-toolbar .lightbox-cross { width:44px; min-width:44px; height:44px; padding:0; justify-content:center; }
+.lightbox-toolbar .lightbox-cross {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  min-width: 44px;
+  height: 44px;
+  padding: 0;
+  line-height: 0;
+}
+.lightbox-cross > .action-ink { display:grid; place-items:center; }
+.lightbox-cross svg { display:block; }
 @media (max-width:760px) {
   .case-story .case-art { --art-height:72svh; }
   .case-look-spread > .case-art { --art-height:min(72svh,650px); }
@@ -222,29 +237,32 @@
   .lightbox-toolbar button,.lightbox-caption a { font-size:11px; padding-inline:9px; }
 }
 
-/* Keep the original collage layers sharp during scroll and at rest. */
-.practice-collage .collage-piece {
-  filter:none;
-  transform:translate(var(--collage-x,0px),var(--collage-y,0px)) rotate(var(--angle,0deg));
+/* The About artwork is one responsive image with links to its projects. */
+.practice-collage {
+  position: relative;
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
 }
-.practice-collage :is(.collage-piece--poster,.collage-piece--poster-back) {
-  box-shadow:0 10px 24px #0005;
+.practice-collage img { display:block; width:100%; height:auto; }
+.collage-link { position:absolute; border-radius:8px; }
+.collage-link:focus-visible { z-index:1; outline-offset:3px; }
+@media (max-width:760px) {
+  .practice-collage { max-width:480px; }
 }
 
-/* Start the finite sequence only once the images are decoded. */
-.practice-collage .collage-piece--poster { --layer-delay:210ms; }
-.practice-collage .collage-piece--merch { --layer-delay:420ms; }
-.practice-collage .collage-piece--flower { --layer-delay:630ms; }
-.practice-collage .collage-piece--paper { --layer-delay:840ms; }
-.practice-collage[data-layer-reveal="waiting"] .collage-piece { opacity:0; }
-.practice-collage[data-layer-reveal="entering"] .collage-piece {
-  animation:collage-layer-in 820ms var(--ease) var(--layer-delay,0ms) both;
+/* Finite entrances use only opacity and a short vertical offset. */
+html[data-motion=full].motion-ready [data-reveal]:not(.is-visible):not(:focus-within) { opacity:0; }
+html[data-motion=full].motion-ready [data-reveal].is-entering {
+  animation: scroll-entrance 660ms var(--ease) both;
 }
-.practice-collage .collage-piece:focus-visible { opacity:1; animation:none; }
-@keyframes collage-layer-in {
-  from { opacity:0; }
-  to { opacity:1; }
+html[data-motion=full].motion-ready [data-reveal]:focus-within { opacity:1; animation:none; }
+@keyframes scroll-entrance {
+  from { opacity:0; translate:0 var(--reveal-distance,14px); }
+  to { opacity:1; translate:0 0; }
 }
+html[data-motion=full][data-intro=play] .portrait-stage { animation:stage-entrance 800ms ease-out both; }
+@keyframes stage-entrance { from { opacity:0; } to { opacity:1; } }
 @media (prefers-reduced-motion:reduce) {
-  .practice-collage[data-layer-reveal="entering"] .collage-piece { animation-duration:180ms; animation-delay:calc(var(--layer-delay,0ms) * .32); }
+  html[data-motion=full].motion-ready [data-reveal].is-entering { --reveal-distance:0px; animation-duration:400ms; }
 }

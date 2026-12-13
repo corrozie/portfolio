@@ -3247,8 +3247,8 @@
       "id": "435309bba77f8166b375fb5cb2b37d80",
       "sourceUrl": "https://app.notion.com/p/435309bba77f8166b375fb5cb2b37d80",
       "title": {
-        "en": "Vespera — Black Reverie: concept presentation",
-        "ru": "Vespera — Black Reverie: презентация концепции"
+        "en": "Vespera Concept Presentation",
+        "ru": "Vespera — презентация концепции"
       },
       "category": "Digital",
       "tags": [
@@ -4474,6 +4474,10 @@
       "outcome": {
         "en": "A six-slide visual system covering explanatory content, factor cards and data visualisation.",
         "ru": "Визуальная система из шести слайдов: объясняющий контент, карточки факторов и визуализация данных."
+      },
+      "task": {
+        "en": "Explain what engagement is and present its factors and metrics in a clear sequence of slides.",
+        "ru": "Объяснить, что такое вовлечённость, и последовательно представить её факторы и показатели."
       }
     },
     {
@@ -4640,6 +4644,10 @@
       "scope": {
         "en": "Audio Reactive White, Violet and Flowers; Particles Red and Blue; Blob Tracking.",
         "ru": "Audio Reactive White, Violet и Flowers; Particles Red и Blue; Blob Tracking."
+      },
+      "task": {
+        "en": "Explore how sound, particle systems and object tracking can generate different visual effects.",
+        "ru": "Исследовать, какие визуальные эффекты можно создать с помощью звука, систем частиц и отслеживания объектов."
       }
     },
     {
@@ -4993,6 +5001,10 @@
       "outcome": {
         "en": "A set of coordinated merchandise and print layouts for the existing club brand.",
         "ru": "Серия согласованных макетов мерча и печатных носителей существующего бренда клуба."
+      },
+      "task": {
+        "en": "Adapt the supplied club identity to merchandise, a roll-up and a large-format banner.",
+        "ru": "Адаптировать существующую айдентику клуба для мерча, роллапа и широкоформатного баннера."
       }
     },
     {
@@ -5258,8 +5270,8 @@
         "435309bba77f8166b375fb5cb2b37d80"
       ],
       "title": {
-        "en": "Vespera — Black Reverie: concept presentation",
-        "ru": "Vespera — Black Reverie: презентация концепции"
+        "en": "Vespera Concept Presentation",
+        "ru": "Vespera — презентация концепции"
       },
       "year": "2026",
       "categories": [
@@ -5277,6 +5289,14 @@
       "role": {
         "en": "Presentation design",
         "ru": "Дизайн презентации"
+      },
+      "task": {
+        "en": "Explain how the idea for the Black Reverie film took shape, from creative direction and storyboard to the final packshot.",
+        "ru": "Показать путь от визуальной концепции и раскадровки ролика Black Reverie до финального изображения флакона."
+      },
+      "context": {
+        "en": "I designed this presentation to accompany Black Reverie, a concept fragrance film for the fictional brand Vespera.",
+        "ru": "Я разработала эту презентацию для Black Reverie, концептуального парфюмерного ролика вымышленного бренда Vespera."
       }
     }
   ],

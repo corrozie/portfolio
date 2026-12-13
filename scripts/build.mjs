@@ -37,7 +37,7 @@ function renderSite(lang) {
   const url = route => localizedPath(lang, route);
   const resume = asset(`files/anastasia-daricheva-resume-${lang}.pdf`) + '?v=' + resumeVersions[lang];
   const workUrl = record => { const project=projects.find(project=>project.slug===record.caseSlug), anchor=record.caseLink?'':record.linkAnchor||(project.records.length>1?record.anchor:'');return url(`work/${record.caseSlug}/`)+(anchor?'#'+anchor:''); };
-  const img = (image, { lazy = true, sizes = '(max-width:760px) 90vw, 85vw' } = {}) => `<img src="${asset('assets/' + image.file)}" ${image.small && image.width > 700 ? `srcset="${asset('assets/' + image.small)} 700w, ${asset('assets/' + image.file)} ${image.width}w" sizes="${sizes}"` : ''} alt="${esc(image.alt)}" width="${image.width}" height="${image.height}" loading="${lazy ? 'lazy' : 'eager'}" decoding="async">`;
+  const img = (image, { sizes = '(max-width:760px) 90vw, 85vw' } = {}) => `<img src="${asset('assets/' + image.file)}" ${image.small && image.width > 700 ? `srcset="${asset('assets/' + image.small)} 700w, ${asset('assets/' + image.file)} ${image.width}w" sizes="${sizes}"` : ''} alt="${esc(image.alt)}" width="${image.width}" height="${image.height}" loading="lazy" decoding="async">`;
   const languageSwitch = route => `<nav class="language-switch" aria-label="${esc(t.language.label)}">${languageCodes.map((code, i) => `${i ? '<span aria-hidden="true">/</span>' : ''}<a href="${localizedPath(code, route)}" data-language="${code}" hreflang="${code}" aria-label="${esc(t.language[code])}"${lang === code ? ' aria-current="true"' : ''}>${code.toUpperCase()}</a>`).join('')}</nav>`;
   const header = route => `<a class="skip" href="#main">${esc(t.nav.skip)}</a><header class="header wrap">
     <a class="logo" href="${url('')}" aria-label="${esc(t.nav.home)}">${mark}corrozie</a>
@@ -47,7 +47,7 @@ function renderSite(lang) {
       <a class="nav-contact action-fill" href="${url('')}#contact">${esc(t.nav.contact)}</a>
     </nav>${languageSwitch(route)}<button class="menu-button action-fill" data-menu aria-controls="navigation" aria-expanded="false">${esc(t.nav.menu)}<span class="menu-lines" aria-hidden="true"></span></button></div>
   </header>`;
-  const contact = () => `<section class="contact wrap" id="contact" aria-labelledby="contact-title"><div class="contact-content"><div class="contact-upper"><h2 id="contact-title">${esc(t.contact.title[0])}<br><span>${esc(t.contact.title[1])}</span></h2><p>${lines(t.contact.intro)}</p></div><div class="contact-links"><a class="contact-link" href="mailto:${profile.email}">${profile.email}</a><a class="contact-link" href="${profile.telegram}" target="_blank" rel="noopener noreferrer">${esc(t.contact.telegram)}</a></div></div><footer class="footer"><span>© ${new Date().getUTCFullYear()} ${esc(profile.name)}<br>${esc(t.contact.discipline)}</span><a href="#top">${esc(t.contact.top)}</a></footer></section>`;
+  const contact = () => `<section class="contact wrap" id="contact" aria-labelledby="contact-title"><div class="contact-content"><div class="contact-upper" data-reveal><h2 id="contact-title">${esc(t.contact.title[0])}<br><span>${esc(t.contact.title[1])}</span></h2><p>${lines(t.contact.intro)}</p></div><div class="contact-links" data-reveal><a class="contact-link" href="mailto:${profile.email}">${profile.email}</a><a class="contact-link" href="${profile.telegram}" target="_blank" rel="noopener noreferrer">${esc(t.contact.telegram)}</a></div></div><footer class="footer"><span>© ${new Date().getUTCFullYear()} ${esc(profile.name)}<br>${esc(t.contact.discipline)}</span><a href="#top">${esc(t.contact.top)}</a></footer></section>`;
   const layout = ({ title, description, body, route = '', image = 'assets/og-cover.jpg', type = 'website' }) => `<!doctype html>
   <html lang="${lang}" id="top" data-motion="reduced" data-type="service" data-base="${siteBase}" data-route="${esc(route)}"><head>
     <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101010"><meta name="color-scheme" content="dark"><meta name="page-type" content="service"><meta name="site-kind" content="other">
@@ -81,13 +81,13 @@ function renderSite(lang) {
     const sizes = catalog ? '(max-width:599px) 90vw, (max-width:1000px) 45vw, 48vw' : '(max-width:760px) 90vw, 48vw';
     return `<div class="project-media" data-fit="cover" style="--ratio:${cardRatio(record)};--fit:cover">${preview(record,image,sizes)}</div>`;
   };
-  const card = (record, catalog = false) => `<article class="project-card" data-record-id="${record.id}" data-preview-id="${record.previewId || record.id}"${catalog ? ` data-case-slug="${record.caseSlug}"` : ''}><a class="project-card-link" href="${workUrl(record)}${catalog ? '?category=All' : ''}">
+  const card = (record, catalog = false) => `<article class="project-card" data-reveal data-record-id="${record.id}" data-preview-id="${record.previewId || record.id}"${catalog ? ` data-case-slug="${record.caseSlug}"` : ''}><a class="project-card-link" href="${workUrl(record)}${catalog ? '?category=All' : ''}">
     ${media(record,catalog)}
     <div class="project-info"><div><${catalog ? 'h2' : 'h4'}>${!catalog && record.caseSlug === 'vespera' ? esc(record.title) : projectHeading(record.title)}</${catalog ? 'h2' : 'h4'}><p>${esc(record.categoryLabel)}</p></div><span class="project-year">${esc(record.year)}</span></div></a>${record.video ? `<button class="preview-play action-fill" data-preview-play hidden aria-pressed="false" aria-label="${esc(t.v2.playPreview.replace('{title}',record.title))}" data-preview-title="${esc(record.title)}"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path class="play-icon" d="m9 5 10 7-10 7V5Z" stroke="currentColor" stroke-width="1.5"/><path class="pause-icon" d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="2"/></svg></button>` : ''}</article>`;
   const selected = () => homeGroups.map(group => {
     const destination = group.caseSlug ? 'work/' + group.caseSlug + '/' : group.route;
     return `<section class="work-group work-group--${group.layout}" id="selected-${group.id}" aria-labelledby="${group.id}-title">
-      <div class="work-group-header"><h3 id="${group.id}-title">${esc(group.title)}</h3><a class="text-link action-fill" href="${url(destination)}">${esc(group.caseSlug ? t.v2.openCase : t.v2.allInCategory)}</a></div>
+      <div class="work-group-header" data-reveal><h3 id="${group.id}-title">${esc(group.title)}</h3><a class="text-link action-fill" href="${url(destination)}">${esc(group.caseSlug ? t.v2.openCase : t.v2.allInCategory)}</a></div>
       <div class="work-grid work-grid--${group.layout}" style="${cardRowStyle(group.records)}">${group.records.map(record=>card(record)).join('')}</div>
     </section>`;
   }).join('');
@@ -103,10 +103,13 @@ function renderSite(lang) {
     </section>
     <section class="section wrap" id="work" aria-labelledby="work-title"><div class="selected-heading" data-reveal><h2 class="section-title" id="work-title">${esc(t.home.selectedTitle[0])} <span class="accent">${esc(t.home.selectedTitle[1])}.</span></h2></div>
       <nav class="work-jumps" aria-label="${esc(t.edition.jump)}">${homeGroups.map(group=>`<a href="#selected-${group.id}"><span class="jump-full">${esc(group.title)}</span><span class="jump-short">${esc(group.jumpTitle)}</span></a>`).join('')}</nav>
-      <div class="work-groups">${selected()}</div><div class="section-end"><a class="button action-fill" href="${url('work/')}">${esc(t.home.viewAll)}</a></div>
+      <div class="work-groups">${selected()}</div><div class="section-end" data-reveal><a class="button action-fill" href="${url('work/')}">${esc(t.home.viewAll)}</a></div>
     </section>
     <section class="about wrap section" id="about" aria-labelledby="about-title"><div class="about-visual"><h2 id="about-title" data-reveal>${esc(t.home.aboutTitle[0])}<br><span class="accent ${lang === 'ru' ? 'keep-line' : ''}">${t.home.aboutTitle[1].map(esc).join('<br>')}</span></h2>
-      <div class="practice-collage">${collage.map(item=>`<a class="collage-piece collage-piece--${item.position}" data-depth="${item.depth}" style="--poster-ratio:${item.width}/${item.height}" href="${workUrl(item.record)}" aria-label="${esc(item.record.title)}"><img src="${asset('assets/'+item.asset)}"${item.animation ? ` data-collage-animation="${asset('assets/'+item.animation)}"` : ''} alt="${esc(item.record.title)}" loading="lazy" decoding="async" width="${item.width}" height="${item.height}"></a>`).join('')}</div>
+      <figure class="practice-collage" data-reveal>
+        <img src="${asset('assets/'+collage.file)}" srcset="${asset('assets/'+collage.small)} 720w, ${asset('assets/'+collage.file)} 1280w" sizes="(max-width:760px) min(90vw, 480px), 46vw" width="${collage.width}" height="${collage.height}" alt="${esc(collage.alt)}" fetchpriority="low" decoding="async">
+        ${collage.links.map(({record,bounds})=>`<a class="collage-link" style="inset:${bounds.map(percent=>percent+'%').join(' ')}" href="${workUrl(record)}" aria-label="${esc(record.title)}"></a>`).join('')}
+      </figure>
     </div><div class="about-copy" data-reveal><p class="about-lead">${esc(t.home.aboutLead)}</p>${t.home.aboutBody.map(p => `<p>${esc(p)}</p>`).join('')}<div class="skills"><div><h3>${esc(t.home.skillsTitle)}</h3>${t.home.skills.map(p => `<p>${esc(p)}</p>`).join('')}</div><div><h3>${esc(t.home.toolsTitle)}</h3>${t.home.tools.map(p => `<p>${esc(p)}</p>`).join('')}</div></div><div class="experience">${t.home.experience.map(item => `<div><span>${esc(item.period)}</span><h3>${esc(item.title)}</h3><p>${esc(item.text)}</p></div>`).join('')}</div><a class="text-link action-fill" href="${resume}" download>${esc(t.home.resume)}</a></div></section>
   </main>` });
   const cardsByCase = new Map(projects.map(project => [project.slug, {
@@ -117,16 +120,16 @@ function renderSite(lang) {
     category,rows.map(items=>({items,style:cardRowStyle(items.map(slug=>cardsByCase.get(slug)),true)}))
   ]));
   const catalogRow = ({items,style}) => `<div class="catalog-row${items.length===3 ? ' catalog-row--three' : ''}" style="${style}">${items.map(slug=>card(cardsByCase.get(slug),true)).join('')}</div>`;
-  const index = () => layout({ title:t.catalog.title, description:t.catalog.description, route:'work/', body:`<main id="main" class="wrap section catalog"><div class="catalog-header"><h1>${esc(t.catalog.heading)}<span class="accent">.</span></h1><p>${esc(t.catalog.intro)}</p></div>
+  const index = () => layout({ title:t.catalog.title, description:t.catalog.description, route:'work/', body:`<main id="main" class="wrap section catalog"><div class="catalog-header" data-reveal><h1>${esc(t.catalog.heading)}<span class="accent">.</span></h1><p>${esc(t.catalog.intro)}</p></div>
     <div class="filters" role="group" aria-label="${esc(t.catalog.filters)}">${Object.keys(catalogRows).map(category => `<button class="action-fill" data-filter="${category}" aria-pressed="${category === 'All'}">${esc(category === 'All' ? t.catalog.all : t.catalog.directions[category])}</button>`).join('')}</div>
     <div class="catalog-count"><p data-count role="status" aria-live="polite">${projectCount(projects.length,lang)}</p>${previewToggle()}</div>
     <div class="catalog-grid">${catalogLayouts.All.map(catalogRow).join('')}</div>
     <script type="application/json" id="catalog-rows">${json(catalogLayouts)}</script></main>` });
-  const zoom = (image, eager = false) => `<figure class="case-art" style="--art-ratio:${image.width/image.height};--natural-width:${image.width}px"${image.anchor ? ` id="${esc(image.anchor)}"` : ''}>
+  const zoom = image => `<figure class="case-art" data-reveal style="--art-ratio:${image.width/image.height};--natural-width:${image.width}px"${image.anchor ? ` id="${esc(image.anchor)}"` : ''}>
     <button class="image-zoom" data-image="${asset('assets/' + image.file)}" data-alt="${esc(image.alt)}" data-caption="${esc(image.caption)}" aria-label="${esc(t.case.enlarge.replace('{alt}',image.alt))}">
-      ${img(image,{lazy:!eager})}<span class="zoom-label action-fill">${esc(t.case.viewImage)}</span>
+      ${img(image)}<span class="zoom-label action-fill">${esc(t.case.viewImage)}</span>
     </button>${image.caption ? `<figcaption>${esc(image.caption)}</figcaption>` : ''}</figure>`;
-  const film = record => record.video ? `<figure class="film"><video class="case-video" controls playsinline preload="none" poster="${asset('assets/' + record.video.poster)}" aria-label="${esc(record.title)}"><source src="${asset('assets/' + record.video.file)}" type="video/mp4">${esc(t.case.videoUnsupported)}</video><figcaption class="video-note">${esc(t.v2.play)} · <a href="${asset('assets/' + record.video.file)}" download>${esc(t.case.downloadFilm)}</a></figcaption></figure>` : '';
+  const film = record => record.video ? `<figure class="film" data-reveal><video class="case-video" controls playsinline preload="none" poster="${asset('assets/' + record.video.poster)}" aria-label="${esc(record.title)}"><source src="${asset('assets/' + record.video.file)}" type="video/mp4">${esc(t.case.videoUnsupported)}</video><figcaption class="video-note">${esc(t.v2.play)} · <a href="${asset('assets/' + record.video.file)}" download>${esc(t.case.downloadFilm)}</a></figcaption></figure>` : '';
   const links = record => record.links?.length ? `<div class="case-links">${record.links.map(link => `<a class="text-link action-fill" href="${esc(link.href)}" target="_blank" rel="noopener noreferrer">${esc(link.label)}</a>`).join('')}</div>` : '';
   const lightbox = () => `<dialog class="lightbox composition-lightbox" aria-label="${esc(t.case.dialog)}">
     <div class="lightbox-toolbar">
@@ -134,7 +137,7 @@ function renderSite(lang) {
       <span data-image-count role="status"></span>
       <button type="button" class="text-link action-fill" data-next>${esc(t.edition.next)}</button>
       <button type="button" class="button button--outline action-fill lightbox-cross" data-close aria-label="${esc(t.case.closeImage)}">
-        <svg viewBox="0 0 20 20" width="17" height="17" fill="none" aria-hidden="true" focusable="false"><path d="m5 5 10 10M15 5 5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <svg viewBox="0 0 20 20" width="18" height="18" fill="none" aria-hidden="true" focusable="false"><path d="m5 5 10 10M15 5 5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
       </button>
     </div>
     <div class="lightbox-stage"><img alt=""></div>
@@ -159,7 +162,7 @@ function renderSite(lang) {
       route:`work/${project.slug}/`,image:'assets/'+mediaCover,type:'article',body:`<main id="main" class="composition-case">
       <section class="case-top wrap">
         <a class="back-link text-link action-fill" href="${currentNavigation.listing}" data-case-back>${esc(currentNavigation.label)}</a>
-        <div class="case-title-row case-title-row--${project.slug}"><h1>${projectHeading(project.title)}</h1><p>${esc(project.summary)}</p></div>
+        <div class="case-title-row case-title-row--${project.slug}" data-reveal><h1>${projectHeading(project.title)}</h1><p>${esc(project.summary)}</p></div>
         ${project.award ? `<p class="case-award">${esc(project.award)}</p>` : ''}
         <dl class="case-meta${project.tools && project.format ? ' case-meta--with-tools' : ''}">${meta.filter(([,value])=>value).map(([label,value]) => `<div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join('')}</dl>
       </section>

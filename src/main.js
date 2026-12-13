@@ -1,8 +1,5 @@
 const root = document.documentElement;
 const copy = JSON.parse(document.querySelector('#client-i18n')?.textContent || '{}');
-root.classList.add('motion-ready');
-
-
 
 const menu = document.querySelector('[data-menu]');
 const nav = document.querySelector('#navigation');
@@ -17,12 +14,34 @@ document.addEventListener('keydown',event => {
   if (event.key === 'Escape' && menu?.getAttribute('aria-expanded') === 'true') { closeMenu(); menu.focus(); }
 });
 
-const reveal = 'IntersectionObserver' in window ? new IntersectionObserver(entries => {
-  for (const entry of entries) if (entry.isIntersecting) {
-    entry.target.classList.add('is-visible'); reveal.unobserve(entry.target);
+if ('IntersectionObserver' in window) {
+  function show(element) {
+    if (!element.classList.contains('is-visible')) element.classList.add('is-visible','is-entering');
   }
-},{threshold:.1,rootMargin:'0px 0px -35px 0px'}) : null;
-document.querySelectorAll('[data-reveal]').forEach(element => reveal ? reveal.observe(element) : element.classList.add('is-visible'));
+  const reveal = new IntersectionObserver(entries => {
+    for (const {target, isIntersecting} of entries) {
+      if (!isIntersecting) continue;
+      reveal.unobserve(target);
+      if (target.matches('.practice-collage')) {
+        target.querySelector('img').decode().catch(() => {}).then(() => show(target));
+      } else {
+        show(target);
+      }
+    }
+  }, {rootMargin:'0px 0px -24px 0px'});
+  document.querySelectorAll('[data-reveal]').forEach(element => reveal.observe(element));
+  document.addEventListener('focusin',event => {
+    const target = event.target.closest('[data-reveal]');
+    if (!target) return;
+    reveal.unobserve(target);
+    target.classList.add('is-visible');
+    target.classList.remove('is-entering');
+  });
+  document.addEventListener('animationend',event => {
+    if (event.animationName === 'scroll-entrance') event.target.classList.remove('is-entering');
+  });
+  root.classList.add('motion-ready');
+}
 
 const previews = [...document.querySelectorAll('video[data-preview]')];
 const previewLimit = document.querySelector('.home-main') ? 2 : 1;

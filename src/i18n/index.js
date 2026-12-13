@@ -47,10 +47,13 @@ export function getContent(lang) {
       };
     })
   }));
-  const collage = home.collage.map(item => {
-    const record = records.find(record => record.anchor === item.anchor);
-    return { ...item, record, image: record.images[item.image] };
-  });
+  const collage = {
+    ...home.collage,
+    alt: t.home.collageLabel,
+    links: home.collage.links.map(item => ({
+      ...item, record: records.find(record => record.anchor === item.anchor)
+    }))
+  };
   const hidden = [...cases.keys()].filter(slug => !publicCaseOrder.includes(slug));
   return { t, profile:{ ...profile,name:t.name }, projects, hidden, homeGroups, collage };
 }

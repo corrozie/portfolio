@@ -30,6 +30,7 @@ export default {
     "contact": "Let’s talk"
   },
   "home": {
+    "collageLabel": "Collage of projects",
     "title": "Anastasia Daricheva — Digital & Graphic Designer",
     "description": "Interfaces, visual identity, print and motion by Anastasia Daricheva, a digital and graphic designer.",
     "discipline": "Digital & Graphic Designer",

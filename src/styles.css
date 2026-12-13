@@ -101,21 +101,21 @@ html[lang=ru] .work-group-header h3{letter-spacing:0;line-height:1.2;font-size:c
 .portrait-plaque .asterisk{width:28px;height:28px}
 
 /* Four real fragments overlap as a single composition, rather than a second card grid. */
-.practice-collage{position:relative;isolation:isolate;height:470px;margin-top:42px}
-.collage-piece{position:absolute;display:block;transition:transform .5s var(--ease);outline-offset:8px}
-.collage-piece img{width:100%;height:100%;object-fit:cover}
-.collage-piece--paper{left:0;top:7%;width:67%;height:65%;transform:rotate(-5deg);z-index:1}
-.collage-piece--poster{right:1%;top:0;width:46%;height:87%;transform:rotate(8deg);z-index:2}
-.collage-piece--flower{left:-1%;bottom:0;width:42%;height:59%;z-index:3;clip-path:inset(5% 10% 2% 12%)}
-.collage-piece--identity{right:1%;bottom:0;width:66%;height:26%;z-index:4;transform:rotate(-4deg);border:1px solid var(--line);background:var(--surface)}
-.collage-piece--identity img{object-fit:contain}
-.collage-piece:focus-visible{z-index:5}
+
+
+
+
+
+
+
+
+
 
 
 /* The system preference is the default. Explicit user choice remains available in either mode. */
 html[data-motion=full] [data-enter]{animation:hero-enter 1.15s var(--ease) both;animation-delay:var(--delay,0s)}
-html[data-motion=full].motion-ready [data-reveal]{opacity:.3;transform:translateY(32px);transition:opacity .85s var(--ease),transform .85s var(--ease)}
-html[data-motion=full].motion-ready [data-reveal].is-visible{opacity:1;transform:none}
+
+
 html[data-motion=full] .portrait-track-spin{animation:portrait-orbit 20s linear infinite;animation-play-state:paused}
 html[data-motion=full] .hero.is-in-view .portrait-track-spin{animation-play-state:running}
 html[data-motion=full] .portrait-field{animation:portrait-light 7s ease-in-out infinite alternate;animation-play-state:paused}
@@ -128,10 +128,10 @@ html[data-motion=reduced] .preview-toggle{display:none}
 @keyframes hero-enter{from{opacity:0;transform:translateY(28px);filter:blur(3px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}
 @keyframes portrait-orbit{to{transform:rotate(360deg)}}
 @keyframes portrait-light{from{opacity:.68;transform:rotate(-12deg) scale(.96)}to{opacity:1;transform:rotate(-7deg) scale(1.03)}}
-@media(max-width:1100px){.work-group-header{grid-template-columns:1fr 1fr;gap:18px 26px}.work-group-header .text-link{grid-column:2}.work-group-header>div{grid-row:span 2}.work-grid{gap:26px 20px}.work-grid .project-info :is(h2,h4){font-size:14px}.portrait-plaque{gap:14px;padding:14px 18px}.portrait-plaque>span:nth-child(2){font-size:8px}.practice-collage{height:370px}}
-@media(max-width:760px){.work-group+.work-group{margin-top:54px}.work-group-header{grid-template-columns:1fr;gap:14px}.work-group-header>div{grid-row:auto}.work-group-header .text-link{grid-column:auto;justify-self:start}.work-group-header h3{font-size:38px}html[lang=ru] .work-group-header h3{font-size:34px}.work-group-header>p{font-size:13px}.work-grid .project-info{min-height:64px}.work-grid .project-info :is(h2,h4){font-size:15px}.work-grid--three{gap:26px 18px}.work-grid--posters{gap:28px 16px}.work-grid--posters .project-info h4{font-size:13px}.catalog-grid .project-info h2{font-size:12px}.portrait-photo{inset:-1% -5% -1%}.portrait{width:106%;height:117%;left:-3%}.portrait-field{inset:0 6% 3% 6%}.portrait-word{font-size:176px;top:14%;left:0}.portrait-track{inset:-8% -2% auto;width:104%}.portrait-plaque{bottom:22px;left:2%;right:2%;padding:12px 16px;gap:14px}.portrait-plaque>span:first-child{font-size:38px}.portrait-plaque>span:nth-child(2){font-size:8px}.portrait-plaque .asterisk{width:22px;height:22px}.portrait-stage{height:390px;margin-top:22px}.practice-collage{height:370px;margin-top:34px}.preview-play{top:10px;right:10px}.catalog-grid .preview-play{width:36px;height:36px;top:8px;right:8px}}
-@media(max-width:560px){.work-grid--three,.work-grid--two{grid-template-columns:1fr}.work-grid--three .project-media{aspect-ratio:1.3}#selected-interfaces .project-media{aspect-ratio:var(--ratio)}#selected-touchdesigner .project-media,.work-grid--two .project-media{aspect-ratio:16/10}.work-grid--posters .project-info{min-height:85px}.practice-collage{height:330px}.work-grid .project-year{display:none}}
-@media(max-width:360px){.portrait-stage{height:350px}.portrait-word{font-size:150px}.portrait-plaque>span:first-child{font-size:32px}.portrait-plaque{gap:10px;padding-inline:12px}.practice-collage{height:285px}.work-group-header h3{font-size:34px}html[lang=ru] .work-group-header h3{font-size:30px}}
+@media(max-width:1100px){.work-group-header{grid-template-columns:1fr 1fr;gap:18px 26px}.work-group-header .text-link{grid-column:2}.work-group-header>div{grid-row:span 2}.work-grid{gap:26px 20px}.work-grid .project-info :is(h2,h4){font-size:14px}.portrait-plaque{gap:14px;padding:14px 18px}.portrait-plaque>span:nth-child(2){font-size:8px}}
+@media(max-width:760px){.work-group+.work-group{margin-top:54px}.work-group-header{grid-template-columns:1fr;gap:14px}.work-group-header>div{grid-row:auto}.work-group-header .text-link{grid-column:auto;justify-self:start}.work-group-header h3{font-size:38px}html[lang=ru] .work-group-header h3{font-size:34px}.work-group-header>p{font-size:13px}.work-grid .project-info{min-height:64px}.work-grid .project-info :is(h2,h4){font-size:15px}.work-grid--three{gap:26px 18px}.work-grid--posters{gap:28px 16px}.work-grid--posters .project-info h4{font-size:13px}.catalog-grid .project-info h2{font-size:12px}.portrait-photo{inset:-1% -5% -1%}.portrait{width:106%;height:117%;left:-3%}.portrait-field{inset:0 6% 3% 6%}.portrait-word{font-size:176px;top:14%;left:0}.portrait-track{inset:-8% -2% auto;width:104%}.portrait-plaque{bottom:22px;left:2%;right:2%;padding:12px 16px;gap:14px}.portrait-plaque>span:first-child{font-size:38px}.portrait-plaque>span:nth-child(2){font-size:8px}.portrait-plaque .asterisk{width:22px;height:22px}.portrait-stage{height:390px;margin-top:22px}.preview-play{top:10px;right:10px}.catalog-grid .preview-play{width:36px;height:36px;top:8px;right:8px}}
+@media(max-width:560px){.work-grid--three,.work-grid--two{grid-template-columns:1fr}.work-grid--three .project-media{aspect-ratio:1.3}#selected-interfaces .project-media{aspect-ratio:var(--ratio)}#selected-touchdesigner .project-media,.work-grid--two .project-media{aspect-ratio:16/10}.work-grid--posters .project-info{min-height:85px}.work-grid .project-year{display:none}}
+@media(max-width:360px){.portrait-stage{height:350px}.portrait-word{font-size:150px}.portrait-plaque>span:first-child{font-size:32px}.portrait-plaque{gap:10px;padding-inline:12px}.work-group-header h3{font-size:34px}html[lang=ru] .work-group-header h3{font-size:30px}}
 
 .project-info :is(h2,h4){margin:0}.work-grid--posters .project-card:nth-child(n+3) .project-media{width:100%;max-height:none}
 .hero-discipline{font-size:13px;line-height:1.7;margin-top:22px}.hero-intro{margin-top:12px}
@@ -163,21 +163,21 @@ html[data-motion=full][data-intro=play] .portrait-word{animation:word-open .9s v
 .project-card:hover .project-info :is(h2,h4){color:var(--accent)}
 .project-info :is(h2,h4){transition:color .25s}
 
-.collage-piece{transform:translate3d(var(--collage-x,0px),var(--collage-y,0px),0) rotate(var(--angle,0deg));transition:none}
-.collage-piece--paper{--angle:-5deg;left:1%;top:7%;width:68%;height:65%}
-.collage-piece--poster{--angle:8deg;right:0;top:0;width:46%;height:84%}
-.collage-piece--flower{left:-1%;bottom:0;width:40%;height:56%}
-.collage-piece--merch{--angle:-7deg;right:1%;bottom:-1%;width:47%;height:55%;z-index:4}
-.collage-piece--merch img{object-fit:cover;object-position:50% 48%;border-radius:4px}
+
+
+
+
+
+
 a.button{position:relative;isolation:isolate}
 a.button .arrow{transform:translate(var(--button-x,0px),var(--button-y,0px));transition:transform .25s var(--ease)}
 
 html[data-motion=reduced] .portrait-photo,html[data-motion=reduced] .portrait-word,html[data-motion=reduced] .portrait-field,html[data-motion=reduced] .portrait-track{transform:none}
-html[data-motion=reduced] .collage-piece{transform:rotate(var(--angle,0deg))}
+
 html[data-motion=reduced] .project-card:hover .project-media :is(img,video){transform:none}
 
 @media(min-width:761px) and (max-width:1100px){.portrait-word{font-size:9.8vw;left:-3%}.portrait-stage{margin-top:48px}}
-@media(max-width:760px){.hero{overflow:visible}.portrait-stage{aspect-ratio:1;height:auto;min-height:0;margin:20px 0 0}.portrait-word{font-size:clamp(73px,23vw,148px);left:-2%;top:0}.portrait-field{inset:24% 12% 0}.portrait-photo{inset:0}.portrait{width:110%;height:110%;left:-5%;bottom:-5%}.portrait-track{inset:2%;width:96%;height:96%}.collage-piece--merch{width:49%;height:53%;right:0}.hero-copy{padding-bottom:0}}
+@media(max-width:760px){.hero{overflow:visible}.portrait-stage{aspect-ratio:1;height:auto;min-height:0;margin:20px 0 0}.portrait-word{font-size:clamp(73px,23vw,148px);left:-2%;top:0}.portrait-field{inset:24% 12% 0}.portrait-photo{inset:0}.portrait{width:110%;height:110%;left:-5%;bottom:-5%}.portrait-track{inset:2%;width:96%;height:96%}.hero-copy{padding-bottom:0}}
 
 /* One SVG circle and one transform register the red disc and the coat boundary. */
 .portrait-field,.portrait-photo{inset:0;transform:translate3d(var(--photo-x,0px),var(--photo-y,0px),0)}
@@ -222,16 +222,16 @@ html[data-motion=full] .hero.is-in-view .portrait-illumination{animation-play-st
 .project-card .preview-play::after{content:'';position:absolute;inset:var(--action-inset);z-index:-2;border-radius:inherit;background:#101010bd;box-shadow:inset 0 0 0 1px #ffffff24;pointer-events:none}
 
 /* Five closed contours form one loop beside the objects, clear of the About copy. */
-.practice-collage{width:100%;height:620px;margin:26px 0 0;overflow:visible}
 
-.collage-piece{border:0;background:none;clip-path:none;filter:drop-shadow(0 13px 12px #0006);transform:translate3d(var(--collage-x,0px),var(--collage-y,0px),0) rotate(var(--angle,0deg))}
-.collage-piece img,.collage-piece--merch img{width:100%;height:100%;object-fit:contain;object-position:center;border-radius:0}
-.collage-piece--poster,.collage-piece--poster-back{height:auto;aspect-ratio:var(--poster-ratio);padding:0;background:transparent;border:0;border-radius:10px;box-shadow:none;overflow:hidden}
-.collage-piece--poster-back{--angle:-6deg;--poster-ratio:736/1040;left:35%;top:5%;width:39%;z-index:1}
-.collage-piece--poster{--angle:4deg;--poster-ratio:2000/2829;left:2%;top:24%;right:auto;width:46%;z-index:2}
-.collage-piece--paper{--angle:1deg;left:0;top:64%;width:58%;height:36%;z-index:4}
-.collage-piece--merch{--angle:6deg;right:3%;top:21%;bottom:auto;width:44%;height:71%;z-index:3}
-.collage-piece--flower{--angle:-9deg;left:66%;bottom:-1%;width:34%;height:36%;z-index:5;clip-path:none;filter:drop-shadow(0 10px 8px #0006)}
+
+
+
+
+
+
+
+
+
 
 
 /* Contacts share one compact two-column composition. */
@@ -245,15 +245,15 @@ html[data-motion=full] .hero.is-in-view .portrait-illumination{animation-play-st
 .contact-links{display:grid;grid-template-columns:1fr;align-self:center;gap:12px;margin:0;max-width:none}
 .contact-link{justify-content:flex-start;gap:0;font-size:clamp(19px,2.1vw,30px);min-height:64px;overflow-wrap:anywhere}
 .contact .footer{width:100%;margin-top:48px}
-@media(max-width:1100px){.practice-collage{height:530px}.contact-content{gap:5%;grid-template-columns:1.1fr 1fr}.contact-upper{padding-right:0}.contact h2{font-size:56px}.contact-upper p{font-size:13px;max-width:44ch}.contact-link{font-size:20px}}
+@media(max-width:1100px){.contact-content{gap:5%;grid-template-columns:1.1fr 1fr}.contact-upper{padding-right:0}.contact h2{font-size:56px}.contact-upper p{font-size:13px;max-width:44ch}.contact-link{font-size:20px}}
 @media(max-width:760px){
  .selected-heading{padding-bottom:22px;margin-bottom:32px}.selected-heading .section-title{font-size:clamp(29px,8.5vw,58px)}html[lang=ru] .selected-heading .section-title{font-size:clamp(27px,7.9vw,54px)}
  .project-card .preview-play{width:44px;height:44px;top:12px;right:12px}.focus-corners{inset:7px}.focus-corners i{width:15px;height:15px}
- .practice-collage{height:475px;max-width:480px;margin:20px auto 0}
- .collage-piece--poster-back{left:34%;top:4%;width:40%}.collage-piece--poster{left:2%;top:27%;height:auto;width:47%}.collage-piece--paper{width:60%;left:0;top:67%;height:31%}.collage-piece--merch{right:3%;top:24%;width:44%;height:67%}.collage-piece--flower{left:66%;bottom:-1%;width:34%;height:34%}
+
+
  .contact{padding-top:58px}.contact-content{display:block}.contact-upper{padding-right:0}.contact h2{font-size:clamp(40px,10.8vw,60px)}.contact-upper p{margin-top:18px;font-size:13px;max-width:44ch;margin-right:0}.contact-links{margin-top:26px;gap:4px}.contact-link{font-size:clamp(18px,5vw,24px);min-height:56px}.contact .footer{margin-top:34px}.next-project{gap:18px}
 }
-@media(prefers-reduced-motion:reduce){.collage-piece{transform:rotate(var(--angle,0deg))}.project-card .media-surface{transform:none!important;transition:none}.project-card .focus-corners i{transform:none!important;transition:opacity .15s}.motion-ready [data-reveal]{transform:none!important;opacity:1!important;transition:opacity .15s!important}}
+@media(prefers-reduced-motion:reduce){.project-card .media-surface{transform:none!important;transition:none}.project-card .focus-corners i{transform:none!important;transition:opacity .15s}}
 
 /* Edge-to-edge artwork and restrained hover feedback. */
 .media-aperture::after{content:'';position:absolute;inset:0;z-index:1;pointer-events:none;border-radius:inherit;background:#000;opacity:0;transition:opacity .5s var(--ease)}
@@ -265,7 +265,7 @@ html[data-motion=full] .hero.is-in-view .portrait-illumination{animation-play-st
 .poster-row--portrait{max-width:var(--row-max-width);justify-self:center}
 .work-grid--posters .poster-row .project-media{width:100%;aspect-ratio:var(--ratio);max-height:none}
 .work-grid--posters .project-info{min-height:64px}
-.collage-piece--poster img,.collage-piece--poster-back img{border-radius:inherit}
+
 .case-cover,.image-zoom{width:min(100%,var(--art-width,100%));max-width:100%;margin-inline:auto;padding:0;border:0;border-radius:14px;background:transparent;box-shadow:none;overflow:hidden}
 .case-cover img,.image-zoom img{width:100%;height:auto;max-height:none;object-fit:contain;border-radius:inherit}
 dialog{padding:0;border:0;background:transparent;box-shadow:none}
@@ -335,13 +335,13 @@ html[lang=ru] .hero h1{font-size:clamp(70px,7.4vw,122px)}
 .case-identity{margin-top:64px;padding-top:36px;border-top:1px solid var(--line)}
 .case-identity h3{margin-bottom:20px}
 
-.collage-piece--poster,.collage-piece--poster-back{border:3px solid #3a3733;background:#252321}
-@media(max-width:760px){.collage-piece--poster,.collage-piece--poster-back{border-width:2px}.image-zoom .zoom-label{inset:auto 8px 8px auto;min-height:34px;padding:6px 9px}}
+
+@media(max-width:760px){.image-zoom .zoom-label{inset:auto 8px 8px auto;min-height:34px;padding:6px 9px}}
 
 /* One rule introduces each work chapter; the section title does not duplicate it. */
 .selected-heading{border-bottom:0;padding-bottom:0}
 
-.collage-piece--poster{z-index:3}
+
 
 
 /* Three readable portrait posters above their single landscape counterpart. */
@@ -353,15 +353,14 @@ html[lang=ru] .hero h1{font-size:clamp(70px,7.4vw,122px)}
 @media(max-width:380px){html[lang=ru] .contact h2{font-size:44px}.case-title-row--vespera h1{font-size:40px}}
 
 /* Hang from the rear poster edge: the handle tip is the fixed rotation point. */
-.collage-piece--merch{--angle:6deg;left:52.5%;right:auto;top:23%;bottom:auto;width:40%;height:auto;aspect-ratio:674/1250;transform-origin:52% 0%;z-index:4}
-@media(max-width:760px){.collage-piece--merch{left:52.5%;top:28%;width:44%;height:auto}}
+
 
 /* Separate the context from its supporting brief; omit empty columns in the template. */
 .brief-grid{margin-block-start:48px;gap:32px}
 .brief-grid--single{grid-template-columns:1fr}
 .portrait{bottom:calc(-5% - 1px)}
-.collage-piece--flower{left:59%;bottom:-10%;width:42%;height:44%}
-@media(max-width:760px){.brief-grid{margin-block-start:36px;gap:28px}.collage-piece--flower{left:61%;bottom:-1%;width:42%;height:42%}}
+
+@media(max-width:760px){.brief-grid{margin-block-start:36px;gap:28px}}
 
 /* Keep whole words in titles, including long names in both languages. */
 .project-title-subtitle{display:block}
@@ -376,6 +375,3 @@ html[lang=ru] .case-title-row h1{font-size:clamp(var(--case-title-min,42px),calc
 .case-title-row--touchdesigner-lab{--case-title-min:40px}
 .next-project h2{overflow-wrap:normal;word-break:normal;hyphens:none;text-wrap:balance}
 @media(max-width:1100px){.case-title-row{display:block}.case-title-row>p{margin-top:24px;max-width:60ch}}
-
-/* Preserve the collage geometry; the notebook sits above the tote. */
-.collage-piece--paper,.collage-piece--paper:focus-visible{z-index:6}

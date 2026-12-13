@@ -221,52 +221,57 @@
       "caseSlug": "touchdesigner-lab"
     }
   ],
-  "collage": [
-    {
-      "anchor": "glorious-evolution",
-      "image": 1,
-      "position": "poster-back",
-      "asset": "v2/glorious-evolution-02.webp",
-      "width": 736,
-      "height": 1040,
-      "depth": 10
-    },
-    {
-      "anchor": "departing-the-body",
-      "image": 0,
-      "position": "poster",
-      "asset": "v2/departing-the-body-01.webp",
-      "width": 2000,
-      "height": 2829,
-      "depth": 18
-    },
-    {
-      "anchor": "saint-petersburg-notebooks",
-      "image": 2,
-      "position": "paper",
-      "asset": "collage/petersburg-notebook.webp",
-      "width": 1100,
-      "height": 883,
-      "depth": 52
-    },
-    {
-      "anchor": "echowave-merch",
-      "image": 0,
-      "position": "merch",
-      "asset": "collage/echowave-tote-v15.webp",
-      "width": 674,
-      "height": 1250,
-      "depth": 10
-    },
-    {
-      "anchor": "audio-reactive-flowers",
-      "image": 0,
-      "position": "flower",
-      "asset": "collage/audio-reactive-flowers.webp",
-      "animation": "collage/audio-reactive-flowers-loop.webp",
-      "width": 474,
-      "height": 359,
-      "depth": 10
-    }
-  ]
+  "collage": {
+    "file": "collage/project-collage.webp",
+    "small": "collage/project-collage-small.webp",
+    "width": 1280,
+    "height": 1314,
+    "links": [
+      {
+        "anchor": "glorious-evolution",
+        "bounds": [
+          5,
+          27,
+          51,
+          35
+        ]
+      },
+      {
+        "anchor": "departing-the-body",
+        "bounds": [
+          24,
+          53,
+          19,
+          4
+        ]
+      },
+      {
+        "anchor": "echowave-merch",
+        "bounds": [
+          54,
+          10,
+          9,
+          51
+        ]
+      },
+      {
+        "anchor": "saint-petersburg-notebooks",
+        "bounds": [
+          66,
+          48,
+          8,
+          9
+        ]
+      },
+      {
+        "anchor": "audio-reactive-flowers",
+        "bounds": [
+          71,
+          4,
+          4,
+          74
+        ]
+      }
+    ]
+  }
 }
