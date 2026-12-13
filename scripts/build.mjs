@@ -87,7 +87,7 @@ function renderSite(lang) {
   const selected = () => homeGroups.map(group => {
     const destination = group.caseSlug ? 'work/' + group.caseSlug + '/' : group.route;
     return `<section class="work-group work-group--${group.layout}" id="selected-${group.id}" aria-labelledby="${group.id}-title">
-      <div class="work-group-header" data-reveal><h3 id="${group.id}-title">${esc(group.title)}</h3><a class="text-link action-fill" href="${url(destination)}">${esc(group.caseSlug ? t.v2.openCase : t.v2.allInCategory)}</a></div>
+      <div class="work-group-header"><h3 data-reveal id="${group.id}-title">${esc(group.title)}</h3><a class="text-link action-fill" href="${url(destination)}">${esc(group.caseSlug ? t.v2.openCase : t.v2.allInCategory)}</a></div>
       <div class="work-grid work-grid--${group.layout}" style="${cardRowStyle(group.records)}">${group.records.map(record=>card(record)).join('')}</div>
     </section>`;
   }).join('');
@@ -101,7 +101,7 @@ function renderSite(lang) {
       </div>
       <div class="portrait-stage" aria-label="${esc(t.home.portraitAlt)}"><svg class="portrait-defs" width="0" height="0" aria-hidden="true"><defs><circle id="portrait-circle" cx=".5" cy=".62" r=".38"/><clipPath id="portrait-disc-clip" clipPathUnits="objectBoundingBox"><circle cx=".5" cy=".62" r=".378"/></clipPath><clipPath id="portrait-shape" clipPathUnits="objectBoundingBox"><use href="#portrait-circle"/><rect x=".16" y="0" width=".68" height=".5"/></clipPath></defs></svg><div class="portrait-field" aria-hidden="true"><div class="portrait-illumination"></div></div><span class="portrait-word" aria-hidden="true">CORROZIE</span><svg class="portrait-track" viewBox="0 0 600 600" fill="none" aria-hidden="true"><circle class="portrait-orbit-line" pathLength="1" cx="300" cy="300" r="278" stroke="#b54138"/><g class="portrait-track-spin"><circle cx="300" cy="300" r="278" stroke="#ff5147" stroke-width="2" stroke-dasharray="180 1567"/><circle cx="300" cy="22" r="6" fill="#ff5147"/></g></svg><div class="portrait-photo"><img class="portrait" src="${asset('assets/v2/portrait.webp')}" width="1100" height="1259" alt="${esc(t.home.portraitAlt)}" fetchpriority="high"></div></div>
     </section>
-    <section class="section wrap" id="work" aria-labelledby="work-title"><div class="selected-heading" data-reveal><h2 class="section-title" id="work-title">${esc(t.home.selectedTitle[0])} <span class="accent">${esc(t.home.selectedTitle[1])}.</span></h2></div>
+    <section class="section wrap" id="work" aria-labelledby="work-title"><div class="selected-heading"><h2 class="section-title" data-reveal id="work-title">${esc(t.home.selectedTitle[0])} <span class="accent">${esc(t.home.selectedTitle[1])}.</span></h2></div>
       <nav class="work-jumps" aria-label="${esc(t.edition.jump)}">${homeGroups.map(group=>`<a href="#selected-${group.id}"><span class="jump-full">${esc(group.title)}</span><span class="jump-short">${esc(group.jumpTitle)}</span></a>`).join('')}</nav>
       <div class="work-groups">${selected()}</div><div class="section-end" data-reveal><a class="button action-fill" href="${url('work/')}">${esc(t.home.viewAll)}</a></div>
     </section>

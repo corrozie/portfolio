@@ -256,6 +256,12 @@ html[data-motion=full].motion-ready [data-reveal]:not(.is-visible):not(:focus-wi
 html[data-motion=full].motion-ready [data-reveal].is-entering {
   animation: scroll-entrance 660ms var(--ease) both;
 }
+html[data-route=""][data-motion=full].motion-ready [data-reveal].is-entering {
+  --reveal-distance: 24px;
+  animation-duration: 800ms;
+  animation-delay: var(--reveal-delay, 0ms);
+  animation-timing-function: cubic-bezier(.32,0,.35,1);
+}
 html[data-motion=full].motion-ready [data-reveal]:focus-within { opacity:1; animation:none; }
 @keyframes scroll-entrance {
   from { opacity:0; translate:0 var(--reveal-distance,14px); }
@@ -265,4 +271,8 @@ html[data-motion=full][data-intro=play] .portrait-stage { animation:stage-entran
 @keyframes stage-entrance { from { opacity:0; } to { opacity:1; } }
 @media (prefers-reduced-motion:reduce) {
   html[data-motion=full].motion-ready [data-reveal].is-entering { --reveal-distance:0px; animation-duration:400ms; }
+  html[data-route=""][data-motion=full].motion-ready [data-reveal]:is(:not(.is-visible),.is-entering) {
+    opacity: 1;
+    animation: none;
+  }
 }

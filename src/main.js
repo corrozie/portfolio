@@ -14,34 +14,107 @@ document.addEventListener('keydown',event => {
   if (event.key === 'Escape' && menu?.getAttribute('aria-expanded') === 'true') { closeMenu(); menu.focus(); }
 });
 
-if ('IntersectionObserver' in window) {
-  function show(element) {
-    if (!element.classList.contains('is-visible')) element.classList.add('is-visible','is-entering');
-  }
-  const reveal = new IntersectionObserver(entries => {
-    for (const {target, isIntersecting} of entries) {
-      if (!isIntersecting) continue;
-      reveal.unobserve(target);
-      if (target.matches('.practice-collage')) {
-        target.querySelector('img').decode().catch(() => {}).then(() => show(target));
-      } else {
-        show(target);
+function setupScrollReveal() {
+  const home = root.dataset.route === '';
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  if (!('IntersectionObserver' in window) || (home && reduced.matches)) return;
+
+  const pending = new Set(document.querySelectorAll('[data-reveal]'));
+  const mobile = matchMedia('(max-width:760px)');
+  let observer;
+  let inset;
+
+  function show(element, animate) {
+    if (!pending.delete(element)) return;
+    observer?.unobserve(element);
+    if (animate && home && !mobile.matches && element.matches('.project-card')) {
+      let delay = 0;
+      for (let card = element.previousElementSibling; card?.offsetTop === element.offsetTop; card = card.previousElementSibling) {
+        delay += 85;
       }
+      element.style.setProperty('--reveal-delay', `${delay}ms`);
     }
-  }, {rootMargin:'0px 0px -24px 0px'});
-  document.querySelectorAll('[data-reveal]').forEach(element => reveal.observe(element));
+    element.classList.add('is-visible');
+    if (animate) element.classList.add('is-entering');
+  }
+
+  function observe() {
+    // Pixel margins keep the entrance line tied to height, including on phones.
+    const nextInset = home ? Math.round(innerHeight * .18) : 24;
+    if (inset === nextInset) return;
+    inset = nextInset;
+    observer?.disconnect();
+    observer = new IntersectionObserver((entries, source) => {
+      if (source !== observer) return;
+      for (const {target, isIntersecting} of entries) {
+        if (!isIntersecting || !pending.has(target)) continue;
+        source.unobserve(target);
+        const image = target.matches('.practice-collage') && target.querySelector('img');
+        if (image?.decode) {
+          image.decode().catch(() => {}).then(() => show(target, true));
+        } else {
+          show(target, true);
+        }
+      }
+    }, {rootMargin:`0px 0px -${inset}px 0px`});
+    for (const element of pending) observer.observe(element);
+  }
+
+  function showViewport(top) {
+    for (const element of document.querySelectorAll('[data-reveal]:where(:not(.is-visible),.is-entering)')) {
+      const box = element.getBoundingClientRect();
+      if (box.bottom <= top || box.top >= top + innerHeight) continue;
+      show(element, false);
+      element.classList.remove('is-entering');
+    }
+  }
+
+  function showAnchor() {
+    // The browser may not set :target until fonts load and the fragment scroll runs.
+    let id = location.hash.slice(1);
+    if (!id) return;
+    try { id = decodeURIComponent(id); } catch {}
+    const target = document.getElementById(id);
+    if (target) {
+      const margin = parseFloat(getComputedStyle(target).scrollMarginTop) || 0;
+      showViewport(target.getBoundingClientRect().top - margin);
+    }
+  }
+
+  function disable() {
+    observer?.disconnect();
+    pending.clear();
+    root.classList.remove('motion-ready');
+  }
+
+  if (home) {
+    addEventListener('error',disable);
+    addEventListener('unhandledrejection',disable);
+    addEventListener('hashchange',showAnchor);
+    addEventListener('pageshow',showAnchor);
+    addEventListener('resize',() => {
+      if (pending.size) observe();
+    },{passive:true});
+    reduced.addEventListener('change',event => {
+      if (event.matches) disable();
+    });
+    showViewport(0);
+    showAnchor();
+  }
+
   document.addEventListener('focusin',event => {
     const target = event.target.closest('[data-reveal]');
     if (!target) return;
-    reveal.unobserve(target);
-    target.classList.add('is-visible');
+    show(target, false);
     target.classList.remove('is-entering');
   });
   document.addEventListener('animationend',event => {
     if (event.animationName === 'scroll-entrance') event.target.classList.remove('is-entering');
   });
+  observe();
   root.classList.add('motion-ready');
 }
+setupScrollReveal();
 
 const previews = [...document.querySelectorAll('video[data-preview]')];
 const previewLimit = document.querySelector('.home-main') ? 2 : 1;
