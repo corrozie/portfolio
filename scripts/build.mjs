@@ -102,7 +102,7 @@ function renderSite(lang) {
       <div class="portrait-stage" aria-label="${esc(t.home.portraitAlt)}"><svg class="portrait-defs" width="0" height="0" aria-hidden="true"><defs><circle id="portrait-circle" cx=".5" cy=".62" r=".38"/><clipPath id="portrait-disc-clip" clipPathUnits="objectBoundingBox"><circle cx=".5" cy=".62" r=".378"/></clipPath><clipPath id="portrait-shape" clipPathUnits="objectBoundingBox"><use href="#portrait-circle"/><rect x=".16" y="0" width=".68" height=".5"/></clipPath></defs></svg><div class="portrait-field" aria-hidden="true"><div class="portrait-illumination"></div></div><span class="portrait-word" aria-hidden="true">CORROZIE</span><svg class="portrait-track" viewBox="0 0 600 600" fill="none" aria-hidden="true"><circle class="portrait-orbit-line" pathLength="1" cx="300" cy="300" r="278" stroke="#b54138"/><g class="portrait-track-spin"><circle cx="300" cy="300" r="278" stroke="#ff5147" stroke-width="2" stroke-dasharray="180 1567"/><circle cx="300" cy="22" r="6" fill="#ff5147"/></g></svg><div class="portrait-photo"><img class="portrait" src="${asset('assets/v2/portrait.webp')}" width="1100" height="1259" alt="${esc(t.home.portraitAlt)}" fetchpriority="high"></div></div>
     </section>
     <section class="section wrap" id="work" aria-labelledby="work-title"><div class="selected-heading" data-reveal><h2 class="section-title" id="work-title">${esc(t.home.selectedTitle[0])} <span class="accent">${esc(t.home.selectedTitle[1])}.</span></h2></div>
-      <nav class="work-jumps" aria-label="${esc(t.edition.jump)}">${homeGroups.map(group=>`<a href="#selected-${group.id}">${esc(group.title)}</a>`).join('')}</nav>
+      <nav class="work-jumps" aria-label="${esc(t.edition.jump)}">${homeGroups.map(group=>`<a href="#selected-${group.id}"><span class="jump-full">${esc(group.title)}</span><span class="jump-short">${esc(group.jumpTitle)}</span></a>`).join('')}</nav>
       <div class="work-groups">${selected()}</div><div class="section-end"><a class="button action-fill" href="${url('work/')}">${esc(t.home.viewAll)}</a></div>
     </section>
     <section class="about wrap section" id="about" aria-labelledby="about-title"><div class="about-visual"><h2 id="about-title" data-reveal>${esc(t.home.aboutTitle[0])}<br><span class="accent ${lang === 'ru' ? 'keep-line' : ''}">${t.home.aboutTitle[1].map(esc).join('<br>')}</span></h2>
@@ -133,7 +133,9 @@ function renderSite(lang) {
       <button type="button" class="text-link action-fill" data-previous>${esc(t.edition.previous)}</button>
       <span data-image-count role="status"></span>
       <button type="button" class="text-link action-fill" data-next>${esc(t.edition.next)}</button>
-      <button type="button" class="text-link action-fill" data-close>${esc(t.case.closeImage)}</button>
+      <button type="button" class="button button--outline action-fill lightbox-cross" data-close aria-label="${esc(t.case.closeImage)}">
+        <svg viewBox="0 0 20 20" width="17" height="17" fill="none" aria-hidden="true" focusable="false"><path d="m5 5 10 10M15 5 5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
     </div>
     <div class="lightbox-stage"><img alt=""></div>
     <div class="lightbox-caption"><p></p><a class="text-link action-fill" data-original target="_blank" rel="noopener">${esc(t.edition.original)}</a></div>

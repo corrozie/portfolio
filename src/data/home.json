@@ -15,7 +15,11 @@
           "anchor": "prolitkult"
         }
       ],
-      "route": "work/?category=Web"
+      "route": "work/?category=Web",
+      "jumpTitle": {
+        "en": "Interfaces",
+        "ru": "Интерфейсы"
+      }
     },
     {
       "id": "saint-petersburg",
@@ -50,7 +54,11 @@
           }
         }
       ],
-      "caseSlug": "saint-petersburg"
+      "caseSlug": "saint-petersburg",
+      "jumpTitle": {
+        "en": "Petersburg",
+        "ru": "Петербург"
+      }
     },
     {
       "id": "echowave",
@@ -86,7 +94,11 @@
           "linkAnchor": "echowave-shirts"
         }
       ],
-      "caseSlug": "echowave"
+      "caseSlug": "echowave",
+      "jumpTitle": {
+        "en": "EchoWave",
+        "ru": "EchoWave"
+      }
     },
     {
       "id": "vitium",
@@ -136,7 +148,11 @@
           "linkAnchor": "vitium-print-003"
         }
       ],
-      "caseSlug": "vitium"
+      "caseSlug": "vitium",
+      "jumpTitle": {
+        "en": "VITIUM",
+        "ru": "VITIUM"
+      }
     },
     {
       "id": "posters",
@@ -157,7 +173,11 @@
           "image": 1
         }
       ],
-      "route": "work/?category=Posters"
+      "route": "work/?category=Posters",
+      "jumpTitle": {
+        "en": "Posters",
+        "ru": "Постеры"
+      }
     },
     {
       "id": "motion",
@@ -174,7 +194,11 @@
           "anchor": "fashion-film"
         }
       ],
-      "route": "work/?category=Motion"
+      "route": "work/?category=Motion",
+      "jumpTitle": {
+        "en": "Motion",
+        "ru": "Motion"
+      }
     },
     {
       "id": "touchdesigner",
@@ -191,7 +215,11 @@
           "anchor": "blob-tracking"
         }
       ],
-      "route": "work/?category=Motion"
+      "jumpTitle": {
+        "en": "TouchDesigner",
+        "ru": "TouchDesigner"
+      },
+      "caseSlug": "touchdesigner-lab"
     }
   ],
   "collage": [

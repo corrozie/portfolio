@@ -62,10 +62,17 @@ export function caseContent(project, ui) {
   }
 
   if (project.slug === 'vitium') {
-    const looks = [[0,3,4],[1,5,6],[2,7,8]].map(([model,back,front],i) =>
-      `<section class="case-look" data-gallery><h3>${esc(e.look)} 00${i+1}</h3>
-      <div class="case-look-spread">${zoom(image(record,model), i === 0)}
-      <div aria-label="${esc(e.prints)}">${zoom(image(record,front))}${zoom(image(record,back))}</div></div></section>`).join('');
+    const looks = [[0,3,4],[1,5,6],[2,7,8]].map(([model,back,front],i) => {
+      const prints = [image(record,front),image(record,back)];
+      const ratios = prints.map(item=>item.width/item.height);
+      const columns = ratios.map(ratio=>`minmax(0,${ratio}fr)`).join(' ');
+      const totalRatio = ratios.reduce((sum,ratio)=>sum+ratio,0);
+      return `<section class="case-look" data-gallery><h3>${esc(e.look)} 00${i+1}</h3>
+      <div class="case-look-spread" style="--print-columns:${columns};--print-ratio-total:${totalRatio}">
+        ${zoom(image(record,model), i === 0)}
+        <div class="case-look-prints" role="group" aria-label="${esc(e.prints)}">${prints.map(item=>zoom(item)).join('')}</div>
+      </div></section>`;
+    }).join('');
     return context() + `<div id="visuals">${entry(record,looks + gallery([image(record,9)],'single'),e.materials)}</div>`;
   }
 

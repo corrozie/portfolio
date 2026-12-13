@@ -7,6 +7,15 @@
   const hero = document.querySelector('.hero');
   const calm = matchMedia('(prefers-reduced-motion: reduce)');
   const collage = document.querySelector('.practice-collage');
+  if (collage && 'IntersectionObserver' in window) {
+    const entrance = new IntersectionObserver(([entry]) => {
+      if (entry.intersectionRatio < .18) return;
+      collage.dataset.layerReveal = 'visible';
+      entrance.disconnect();
+    },{threshold:.18});
+    collage.dataset.layerReveal = 'waiting';
+    entrance.observe(collage);
+  }
   const clamp = (v,a=0,b=1) => Math.min(b,Math.max(a,v));
   const set = (el,key,value) => el?.style.setProperty(key,value);
   const targets = {x:0,y:0};

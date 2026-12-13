@@ -2000,7 +2000,10 @@
         "height": 720,
         "hasAudio": true,
         "bytes": 3605508,
-        "preview": "v2/audio-reactive-flowers-preview.mp4"
+        "preview": "v2/audio-reactive-flowers-preview-720p.mp4",
+        "previewPoster": "v2/audio-reactive-flowers-preview-720p.webp",
+        "previewWidth": 1280,
+        "previewHeight": 720
       }
     },
     {
@@ -2157,7 +2160,10 @@
         "height": 720,
         "hasAudio": true,
         "bytes": 3124685,
-        "preview": "v2/blob-tracking-preview.mp4"
+        "preview": "v2/blob-tracking-preview-720p.mp4",
+        "previewPoster": "v2/blob-tracking-preview-720p.webp",
+        "previewWidth": 1280,
+        "previewHeight": 720
       }
     },
     {
