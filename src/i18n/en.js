@@ -5,7 +5,7 @@ export default {
     "Anastasia",
     "Daricheva."
   ],
-  "job": "Multidisciplinary designer",
+  "job": "Digital & Graphic Designer",
   "language": {
     "label": "Site language",
     "en": "English",
@@ -30,11 +30,11 @@ export default {
     "contact": "Let’s talk"
   },
   "home": {
-    "title": "Anastasia Daricheva — Multidisciplinary designer",
-    "description": "Interfaces, visual identity, print and motion by Anastasia Daricheva, a multidisciplinary designer.",
-    "discipline": "Multidisciplinary designer",
+    "title": "Anastasia Daricheva — Digital & Graphic Designer",
+    "description": "Interfaces, visual identity, print and motion by Anastasia Daricheva, a digital and graphic designer.",
+    "discipline": "Digital & Graphic Designer",
     "intro": [
-      "Interfaces, identity, print & motion."
+      "I design interfaces, visual identities, print and motion graphics, combining systematic thinking, functionality and visual expression with a strong focus on concept, aesthetics and usability."
     ],
     "explore": "Explore my work",
     "aboutLink": "A little about me",
@@ -58,7 +58,7 @@ export default {
     ],
     "aboutLead": "I like finding the visual logic in a project: how it works, what it says and how it feels.",
     "aboutBody": [
-      "I’m Anastasia, a multidisciplinary designer studying IT in the Media Industry at Kosygin Russian State University. I work across interfaces, visual identity, print and motion.",
+      "I’m Anastasia, a digital and graphic designer studying IT in the Media Industry at Kosygin Russian State University. I work across interfaces, visual identity, print and motion.",
       "Designing for a student information team taught me to work with shared templates, everyday deadlines and other people’s contributions. My portfolio brings together that practice, academic work and independent explorations."
     ],
     "skillsTitle": "What I work on",
@@ -97,7 +97,7 @@ export default {
       "Let’s start with a conversation."
     ],
     "telegram": "Telegram",
-    "discipline": "Multidisciplinary designer",
+    "discipline": "Digital & Graphic Designer",
     "top": "Back to top"
   },
   "catalog": {

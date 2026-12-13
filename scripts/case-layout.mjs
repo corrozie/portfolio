@@ -90,7 +90,7 @@ export function caseContent(project, ui) {
   }
 
   if (project.slug === 'touchdesigner-lab') {
-    const order = ['audio-reactive-flowers','particles-red','blob-tracking','particles-blue','audio-reactive-violet','audio-reactive-white'];
+    const order = ['audio-reactive-flowers','blob-tracking','particles-red','particles-blue','audio-reactive-violet','audio-reactive-white'];
     const experiments = new Map(project.records.map(item => [item.anchor,item]));
     return `<div class="case-experiments" id="visuals">${order.map(anchor => {
       const experiment = experiments.get(anchor);
