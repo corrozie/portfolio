@@ -14,6 +14,26 @@ document.addEventListener('keydown',event => {
   if (event.key === 'Escape' && menu?.getAttribute('aria-expanded') === 'true') { closeMenu(); menu.focus(); }
 });
 
+// Trim unused line space so the longest line reaches the grid edge.
+// The paragraph stays left-aligned, including when it stacks below the title.
+const summary = document.querySelector('.catalog-header > p, .case-title-row > p');
+if (summary) {
+  const range = document.createRange();
+  range.selectNodeContents(summary);
+  let frame;
+  function fitSummary() {
+    summary.style.removeProperty('--summary-width');
+    if (getComputedStyle(summary.parentElement).display === 'block') return;
+    const width = Math.max(0, ...Array.from(range.getClientRects(), line => line.width));
+    if (width) summary.style.setProperty('--summary-width', Math.ceil(width) + 'px');
+  }
+  document.fonts.ready.then(fitSummary);
+  addEventListener('resize', () => {
+    cancelAnimationFrame(frame);
+    frame = requestAnimationFrame(fitSummary);
+  });
+}
+
 function wantsFullScrollMotion() {
   const preference = new URLSearchParams(location.search).get('motion');
   const key = 'corrozie.scrollMotion';
