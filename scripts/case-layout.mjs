@@ -81,11 +81,11 @@ export function caseContent(project, ui) {
   }
 
   if (project.slug === 'headphones-infographics') {
-    return `<div id="visuals">${entry(record,gallery(record.images,'infographics'),'')}</div>`;
+    return context() + `<div id="visuals">${entry(record,gallery(record.images,'infographics'),'')}</div>`;
   }
 
   if (project.slug === 'university-communications') {
-    return `<div id="visuals">${entry(record,[[1,2],[3,4],[0,5]].map(pair=>gallery(pair.map(i=>record.images[i]),'pair')).join(''),'')}</div>`;
+    return context() + `<div id="visuals">${entry(record,[[1,2],[3,4],[0,5]].map(pair=>gallery(pair.map(i=>record.images[i]),'pair')).join(''),'')}</div>`;
   }
 
   if (project.slug === 'sports-club') {
@@ -107,7 +107,7 @@ export function caseContent(project, ui) {
 
   if (record.video) {
     return `<div id="visuals">${entry(record,film(record),'')}</div>` +
-      (project.slug === 'logo-animation' ? '' : context()) +
+      context() +
       section({id:'frames',title:e.frames,body:gallery(project.detailImages || [],'pair')});
   }
 
@@ -117,5 +117,5 @@ export function caseContent(project, ui) {
   }
 
   const images = project.slug === 'glorious-evolution' ? [image(record,1),image(record,0)] : record.images;
-  return `<div id="visuals">${entry(record,gallery(images,images.length > 1 ? 'artwork' : 'single'),'')}</div>`;
+  return context() + `<div id="visuals">${entry(record,gallery(images,images.length > 1 ? 'artwork' : 'single'),'')}</div>`;
 }

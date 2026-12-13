@@ -121,6 +121,7 @@ export default {
     "year": "Year",
     "role": "My role",
     "type": "Project type",
+    "tools": "Tools",
     "sections": "Case study sections",
     "context": "Context & task",
     "decisions": "Design decisions",

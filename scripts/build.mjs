@@ -154,7 +154,7 @@ function renderSite(lang) {
       }];
     }));
     const currentNavigation = navigation[project.primary];
-    const meta=[[c.discipline,project.categoryLabel],[c.year,project.year],[c.role,project.role],[c.type,project.format]];
+    const meta=[[c.discipline,project.categoryLabel],[c.year,project.year],[c.role,project.role],[c.type,project.format],[c.tools,project.tools]];
     return layout({title:`${project.title} — ${profile.name}`,description:project.summary,
       route:`work/${project.slug}/`,image:'assets/'+mediaCover,type:'article',body:`<main id="main" class="composition-case">
       <section class="case-top wrap">

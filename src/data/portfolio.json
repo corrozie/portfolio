@@ -3757,19 +3757,49 @@
         "ru": "Цифровой постер и коллаж по мотивам Arcane."
       },
       "coverRecordId": "350309bba77f8016805ff1e4568d921f",
-      "decisions": [],
+      "decisions": [
+        {
+          "title": {
+            "ru": "Несколько планов изображения",
+            "en": "Multiple image planes"
+          },
+          "text": {
+            "ru": "Крупный портрет, масштабная фигура на заднем плане и небольшие световые образы создают глубину и направляют внимание между деталями коллажа.",
+            "en": "A prominent portrait, a large background figure and smaller luminous forms create depth and guide attention between details of the collage."
+          }
+        },
+        {
+          "title": {
+            "ru": "Общая атмосфера в двух форматах",
+            "en": "A shared atmosphere across formats"
+          },
+          "text": {
+            "ru": "Холодные голубые и фиолетовые оттенки, свечение и тонкая типографика связывают версии. В вертикальном формате акценты выстроены по высоте, в горизонтальном — распределены по ширине сцены.",
+            "en": "Cool blue and violet tones, glow and delicate typography connect the two versions. The vertical composition organises its focal points by height, while the horizontal version spreads them across the scene."
+          }
+        }
+      ],
       "format": {
-        "en": "Graphic design study",
-        "ru": "Графический дизайн"
+        "en": "Personal project inspired by Arcane",
+        "ru": "Личный проект по мотивам Arcane"
       },
       "role": {
-        "en": "Graphic design",
-        "ru": "Графический дизайн"
+        "en": "Digital poster",
+        "ru": "Цифровой постер"
       },
       "context": {
-        "en": "A digital poster and collage inspired by Arcane.",
-        "ru": "Цифровой постер и коллаж по мотивам Arcane."
-      }
+        "ru": "Личный графический проект по мотивам Arcane, посвящённый образу Виктора. Работа представлена в вертикальном постерном и горизонтальном коллажном форматах.",
+        "en": "A personal graphic project inspired by Arcane and centred on Viktor. The work takes the form of a vertical poster and a horizontal collage."
+      },
+      "task": {
+        "ru": "Собрать атмосферную композицию вокруг темы трансформации героя и сохранить её характер при изменении формата.",
+        "en": "Build an atmospheric composition around the character's transformation and preserve its visual character across two formats."
+      },
+      "scope": {
+        "ru": "Разработала композиции в Photoshop, объединив образы сериала, типографику, цвет и световые акценты в единую сцену.",
+        "en": "Created the compositions in Photoshop, bringing imagery from the series together with typography, colour and light accents."
+      },
+      "tools": "Photoshop"
     },
     {
       "slug": "excellent-shot",
@@ -3789,19 +3819,49 @@
         "ru": "Цифровой постер по мотивам Arcane, созданный в Photoshop."
       },
       "coverRecordId": "350309bba77f80db8917e2a08654e604",
-      "decisions": [],
+      "decisions": [
+        {
+          "title": {
+            "ru": "Типографика внутри изображения",
+            "en": "Typography within the image"
+          },
+          "text": {
+            "ru": "Крупное слово Shot пересекается с персонажами и круглой оптической деталью, связывающей композицию с темой прицеливания.",
+            "en": "The large word Shot overlaps with the characters and a circular optical detail, connecting the layout with the theme of aiming."
+          }
+        },
+        {
+          "title": {
+            "ru": "Выход за внутреннюю рамку",
+            "en": "Breaking the inner frame"
+          },
+          "text": {
+            "ru": "Фигура на переднем плане выходит за границы прямоугольной сцены, создавая глубину. Фиолетово-синяя палитра и фактурное окружение объединяют разные элементы коллажа.",
+            "en": "A foreground figure extends beyond the rectangular scene, creating depth. A blue-violet palette and textured surroundings bring the different collage elements together."
+          }
+        }
+      ],
       "format": {
-        "en": "Graphic design study",
-        "ru": "Графический дизайн"
+        "en": "Personal project inspired by Arcane",
+        "ru": "Личный проект по мотивам Arcane"
       },
       "role": {
-        "en": "Graphic design",
-        "ru": "Графический дизайн"
+        "en": "Digital poster",
+        "ru": "Цифровой постер"
       },
       "context": {
-        "en": "An Arcane-inspired digital poster made in Photoshop.",
-        "ru": "Цифровой постер по мотивам Arcane, созданный в Photoshop."
-      }
+        "ru": "Личный цифровой постер по мотивам Arcane. Композиция строится вокруг образа Кейтлин, темы меткости и взаимодействия персонажа с крупной типографикой.",
+        "en": "A personal digital poster inspired by Arcane. The composition centres on Caitlyn, the theme of precision and the interaction between character imagery and large typography."
+      },
+      "task": {
+        "ru": "Соединить персонажный коллаж и выразительное название так, чтобы они воспринимались как единая композиция.",
+        "en": "Bring a character collage and a prominent title together as a single composition."
+      },
+      "scope": {
+        "ru": "Разработала постер в Photoshop, сочетая изображения персонажей, текст, фактурный фон и многоплановую компоновку.",
+        "en": "Designed the poster in Photoshop, combining character imagery, typography, a textured background and layered composition."
+      },
+      "tools": "Photoshop"
     },
     {
       "slug": "departing-the-body",
@@ -3821,19 +3881,49 @@
         "ru": "Цифровой постер, вдохновлённый альбомом Deftones «Private Music»."
       },
       "coverRecordId": "350309bba77f80a0b21ad79349b986ed",
-      "decisions": [],
+      "decisions": [
+        {
+          "title": {
+            "ru": "Повторение и прозрачность",
+            "en": "Repetition and transparency"
+          },
+          "text": {
+            "ru": "Несколько смещённых силуэтов создают ощущение растворения и движения. Тонкие орбитальные линии связывают фигуру с окружающим пространством.",
+            "en": "Offset silhouettes suggest dissolution and movement. Fine orbital lines connect the figure with the space around it."
+          }
+        },
+        {
+          "title": {
+            "ru": "Типографический ритм",
+            "en": "Typographic rhythm"
+          },
+          "text": {
+            "ru": "Крупное название и его контурные повторы перекликаются с повторяющейся фигурой. Холодная палитра и свободное пространство поддерживают отстранённое настроение.",
+            "en": "The large title and its outlined repetitions echo the repeated figure. A cool palette and open space reinforce the detached mood."
+          }
+        }
+      ],
       "format": {
-        "en": "Graphic design study",
-        "ru": "Графический дизайн"
+        "en": "Personal project",
+        "ru": "Личный проект"
       },
       "role": {
-        "en": "Graphic design",
-        "ru": "Графический дизайн"
+        "en": "Digital poster",
+        "ru": "Цифровой постер"
       },
       "context": {
-        "en": "A digital poster inspired by Deftones' album Private Music.",
-        "ru": "Цифровой постер, вдохновлённый альбомом Deftones «Private Music»."
-      }
+        "ru": "Личный графический проект, вдохновлённый альбомом Private Music группы Deftones. Постер исследует ощущение невесомости и отстранённости через силуэт, повторение формы и типографику.",
+        "en": "A personal graphic project inspired by Deftones' album Private Music. The poster explores weightlessness and detachment through silhouette, repeated forms and typography."
+      },
+      "task": {
+        "ru": "Создать самостоятельную визуальную интерпретацию музыкальной атмосферы, связав образ парящей фигуры с названием и пространством листа.",
+        "en": "Create an independent visual interpretation of the music's atmosphere, connecting the floating figure with the title and the surrounding space."
+      },
+      "scope": {
+        "ru": "Собрала цифровую композицию в Photoshop, работая с силуэтами, прозрачностью, градиентами и типографическими слоями.",
+        "en": "Built the digital composition in Photoshop, working with silhouettes, transparency, gradients and layered typography."
+      },
+      "tools": "Photoshop"
     },
     {
       "slug": "collapse",
@@ -3853,19 +3943,49 @@
         "ru": "Исследование цифрового постера в Photoshop."
       },
       "coverRecordId": "350309bba77f809ea3ffeab1d55c5f3e",
-      "decisions": [],
+      "decisions": [
+        {
+          "title": {
+            "ru": "Сдержанная атмосфера",
+            "en": "A restrained atmosphere"
+          },
+          "text": {
+            "ru": "Приглушённая сине-серая палитра и фактурная обработка связывают портрет с фоном и создают дистанцированное настроение.",
+            "en": "Muted blue-grey tones and a textured treatment connect the portrait with its background and create a detached mood."
+          }
+        },
+        {
+          "title": {
+            "ru": "Типографический сбой",
+            "en": "Typographic disruption"
+          },
+          "text": {
+            "ru": "Плотный светлый заголовок и его горизонтальные смещения делают тему распада видимой в самой форме слова. Небольшой текстовый блок дополняет смысл, сохраняя заголовок главным акцентом.",
+            "en": "A dense, light-coloured title and its horizontal displacements make fragmentation visible in the word itself. A small supporting text block adds context without competing with the title."
+          }
+        }
+      ],
       "format": {
-        "en": "Graphic design study",
-        "ru": "Графический дизайн"
+        "en": "Personal project",
+        "ru": "Личный проект"
       },
       "role": {
-        "en": "Graphic design",
-        "ru": "Графический дизайн"
+        "en": "Digital poster",
+        "ru": "Цифровой постер"
       },
       "context": {
-        "en": "A digital poster study made in Photoshop.",
-        "ru": "Исследование цифрового постера в Photoshop."
-      }
+        "ru": "Личный постерный эксперимент в Photoshop. В основе композиции — портрет и слово Collapse: спокойное изображение сочетается с графическими признаками смещения и распада.",
+        "en": "A personal poster experiment made in Photoshop. The composition brings together a portrait and the word Collapse, combining a quiet image with graphic signs of displacement and fragmentation."
+      },
+      "task": {
+        "ru": "Передать тему внутреннего напряжения и нарушения устойчивости через обработку изображения и типографику, используя ограниченный набор элементов.",
+        "en": "Explore tension and instability through image treatment and typography, using a limited set of elements."
+      },
+      "scope": {
+        "ru": "Разработала цифровой постер, объединив портрет, холодную цветовую обработку, фактуру и типографическую композицию.",
+        "en": "Designed the digital poster, combining the portrait, a cool colour treatment, texture and a typographic composition."
+      },
+      "tools": "Photoshop"
     },
     {
       "slug": "headphones-infographics",
@@ -3885,19 +4005,49 @@
         "ru": "Обложка товара и серия информационных слайдов для наушников."
       },
       "coverRecordId": "350309bba77f8054b215fa6ce95bce0b",
-      "decisions": [],
+      "decisions": [
+        {
+          "title": {
+            "ru": "Визуальный язык игровой техники",
+            "en": "A visual language for gaming hardware"
+          },
+          "text": {
+            "ru": "Тёмный фон, фиолетовые световые линии и яркие акценты поддерживают тему игровой периферии и направляют внимание к наушникам.",
+            "en": "A dark background, violet light trails and bright accents reinforce the gaming theme and direct attention towards the headphones."
+          }
+        },
+        {
+          "title": {
+            "ru": "Информация по уровням",
+            "en": "Layered information"
+          },
+          "text": {
+            "ru": "Крупные заголовки и контрастные плашки выделяют основные сообщения. Изображение конструкции в разборе, выноски и пиктограммы помогают разделить более подробную информацию между листами.",
+            "en": "Large headings and contrasting panels highlight the main messages. An exploded product view, callouts and pictograms distribute the detailed information across the series."
+          }
+        }
+      ],
       "format": {
         "en": "Graphic design study",
-        "ru": "Графический дизайн"
+        "ru": "Самостоятельная графическая работа"
       },
       "role": {
-        "en": "Graphic design",
-        "ru": "Графический дизайн"
+        "en": "Graphic design and infographics",
+        "ru": "Графический дизайн и инфографика"
       },
       "context": {
-        "en": "A product cover and a supporting series of headphone infographics.",
-        "ru": "Обложка товара и серия информационных слайдов для наушников."
-      }
+        "ru": "Серия из трёх товарных карточек для игровых наушников. Каждый лист раскрывает свою часть информации: общий образ продукта, техническое устройство и отдельные функции.",
+        "en": "A three-card product infographic series for gaming headphones. Each card covers a different layer of information: the overall product, its construction and individual features."
+      },
+      "task": {
+        "ru": "Объединить выразительную подачу товара с последовательным объяснением его особенностей и сохранить визуальную связь между карточками серии.",
+        "en": "Combine a distinctive product presentation with a structured explanation of its features, keeping the three cards visually connected."
+      },
+      "scope": {
+        "ru": "Разработала композицию и оформление серии в Photoshop, объединив изображения продукта, типографику, информационные блоки и графические акценты.",
+        "en": "Designed the series in Photoshop, bringing together product imagery, typography, information panels and graphic accents."
+      },
+      "tools": "Photoshop"
     },
     {
       "slug": "aroma-spray",
@@ -3917,19 +4067,45 @@
         "ru": "Макет инфографики для карточки товара в Photoshop."
       },
       "coverRecordId": "350309bba77f80d793dce5bf12e15c31",
-      "decisions": [],
-      "format": {
-        "en": "Graphic design study",
-        "ru": "Графический дизайн"
-      },
+      "decisions": [
+        {
+          "title": {
+            "ru": "Предметное окружение как образ аромата",
+            "en": "Objects as fragrance cues"
+          },
+          "text": {
+            "ru": "Цветы, фрукты, древесные и каменные фактуры создают ассоциации с ароматической композицией. Светлая тёплая палитра поддерживает мягкую атмосферу изображения.",
+            "en": "Flowers, fruit, wood and stone textures suggest the scent composition. A light, warm palette supports the gentle atmosphere of the image."
+          }
+        },
+        {
+          "title": {
+            "ru": "Иерархия вокруг продукта",
+            "en": "Product-centred hierarchy"
+          },
+          "text": {
+            "ru": "Контрастный тёмный флакон становится центром светлой сцены. Название и назначение расположены сверху, а дополнительные сведения — ниже, чтобы не перекрывать предмет.",
+            "en": "The dark bottle stands out against the pale scene. The name and intended use sit above it, with supporting information below, keeping the product unobstructed."
+          }
+        }
+      ],
       "role": {
-        "en": "Graphic design",
-        "ru": "Графический дизайн"
+        "en": "Product card design",
+        "ru": "Дизайн товарной карточки"
       },
       "context": {
-        "en": "A product infographic layout made in Photoshop.",
-        "ru": "Макет инфографики для карточки товара в Photoshop."
-      }
+        "ru": "Товарная карточка аромаспрея Sweet Molecula. Подача объединяет изображение флакона, сведения о продукте и атмосферную фоновую графику, созданную с помощью ChatGPT Images.",
+        "en": "A product card for Sweet Molecula aroma spray. The layout combines the bottle image, product information and atmospheric background graphics created with ChatGPT Images."
+      },
+      "task": {
+        "ru": "Передать характер аромата через предметное окружение и мягкую палитру, сохранив флакон главным элементом композиции.",
+        "en": "Suggest the character of the fragrance through the surrounding objects and a soft palette, keeping the bottle as the main focus."
+      },
+      "scope": {
+        "ru": "Создала фоновую графику в ChatGPT Images и собрала финальный макет карточки в Photoshop, выстроив расположение продукта, текстов и декоративных элементов.",
+        "en": "Created the background graphics with ChatGPT Images and assembled the final layout in Photoshop, arranging the product, typography and decorative elements."
+      },
+      "tools": "Photoshop, ChatGPT Images"
     },
     {
       "slug": "game-presentation",
@@ -4060,19 +4236,49 @@
         "ru": "Макеты для социальных сетей и презентации о событиях института и студенческой жизни."
       },
       "coverRecordId": "350309bba77f80a09f06ec283b3dafac",
-      "decisions": [],
+      "decisions": [
+        {
+          "title": {
+            "ru": "Модульная композиция",
+            "en": "Modular composition"
+          },
+          "text": {
+            "ru": "Крупный заголовочный блок, компактные метки и отдельные области для фотографий и фактов разделяют сообщение на понятные части. Повторяющиеся элементы связывают разные публикации.",
+            "en": "A prominent headline area, compact labels and separate spaces for photographs and facts break each message into clear parts. Recurring elements connect different posts."
+          }
+        },
+        {
+          "title": {
+            "ru": "Цвет под задачу публикации",
+            "en": "Colour matched to the message"
+          },
+          "text": {
+            "ru": "Контрастные цветовые сочетания выделяют объявления в ленте, а изменение палитры и графики позволяет различать темы без отказа от общей логики макета.",
+            "en": "Contrasting palettes help announcements stand out in the feed, while changes in colour and graphics distinguish topics within a shared layout logic."
+          }
+        }
+      ],
       "format": {
-        "en": "Graphic design study",
-        "ru": "Графический дизайн"
+        "en": "Institute information team work",
+        "ru": "Работа в информационном штабе института"
       },
       "role": {
-        "en": "Graphic design",
-        "ru": "Графический дизайн"
+        "en": "Graphic designer",
+        "ru": "Графический дизайнер"
       },
       "context": {
-        "en": "Social media layouts and presentations for university events and student life.",
-        "ru": "Макеты для социальных сетей и презентации о событиях института и студенческой жизни."
-      }
+        "ru": "Серия материалов для социальных сетей института, созданная во время работы графическим дизайнером в его информационном штабе. В подборку вошли объявления, публикации о событиях, материалы для абитуриентов и шаблоны для представления участников институтской жизни.",
+        "en": "A selection of social media materials created while working as a graphic designer in the institute's information team. The work includes announcements, event posts, applicant information and templates featuring members of the institute community."
+      },
+      "task": {
+        "ru": "Оформлять разную по содержанию информацию так, чтобы читатель быстро замечал тему публикации, ключевое сообщение и важные детали.",
+        "en": "Present different kinds of information so readers can quickly identify the topic, main message and essential details."
+      },
+      "scope": {
+        "ru": "Разрабатывала графические макеты публикаций в Figma: выстраивала композицию, подбирала типографическую иерархию и сочетала текст с фотографиями и декоративной графикой.",
+        "en": "Designed post layouts in Figma, organising composition and typographic hierarchy and combining text with photography and decorative graphics."
+      },
+      "tools": "Figma"
     },
     {
       "slug": "calligraphy",
@@ -4228,19 +4434,49 @@
         "ru": "Анимация логотипа, созданная в After Effects."
       },
       "coverRecordId": "350309bba77f802db6a4c8040166baf0",
-      "decisions": [],
+      "decisions": [
+        {
+          "title": {
+            "ru": "Фиолетовый неон",
+            "en": "Violet neon"
+          },
+          "text": {
+            "ru": "Яркое свечение выделяет контур букв на тёмном фоне и задаёт электронную, ночную атмосферу.",
+            "en": "Bright glow separates the letterforms from the dark background and establishes an electronic, nocturnal atmosphere."
+          }
+        },
+        {
+          "title": {
+            "ru": "Свет и отражение",
+            "en": "Light and reflection"
+          },
+          "text": {
+            "ru": "Отражение под надписью продолжает световой рисунок и создаёт ощущение глубины, сохраняя логотип главным объектом сцены.",
+            "en": "A reflection beneath the wordmark extends its light pattern and suggests depth while keeping the logo as the main subject."
+          }
+        }
+      ],
       "format": {
-        "en": "Motion study",
-        "ru": "Видеоработа"
+        "en": "Personal motion study",
+        "ru": "Личный motion-эксперимент"
       },
       "role": {
-        "en": "Motion design and editing",
-        "ru": "Моушн-дизайн и монтаж"
+        "en": "Logo animation",
+        "ru": "Анимация логотипа"
       },
       "context": {
-        "en": "A logo animation made in After Effects.",
-        "ru": "Анимация логотипа, созданная в After Effects."
-      }
+        "ru": "Экспериментальная анимация надписи CORROZIE, созданная в After Effects. В этой работе личное имя получает отдельную интерпретацию через неоновый свет и тёмное пространство.",
+        "en": "An experimental animation of the CORROZIE wordmark, created in After Effects. The study gives the personal name a separate interpretation through neon light and a dark setting."
+      },
+      "task": {
+        "ru": "Сделать короткую выразительную motion-зарисовку, в которой характер надписи раскрывается через свечение и появление в кадре.",
+        "en": "Create a short, expressive motion study in which glow and the wordmark's appearance reveal its visual character."
+      },
+      "scope": {
+        "ru": "Создала анимацию в After Effects, работая со световыми эффектами, цветом и визуальной подачей надписи.",
+        "en": "Created the animation in After Effects, working with light effects, colour and the presentation of the wordmark."
+      },
+      "tools": "After Effects"
     },
     {
       "slug": "fashion-film",
@@ -4260,18 +4496,39 @@
         "ru": "Проморолик коллекции одежды, смонтированный в Premiere Pro."
       },
       "coverRecordId": "350309bba77f8065bdc0d94b8b20b16e",
-      "decisions": [],
+      "decisions": [
+        {
+          "title": {
+            "ru": "Чередование масштаба",
+            "en": "Changes in scale"
+          },
+          "text": {
+            "ru": "Общие планы показывают образы целиком, а более крупные кадры направляют внимание к маскам и декоративным деталям коллекции.",
+            "en": "Wider shots present the complete looks, while closer views direct attention towards masks and decorative details."
+          }
+        },
+        {
+          "title": {
+            "ru": "Единство через монтаж",
+            "en": "Continuity through editing"
+          },
+          "text": {
+            "ru": "Последовательность поз, жестов и смены образов связывает отдельные съёмочные фрагменты в короткое промо. Акцент остаётся на коллекции и её пластике.",
+            "en": "A sequence of poses, gestures and changing looks connects individual pieces of footage into a short promo, keeping the collection and its movement at the centre."
+          }
+        }
+      ],
       "format": {
-        "en": "Motion study",
-        "ru": "Видеоработа"
+        "en": "Client commission",
+        "ru": "Коммерческий заказ"
       },
       "role": {
-        "en": "Video editing · Premiere Pro",
-        "ru": "Видеомонтаж · Premiere Pro"
+        "en": "Video editing",
+        "ru": "Видеомонтаж"
       },
       "context": {
-        "en": "A promotional video for a clothing collection, edited in Premiere Pro.",
-        "ru": "Проморолик коллекции одежды, смонтированный в Premiere Pro."
+        "ru": "Коммерческий проморолик коллекции бренда одежды с масками и декоративными элементами костюмов. Заказчик предоставил исходные материалы, снятые видеографом; моей задачей было собрать из них цельное fashion-промо.",
+        "en": "A commissioned promotional film for a clothing brand's collection featuring masks and decorative costume elements. The client supplied footage shot by a videographer. My task was to turn it into a cohesive fashion promo."
       },
       "detailImages": [
         {
@@ -4300,7 +4557,16 @@
             "ru": "Крупный план чёрной маски"
           }
         }
-      ]
+      ],
+      "task": {
+        "ru": "Представить коллекцию через последовательность образов, деталей и движений моделей, сохранив её необычный визуальный характер.",
+        "en": "Present the collection through a sequence of looks, details and model movements while preserving its distinctive visual character."
+      },
+      "scope": {
+        "ru": "Выполнила видеомонтаж в Adobe Premiere Pro: отобрала предоставленные кадры, выстроила их последовательность и монтажный ритм. Съёмку выполнил видеограф. Дизайн коллекции принадлежит её авторам.",
+        "en": "Edited the film in Adobe Premiere Pro, selecting the supplied shots and shaping their sequence and editing rhythm. Filming was carried out by a videographer, and the collection was designed by its creators."
+      },
+      "tools": "Adobe Premiere Pro"
     },
     {
       "slug": "urban-photo-studio",
@@ -4521,19 +4787,49 @@
         "ru": "Концертный постер на основе контраста и визуальной энергии метал-сцены."
       },
       "coverRecordId": "406309bba77f809089ace350c4936966",
-      "decisions": [],
+      "decisions": [
+        {
+          "title": {
+            "ru": "Жанровая фактура",
+            "en": "Genre-specific texture"
+          },
+          "text": {
+            "ru": "Чёрно-красная палитра, потёртости, царапины и металлические по характеру текстуры поддерживают жёсткую эстетику металкор-сцены.",
+            "en": "A black-and-red palette, worn surfaces, scratches and metallic-looking textures support the raw character of the metalcore scene."
+          }
+        },
+        {
+          "title": {
+            "ru": "От образа к информации",
+            "en": "From image to information"
+          },
+          "text": {
+            "ru": "Название группы и фотография формируют верхнюю часть афиши, а крупная дата и блок с местом и временем завершают последовательность чтения. Светлая типографика контрастирует с тёмным фоном.",
+            "en": "The band name and photograph establish the upper part of the poster, followed by a prominent date and the venue and time. Light typography contrasts with the dark background."
+          }
+        }
+      ],
       "format": {
-        "en": "Print design study",
-        "ru": "Дизайн печатной продукции"
+        "en": "Client commission",
+        "ru": "Коммерческий заказ"
       },
       "role": {
-        "en": "Print design",
-        "ru": "Дизайн печатной продукции"
+        "en": "Concert poster design",
+        "ru": "Дизайн концертной афиши"
       },
       "context": {
-        "en": "Concert poster artwork using contrast and the visual energy of the metal scene.",
-        "ru": "Концертный постер на основе контраста и визуальной энергии метал-сцены."
-      }
+        "ru": "Концертная афиша для металкор-группы Still Hate, разработанная по коммерческому заказу клиента. Важно было передать характер группы и жанра, сохранив заметными дату, время и место выступления.",
+        "en": "A concert poster for the metalcore band Still Hate, created as a client commission. The design needed to communicate the band's character and genre while keeping the date, time and venue prominent."
+      },
+      "task": {
+        "ru": "Создать выразительную афишу с эстетикой тяжёлой музыкальной сцены и понятной иерархией концертной информации.",
+        "en": "Create a distinctive poster with the visual character of the heavy music scene and a clear hierarchy of event information."
+      },
+      "scope": {
+        "ru": "Разработала дизайн афиши в Photoshop: собрала композицию с фотографией группы, фактурным фоном, типографикой и информацией о концерте.",
+        "en": "Designed the poster in Photoshop, combining the band photograph, textured background, typography and concert details."
+      },
+      "tools": "Photoshop"
     },
     {
       "slug": "vespera",
