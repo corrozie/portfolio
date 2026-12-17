@@ -6,13 +6,16 @@
         "en": "Web & Interfaces",
         "ru": "Сайты и интерфейсы"
       },
-      "layout": "two",
+      "layout": "interfaces",
       "previews": [
         {
           "anchor": "taxi-monitoring"
         },
         {
           "anchor": "prolitkult"
+        },
+        {
+          "anchor": "atletour"
         }
       ],
       "route": "work/?category=Web",
@@ -208,13 +211,16 @@
         "en": "TouchDesigner Experiments",
         "ru": "Эксперименты в TouchDesigner"
       },
-      "layout": "two",
+      "layout": "films",
       "previews": [
         {
           "anchor": "audio-reactive-flowers"
         },
         {
           "anchor": "blob-tracking"
+        },
+        {
+          "anchor": "particles-red"
         }
       ],
       "jumpTitle": {

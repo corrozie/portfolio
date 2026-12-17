@@ -160,7 +160,7 @@
   .work-group-header > .text-link { align-self:start; }
   .work-jumps { gap:0 14px; }
   .work-jumps a { padding-block:8px; }
-  .work-groups :is(.work-grid--two,.work-grid--posters,.work-grid--films) { grid-template-columns:minmax(0,1fr); }
+  .work-groups :is(.work-grid--interfaces,.work-grid--posters,.work-grid--films) { grid-template-columns:minmax(0,1fr); }
   .work-groups .work-grid--series { grid-template-columns:repeat(2,minmax(0,1fr)); }
   .work-grid--series .project-card:first-child { grid-column:1 / -1; }
 }
@@ -214,6 +214,7 @@
 .case-brief h3, .case-decisions h3 { font-size: 16px; }
 .case-brief h3 + p, .case-decisions h3 + p { margin-top: 6px; }
 .case-decisions { margin-top:clamp(40px,5vw,62px); }
+.case-chapter > h2 + .case-decisions { margin-top:0; }
 .case-decisions > div {
   display:grid;
   grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));
@@ -304,10 +305,12 @@
 }
 .lightbox-toolbar, .lightbox-caption { display:flex; flex-wrap:wrap; align-items:center; gap:4px 12px; }
 .lightbox-toolbar button, .lightbox-caption a { min-height:44px; }
+.lightbox-toolbar .text-link { background:transparent; }
+.lightbox-caption p { flex:1 1 24ch; padding:0; }
 .lightbox-toolbar [data-close], .lightbox-caption a { margin-left:auto; }
 [data-image-count] { color:var(--muted); font-size:13px; }
-.lightbox-stage { display:grid; place-items:center; padding-top:10px; }
-.composition-lightbox .lightbox-stage img { display:block; width:auto; max-width:100%; max-height:calc(100svh - 180px); object-fit:contain; }
+.lightbox-stage { display:grid; place-items:center; padding-block:clamp(16px,2.4vh,24px); }
+.composition-lightbox .lightbox-stage img { display:block; width:auto; max-width:100%; max-height:calc(100svh - 200px); object-fit:contain; }
 .lightbox-toolbar .lightbox-cross {
   display: grid;
   place-items: center;
@@ -328,8 +331,8 @@
   .case-gallery--shoot { grid-template-columns:minmax(0,1fr); }
   .case-gallery--rollup .case-art:last-child { --art-height:min(600px,71svh); }
   .composition-lightbox { width:calc(100vw - 18px); padding:10px; }
-  .lightbox-toolbar,.lightbox-caption { gap:3px 6px; }
-  .lightbox-toolbar button,.lightbox-caption a { font-size:11px; padding-inline:9px; }
+  .lightbox-toolbar,.lightbox-caption { gap:12px 6px; }
+  .lightbox-toolbar button.text-link,.lightbox-caption a.text-link { font-size:12px; padding-inline:10px; }
 }
 
 /* The About artwork is one responsive image with links to its projects. */

@@ -129,7 +129,7 @@ function renderSite(lang) {
     <button class="image-zoom" data-image="${asset('assets/' + image.file)}" data-alt="${esc(image.alt)}" data-caption="${esc(image.caption)}" aria-label="${esc(t.case.enlarge.replace('{alt}',image.alt))}">
       ${img(image)}<span class="zoom-label action-fill">${esc(t.case.viewImage)}</span>
     </button>${image.caption ? `<figcaption>${esc(image.caption)}</figcaption>` : ''}</figure>`;
-  const film = record => record.video ? `<figure class="film" data-reveal><video class="case-video" controls playsinline preload="none" poster="${asset('assets/' + record.video.poster)}" aria-label="${esc(record.title)}"><source src="${asset('assets/' + record.video.file)}" type="video/mp4">${esc(t.case.videoUnsupported)}</video><figcaption class="video-note">${esc(t.v2.play)} · <a href="${asset('assets/' + record.video.file)}" download>${esc(t.case.downloadFilm)}</a></figcaption></figure>` : '';
+  const film = record => record.video ? `<figure class="film" data-reveal><video class="case-video" controls playsinline preload="none" poster="${asset('assets/' + record.video.poster)}" aria-label="${esc(record.title)}"><source src="${asset('assets/' + record.video.file)}" type="video/mp4">${esc(t.case.videoUnsupported)}</video></figure>` : '';
   const links = record => record.links?.length ? `<div class="case-links">${record.links.map(link => `<a class="text-link action-fill" href="${esc(link.href)}" target="_blank" rel="noopener noreferrer">${esc(link.label)}</a>`).join('')}</div>` : '';
   const lightbox = () => `<dialog class="lightbox composition-lightbox" aria-label="${esc(t.case.dialog)}">
     <div class="lightbox-toolbar">

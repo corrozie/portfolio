@@ -16,8 +16,9 @@ export function caseContent(project, ui) {
     ? `<section class="case-chapter" id="${id}" data-gallery${source ? ` data-source-record="${source.id}"` : ''}>${title ? `<h2 data-reveal>${esc(title)}</h2>` : ''}${body}</section>` : '';
   const entry = (item, body, title = item.title) => section({id:item.anchor,title,body,source:item});
   const cover = (item = project.cover) => `<div class="project-cover" data-gallery>${zoom(item)}</div>`;
-  const decisions = (project.decisions || []).map(({title,text:copy}) =>
+  const decisionList = items => items.map(({title,text:copy}) =>
     `<div class="decision"><h3>${esc(title)}</h3>${text(copy)}</div>`).join('');
+  const decisions = decisionList(project.decisions || []);
   const context = () => section({
     id:'context',title:c.context,
     body:(project.context !== project.summary ? text(project.context) : '') +
@@ -115,7 +116,10 @@ export function caseContent(project, ui) {
     }
 
     if (record.video) {
+      const production = project.production;
       return `<div id="visuals">${entry(record,film(record),'')}</div>` +
+        (production ? section({id:'production',title:production.title,
+          body:`<div class="case-decisions"><div>${decisionList(production.items)}</div></div>`}) : '') +
         section({id:'frames',title:e.frames,body:gallery(project.detailImages || [],'pair')}) +
         (project.brandSlug ? result() + caseLink(project.brandSlug,ui.projects.find(item => item.slug === project.brandSlug).title) : '');
     }

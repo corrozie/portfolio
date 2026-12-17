@@ -5198,6 +5198,16 @@
             "en": "A restrained palette, elegant typography and smooth animation connect the scenes. The work included a storyboard, text animation, editing and a final product packshot.",
             "ru": "Сдержанная палитра, элегантная типографика и плавная анимация связывают сцены. Работа включала раскадровку, анимацию текста, монтаж и финальный кадр с продуктом."
           }
+        },
+        {
+          "title": {
+            "en": "Soundtrack",
+            "ru": "Музыка"
+          },
+          "text": {
+            "en": "I chose World Spirit Map by Rik Schaffer from Vampire: The Masquerade – Bloodlines. Its slow, uneasy pulse gives the drifting smoke and the reflections on the glass a quiet tension.",
+            "ru": "Я выбрала трек World Spirit Map Рика Шаффера из игры Vampire: The Masquerade – Bloodlines. Его медленный, тревожный пульс придаёт напряжение даже едва заметным движениям дыма и бликам на стекле."
+          }
         }
       ],
       "format": {
@@ -5641,6 +5651,22 @@
           "fit": "contain"
         },
         {
+          "file": "vitium/film/frame-8.16.webp",
+          "small": "vitium/film/frame-8.16-small.webp",
+          "width": 1920,
+          "height": 1080,
+          "alt": {
+            "en": "Circular lettering beside the Detachment back print",
+            "ru": "Круговая надпись рядом с принтом Detachment на спине"
+          },
+          "caption": {
+            "en": "The film title rotates beside the print on the back.",
+            "ru": "Название фильма вращается рядом с принтом на спине."
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
           "file": "vitium/film/frame-16.5.webp",
           "small": "vitium/film/frame-16.5-small.webp",
           "width": 1920,
@@ -5673,6 +5699,22 @@
           "fit": "contain"
         },
         {
+          "file": "vitium/film/frame-29.80.webp",
+          "small": "vitium/film/frame-29.80-small.webp",
+          "width": 1920,
+          "height": 1080,
+          "alt": {
+            "en": "A portrait flanked by two blurred echoes of the same face",
+            "ru": "По обе стороны от лица видны два размытых силуэта"
+          },
+          "caption": {
+            "en": "In Obsession, a single turn leaves two afterimages.",
+            "ru": "В главе Obsession один поворот головы оставляет два размытых следа."
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
           "file": "vitium/film/frame-31.5.webp",
           "small": "vitium/film/frame-31.5-small.webp",
           "width": 1920,
@@ -5689,17 +5731,17 @@
           "fit": "contain"
         },
         {
-          "file": "vitium/film/frame-36.7.webp",
-          "small": "vitium/film/frame-36.7-small.webp",
+          "file": "vitium/film/frame-38.24.webp",
+          "small": "vitium/film/frame-38.24-small.webp",
           "width": 1920,
           "height": 1080,
           "alt": {
-            "en": "Three pairs of letters over the silhouettes",
-            "ru": "Три пары букв на фоне силуэтов"
+            "en": "The complete VITIUM wordmark with three dots above and The Beauty of Vice below",
+            "ru": "Логотип VITIUM с тремя точками сверху и подписью The Beauty of Vice снизу"
           },
           "caption": {
-            "en": "VI, TI and UM take the place of the chapter titles.",
-            "ru": "На месте названий глав появляются VI, TI и UM."
+            "en": "The three chapters come together in the VITIUM wordmark.",
+            "ru": "Три главы складываются в единый логотип VITIUM."
           },
           "kind": "artwork",
           "fit": "contain"
@@ -5709,7 +5751,45 @@
         "en": "The opening triptych shows one person from three angles. In the final shot three people share the frame. Their letters meet in the centre and VITIUM slips out of focus on the last sound.",
         "ru": "В первом триптихе один герой показан с трёх ракурсов. В финале на его месте стоят уже трое. Буквы сходятся в центре, и на последнем звуке логотип VITIUM уходит из фокуса."
       },
-      "brandSlug": "vitium"
+      "brandSlug": "vitium",
+      "production": {
+        "title": {
+          "en": "Editing & motion design",
+          "ru": "Монтаж и моушн-дизайн"
+        },
+        "items": [
+          {
+            "title": {
+              "en": "Gesaffelstein — Destinations",
+              "ru": "Gesaffelstein — Destinations"
+            },
+            "text": {
+              "en": "I cut to the kick drum in Destinations. In the split-screen sequences, the three panels stay fixed while poses and shot sizes change on the beat. Sometimes I shift focus between panels in place of a cut.",
+              "ru": "Я синхронизировала склейки с ударами бочки. В триптихах границы панелей остаются на месте, а позы и крупность меняются в такт. Иногда вместо склейки я перевожу фокус с одной панели на другую."
+            }
+          },
+          {
+            "title": {
+              "en": "Kinetic typography",
+              "ru": "Кинетическая типографика"
+            },
+            "text": {
+              "en": "I masked the figures so the chapter titles could pass behind them. Blurred letters converge vertically into one sharp line. The smaller title rotates in a ring, with changing letter spacing setting the pace.",
+              "ru": "С помощью масок я завела названия глав за силуэты моделей. Размытые копии букв сходятся по вертикали в одну чёткую строку. Малый титр вращается по кругу, а расстояние между буквами меняется в такт музыке."
+            }
+          },
+          {
+            "title": {
+              "en": "Light and afterimages",
+              "ru": "Свет и след движения"
+            },
+            "text": {
+              "en": "I layered two exposures and used radial motion blur to leave a trail as the model turns. Light sweeps pick out the prints. A soft halo around highlights and a fine layer of grain tie the shots together.",
+              "ru": "Я совместила две экспозиции и добавила радиальное размытие, чтобы за поворотом головы оставался шлейф. Скользящий свет выделяет принты. Мягкое свечение вокруг бликов и мелкое зерно объединяют кадры."
+            }
+          }
+        ]
+      }
     }
   ],
   "excludedAnchors": [

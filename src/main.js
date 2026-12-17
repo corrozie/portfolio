@@ -197,7 +197,7 @@ function syncPreviews() {
       candidates.push({video,score:fraction-distance/innerHeight*.1});
     }
     candidates.sort((a,b)=>b.score-a.score);
-    const filmRow = candidates.some(({video}) => video.closest('#selected-motion')) ||
+    const filmRow = candidates.some(({video}) => video.closest('.work-grid--films')) ||
       document.querySelector('[data-filter="Motion"][aria-pressed="true"]');
     const previewLimit = filmRow ? 3 : homePage ? 2 : 1;
     active.push(...candidates.slice(0,previewLimit-active.length).map(item=>item.video));
