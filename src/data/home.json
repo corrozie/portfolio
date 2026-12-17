@@ -111,8 +111,8 @@
           "anchor": "vitium",
           "image": 0,
           "title": {
-            "en": "Look 001",
-            "ru": "Образ 001"
+            "en": "Obsession",
+            "ru": "Obsession"
           },
           "label": {
             "en": "VITIUM",
@@ -124,8 +124,8 @@
           "anchor": "vitium",
           "image": 1,
           "title": {
-            "en": "Look 002",
-            "ru": "Образ 002"
+            "en": "Detachment",
+            "ru": "Detachment"
           },
           "label": {
             "en": "VITIUM",
@@ -137,8 +137,8 @@
           "anchor": "vitium",
           "image": 2,
           "title": {
-            "en": "Look 003",
-            "ru": "Образ 003"
+            "en": "Defiance",
+            "ru": "Defiance"
           },
           "label": {
             "en": "VITIUM",
@@ -184,10 +184,13 @@
         "en": "Films & Motion",
         "ru": "Видео и motion"
       },
-      "layout": "two",
+      "layout": "films",
       "previews": [
         {
           "anchor": "vespera"
+        },
+        {
+          "anchor": "vitium-fashion-film"
         },
         {
           "anchor": "fashion-film"

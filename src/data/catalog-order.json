@@ -2,7 +2,7 @@
   "All": [
     ["taxi-monitoring","prolitkult"],
     ["saint-petersburg","echowave"],
-    ["vitium","vespera"],
+    ["vitium","vitium-fashion-film","vespera"],
     ["homakoll-elastic","university-communications","headphones-infographics"],
     ["fashion-film","departing-the-body","metalcore-poster"],
     ["glorious-evolution","excellent-shot","collapse"],
@@ -27,7 +27,7 @@
     ["glorious-evolution","excellent-shot"]
   ],
   "Motion": [
-    ["vespera","fashion-film"],
+    ["vespera","vitium-fashion-film","fashion-film"],
     ["touchdesigner-lab","logo-animation"]
   ]
 }

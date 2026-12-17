@@ -26,6 +26,7 @@ export function caseContent(project, ui) {
       (decisions ? `<div class="case-decisions"><h3>${esc(e.design)}</h3><div>${decisions}</div></div>` : '')
   });
   const result = () => section({id:'outcome',title:c.result,body:text(project.outcome)});
+  const caseLink = (slug, label) => `<div class="case-links"><a class="text-link action-fill" href="${ui.url('work/'+slug+'/')}">${esc(label)}</a></div>`;
   const rail = items => `<nav class="case-chapters" aria-label="${esc(c.sections)}">${items.map(([id,title])=>`<a href="#${id}">${esc(title)}</a>`).join('')}</nav>`;
 
   function materials() {
@@ -63,18 +64,25 @@ export function caseContent(project, ui) {
     }
 
     if (project.slug === 'vitium') {
-      const looks = [[0,3,4],[1,5,6],[2,7,8]].map(([model,back,front],i) => {
+      const looks = [[0,3,4],[1,5,6],[2,7,8]].map(([model,back,front]) => {
         const prints = [image(record,front),image(record,back)];
         const ratios = prints.map(item=>item.width/item.height);
         const columns = ratios.map(ratio=>`minmax(0,${ratio}fr)`).join(' ');
         const totalRatio = ratios.reduce((sum,ratio)=>sum+ratio,0);
-        return `<section class="case-look" data-gallery><h3>${esc(e.look)} 00${i+1}</h3>
+        return `<section class="case-look" data-gallery><h3>${esc(image(record,model).name)}</h3>
         <div class="case-look-spread" style="--print-columns:${columns};--print-ratio-total:${totalRatio}">
           ${zoom(image(record,model))}
           <div class="case-look-prints" role="group" aria-label="${esc(e.prints)}">${prints.map(item=>zoom(item)).join('')}</div>
         </div></section>`;
       }).join('');
-      return `<div id="visuals">${entry(record,looks + gallery([image(record,9)],'single'),e.materials)}</div>`;
+      const related = ui.projects.find(item => item.slug === project.filmSlug);
+      const [group, ...portraits] = project.photos;
+      return rail([['visuals',e.materials],['photoshoot',project.shootTitle],['film',related.title]]) +
+        `<div id="visuals">${entry(record,looks + gallery([image(record,9)],'logo'),e.materials)}</div>` +
+        section({id:'photoshoot',title:project.shootTitle,body:text(project.shootIntro) +
+          gallery([group]) + gallery(portraits,'shoot')}) +
+        section({id:'film',title:related.title,body:text(project.filmIntro) +
+          film(related.coverRecord) + caseLink(related.slug,t.v2.openCase)});
     }
 
     if (project.slug === 'homakoll-elastic') {
@@ -108,7 +116,8 @@ export function caseContent(project, ui) {
 
     if (record.video) {
       return `<div id="visuals">${entry(record,film(record),'')}</div>` +
-        section({id:'frames',title:e.frames,body:gallery(project.detailImages || [],'pair')});
+        section({id:'frames',title:e.frames,body:gallery(project.detailImages || [],'pair')}) +
+        (project.brandSlug ? result() + caseLink(project.brandSlug,ui.projects.find(item => item.slug === project.brandSlug).title) : '');
     }
 
     if (project.slug === 'urban-photo-studio') {

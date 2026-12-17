@@ -152,7 +152,7 @@ function setupScrollReveal() {
 setupScrollReveal();
 
 const previews = [...document.querySelectorAll('video[data-preview]')];
-const previewLimit = document.querySelector('.home-main') ? 2 : 1;
+const homePage = Boolean(document.querySelector('.home-main'));
 const blockedPreviews = new WeakSet();
 let previewFrame = 0;
 let manualPreview;
@@ -184,7 +184,7 @@ function syncPreviews() {
     const fraction = rect.width && rect.height ? seen/rect.height : 0;
     return {fraction,distance:Math.abs(rect.top + rect.height/2 - innerHeight/2)};
   };
-  const changedSection = previewLimit > 1 && Math.abs(scrollY-manualScrollY) > innerHeight*.15;
+  const changedSection = homePage && Math.abs(scrollY-manualScrollY) > innerHeight*.15;
   if (manualPreview && (!view(manualPreview).fraction || changedSection)) manualPreview = null;
   const active = [];
   if (!document.hidden && !previewsPaused) {
@@ -197,6 +197,9 @@ function syncPreviews() {
       candidates.push({video,score:fraction-distance/innerHeight*.1});
     }
     candidates.sort((a,b)=>b.score-a.score);
+    const filmRow = candidates.some(({video}) => video.closest('#selected-motion')) ||
+      document.querySelector('[data-filter="Motion"][aria-pressed="true"]');
+    const previewLimit = filmRow ? 3 : homePage ? 2 : 1;
     active.push(...candidates.slice(0,previewLimit-active.length).map(item=>item.video));
   }
   for (const video of previews) {

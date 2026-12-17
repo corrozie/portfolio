@@ -3080,17 +3080,18 @@
           "width": 1086,
           "height": 1448,
           "alt": {
-            "en": "VITIUM — T-Shirt 001 · AI fashion presentation",
-            "ru": "VITIUM — T-Shirt 001 · Fashion-презентация с использованием AI"
+            "en": "VITIUM — Obsession · AI fashion presentation",
+            "ru": "VITIUM — Obsession · Fashion-презентация с использованием AI"
           },
           "caption": {
-            "en": "T-Shirt 001 · AI fashion presentation",
-            "ru": "T-Shirt 001 · Fashion-презентация с использованием AI"
+            "en": "Obsession · AI fashion presentation",
+            "ru": "Obsession · Fashion-презентация с использованием AI"
           },
           "kind": "artwork",
           "fit": "contain",
           "full": true,
-          "anchor": "vitium-print-001"
+          "anchor": "vitium-print-001",
+          "name": "Obsession"
         },
         {
           "file": "vitium/look-02.webp",
@@ -3098,17 +3099,18 @@
           "width": 1199,
           "height": 1312,
           "alt": {
-            "en": "VITIUM — T-Shirt 002 · AI fashion presentation",
-            "ru": "VITIUM — T-Shirt 002 · Fashion-презентация с использованием AI"
+            "en": "VITIUM — Detachment · AI fashion presentation",
+            "ru": "VITIUM — Detachment · Fashion-презентация с использованием AI"
           },
           "caption": {
-            "en": "T-Shirt 002 · AI fashion presentation",
-            "ru": "T-Shirt 002 · Fashion-презентация с использованием AI"
+            "en": "Detachment · AI fashion presentation",
+            "ru": "Detachment · Fashion-презентация с использованием AI"
           },
           "kind": "artwork",
           "fit": "contain",
           "full": true,
-          "anchor": "vitium-print-002"
+          "anchor": "vitium-print-002",
+          "name": "Detachment"
         },
         {
           "file": "vitium/look-03.webp",
@@ -3116,17 +3118,18 @@
           "width": 1086,
           "height": 1448,
           "alt": {
-            "en": "VITIUM — T-Shirt 003 · AI fashion presentation",
-            "ru": "VITIUM — T-Shirt 003 · Fashion-презентация с использованием AI"
+            "en": "VITIUM — Defiance · AI fashion presentation",
+            "ru": "VITIUM — Defiance · Fashion-презентация с использованием AI"
           },
           "caption": {
-            "en": "T-Shirt 003 · AI fashion presentation",
-            "ru": "T-Shirt 003 · Fashion-презентация с использованием AI"
+            "en": "Defiance · AI fashion presentation",
+            "ru": "Defiance · Fashion-презентация с использованием AI"
           },
           "kind": "artwork",
           "fit": "contain",
           "full": true,
-          "anchor": "vitium-print-003"
+          "anchor": "vitium-print-003",
+          "name": "Defiance"
         },
         {
           "file": "vitium/look-04.webp",
@@ -3134,12 +3137,12 @@
           "width": 2000,
           "height": 2400,
           "alt": {
-            "en": "VITIUM — Print 001 · Back",
-            "ru": "VITIUM — Принт 001 · Спина"
+            "en": "VITIUM — Obsession · Back",
+            "ru": "VITIUM — Obsession · Спина"
           },
           "caption": {
-            "en": "Print 001 · Back",
-            "ru": "Принт 001 · Спина"
+            "en": "Obsession · Back",
+            "ru": "Obsession · Спина"
           },
           "kind": "artwork",
           "fit": "contain"
@@ -3150,12 +3153,12 @@
           "width": 2000,
           "height": 2400,
           "alt": {
-            "en": "VITIUM — Print 001 · Front",
-            "ru": "VITIUM — Принт 001 · Перед"
+            "en": "VITIUM — Obsession · Front",
+            "ru": "VITIUM — Obsession · Перед"
           },
           "caption": {
-            "en": "Print 001 · Front",
-            "ru": "Принт 001 · Перед"
+            "en": "Obsession · Front",
+            "ru": "Obsession · Перед"
           },
           "kind": "artwork",
           "fit": "contain"
@@ -3166,12 +3169,12 @@
           "width": 2000,
           "height": 2400,
           "alt": {
-            "en": "VITIUM — Print 002 · Back",
-            "ru": "VITIUM — Принт 002 · Спина"
+            "en": "VITIUM — Detachment · Back",
+            "ru": "VITIUM — Detachment · Спина"
           },
           "caption": {
-            "en": "Print 002 · Back",
-            "ru": "Принт 002 · Спина"
+            "en": "Detachment · Back",
+            "ru": "Detachment · Спина"
           },
           "kind": "artwork",
           "fit": "contain"
@@ -3182,12 +3185,12 @@
           "width": 1200,
           "height": 1200,
           "alt": {
-            "en": "VITIUM — Print 002 · Front",
-            "ru": "VITIUM — Принт 002 · Перед"
+            "en": "VITIUM — Detachment · Front",
+            "ru": "VITIUM — Detachment · Перед"
           },
           "caption": {
-            "en": "Print 002 · Front",
-            "ru": "Принт 002 · Перед"
+            "en": "Detachment · Front",
+            "ru": "Detachment · Перед"
           },
           "kind": "artwork",
           "fit": "contain"
@@ -3198,12 +3201,12 @@
           "width": 2000,
           "height": 2400,
           "alt": {
-            "en": "VITIUM — Print 003 · Back",
-            "ru": "VITIUM — Принт 003 · Спина"
+            "en": "VITIUM — Defiance · Back",
+            "ru": "VITIUM — Defiance · Спина"
           },
           "caption": {
-            "en": "Print 003 · Back",
-            "ru": "Принт 003 · Спина"
+            "en": "Defiance · Back",
+            "ru": "Defiance · Спина"
           },
           "kind": "artwork",
           "fit": "contain"
@@ -3214,12 +3217,12 @@
           "width": 1200,
           "height": 1200,
           "alt": {
-            "en": "VITIUM — Print 003 · Front",
-            "ru": "VITIUM — Принт 003 · Перед"
+            "en": "VITIUM — Defiance · Front",
+            "ru": "VITIUM — Defiance · Перед"
           },
           "caption": {
-            "en": "Print 003 · Front",
-            "ru": "Принт 003 · Перед"
+            "en": "Defiance · Front",
+            "ru": "Defiance · Перед"
           },
           "kind": "artwork",
           "fit": "contain"
@@ -3500,6 +3503,70 @@
           }
         }
       ]
+    },
+    {
+      "id": "439309bba77f81769604f86b6b9b21d2",
+      "sourceUrl": "https://app.notion.com/p/439309bba77f81769604f86b6b9b21d2",
+      "title": {
+        "en": "VITIUM Fashion Film",
+        "ru": "VITIUM Fashion Film"
+      },
+      "summary": {
+        "en": "The Beauty of Vice explores detachment, defiance and obsession through three black T-shirts.",
+        "ru": "The Beauty of Vice — фильм о трёх чёрных футболках и трёх состояниях. Отчуждение, непокорность и одержимость."
+      },
+      "category": "Motion",
+      "tags": [
+        "2026",
+        "Davinci Resolve",
+        "Video",
+        "Art Direction",
+        "Branding",
+        "AI"
+      ],
+      "year": "2026",
+      "favorite": true,
+      "favoriteOrder": 23,
+      "caseSlug": "vitium-fashion-film",
+      "anchor": "vitium-fashion-film",
+      "links": [],
+      "images": [
+        {
+          "file": "vitium/film/photo-5-1.webp",
+          "small": "vitium/film/photo-5-1-small.webp",
+          "width": 1672,
+          "height": 941,
+          "alt": {
+            "en": "The three VITIUM looks together under spotlights on concrete plinths",
+            "ru": "Три образа VITIUM на бетонных подиумах под направленным светом"
+          },
+          "caption": {
+            "en": "Detachment · Defiance · Obsession",
+            "ru": "Detachment · Defiance · Obsession"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        }
+      ],
+      "video": {
+        "file": "vitium/film/beauty-of-vice.mp4",
+        "poster": "vitium/film/photo-5-1.webp",
+        "duration": 39.12,
+        "width": 1920,
+        "height": 1080,
+        "hasAudio": true,
+        "bytes": 33576647,
+        "preview": "vitium/film/preview.mp4",
+        "previewPoster": "vitium/film/photo-5-1.webp",
+        "previewSegments": [
+          [
+            6.84,
+            19.96
+          ]
+        ],
+        "previewWidth": 960,
+        "previewHeight": 540
+      }
     }
   ],
   "cases": [
@@ -5254,6 +5321,181 @@
       "outcome": {
         "en": "Three T-shirt designs, their front and back prints, the VITIUM logo and an AI fashion presentation of the collection.",
         "ru": "Три дизайна футболок, принты для передней и задней сторон, логотип VITIUM и AI fashion-презентация коллекции."
+      },
+      "shootTitle": {
+        "en": "Collection photoshoot",
+        "ru": "Съёмка коллекции"
+      },
+      "shootIntro": {
+        "en": "I used AI to stage all three looks in the same concrete space. These stills became the starting point for the film.",
+        "ru": "С помощью ИИ я собрала три образа в одном бетонном пространстве. Эти кадры стали основой для фильма."
+      },
+      "photos": [
+        {
+          "file": "vitium/film/photo-5-1.webp",
+          "small": "vitium/film/photo-5-1-small.webp",
+          "width": 1672,
+          "height": 941,
+          "alt": {
+            "en": "The three VITIUM looks together under spotlights on concrete plinths",
+            "ru": "Три образа VITIUM на бетонных подиумах под направленным светом"
+          },
+          "caption": {
+            "en": "Detachment · Defiance · Obsession",
+            "ru": "Detachment · Defiance · Obsession"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "vitium/film/photo-1-5.webp",
+          "small": "vitium/film/photo-1-5-small.webp",
+          "width": 1672,
+          "height": 941,
+          "alt": {
+            "en": "Seated model with a silver emblem on his chest",
+            "ru": "Модель сидит на бетонной плите, на груди серебристая эмблема"
+          },
+          "caption": {
+            "en": "Detachment · Seated portrait",
+            "ru": "Detachment · Портрет сидя"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "vitium/film/photo-1-4.webp",
+          "small": "vitium/film/photo-1-4-small.webp",
+          "width": 1672,
+          "height": 941,
+          "alt": {
+            "en": "A turn over the shoulder reveals the distressed cross on the back",
+            "ru": "Поворот через плечо открывает потёртый крест на спине"
+          },
+          "caption": {
+            "en": "Detachment · Back print",
+            "ru": "Detachment · Принт на спине"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "vitium/film/photo-1-2.webp",
+          "small": "vitium/film/photo-1-2-small.webp",
+          "width": 1672,
+          "height": 941,
+          "alt": {
+            "en": "Metal eyelets at the shoulder and intertwined snakes on the chest",
+            "ru": "Металлические люверсы на плече и переплетённые змеи на груди"
+          },
+          "caption": {
+            "en": "Detachment · Eyelets and silver ink",
+            "ru": "Detachment · Люверсы и серебристый принт"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "vitium/film/photo-2-4.webp",
+          "small": "vitium/film/photo-2-4-small.webp",
+          "width": 1672,
+          "height": 941,
+          "alt": {
+            "en": "Model leaning against a pillar, chin raised",
+            "ru": "Модель с поднятым подбородком у бетонной колонны"
+          },
+          "caption": {
+            "en": "Defiance · Silhouette",
+            "ru": "Defiance · Силуэт"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "vitium/film/photo-2-3.webp",
+          "small": "vitium/film/photo-2-3-small.webp",
+          "width": 1672,
+          "height": 941,
+          "alt": {
+            "en": "Red lettering and a pointed emblem across the back",
+            "ru": "Красная надпись и остроконечная эмблема на спине"
+          },
+          "caption": {
+            "en": "Defiance · Red on black",
+            "ru": "Defiance · Красное на чёрном"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "vitium/film/photo-2-6.webp",
+          "small": "vitium/film/photo-2-6-small.webp",
+          "width": 1672,
+          "height": 941,
+          "alt": {
+            "en": "Direct gaze above the red chest print",
+            "ru": "Прямой взгляд и красный знак на груди крупным планом"
+          },
+          "caption": {
+            "en": "Defiance · Direct gaze",
+            "ru": "Defiance · Прямой взгляд"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "vitium/film/photo-3-4.webp",
+          "small": "vitium/film/photo-3-4-small.webp",
+          "width": 1672,
+          "height": 941,
+          "alt": {
+            "en": "Seated model wearing a white floral cross on black",
+            "ru": "Сидящая модель в чёрной футболке с белым крестом из цветов"
+          },
+          "caption": {
+            "en": "Obsession · Lilies and thorns",
+            "ru": "Obsession · Лилии и шипы"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "vitium/film/photo-3-2.webp",
+          "small": "vitium/film/photo-3-2-small.webp",
+          "width": 1672,
+          "height": 941,
+          "alt": {
+            "en": "A portrait framed by stars on the back of the T-shirt",
+            "ru": "Портрет в обрамлении звёзд на спине футболки"
+          },
+          "caption": {
+            "en": "Obsession · Portrait in stars",
+            "ru": "Obsession · Портрет в звёздах"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "vitium/film/photo-3-7.webp",
+          "small": "vitium/film/photo-3-7-small.webp",
+          "width": 1672,
+          "height": 941,
+          "alt": {
+            "en": "Close portrait with lilies and thorns on the chest",
+            "ru": "Крупный портрет, на груди принт с лилиями и шипами"
+          },
+          "caption": {
+            "en": "Obsession · Close-up",
+            "ru": "Obsession · Крупный план"
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        }
+      ],
+      "filmSlug": "vitium-fashion-film",
+      "filmIntro": {
+        "en": "In The Beauty of Vice, each print becomes a chapter. The three characters meet for the first time in the final shot.",
+        "ru": "В фильме The Beauty of Vice каждый принт стал отдельной главой. В финале три героя впервые встречаются в одном кадре."
       }
     },
     {
@@ -5290,6 +5532,184 @@
         "en": "I designed this presentation to accompany Black Reverie, a concept fragrance film for the fictional brand Vespera.",
         "ru": "Я разработала эту презентацию для Black Reverie, концептуального парфюмерного ролика вымышленного бренда Vespera."
       }
+    },
+    {
+      "slug": "vitium-fashion-film",
+      "recordIds": [
+        "439309bba77f81769604f86b6b9b21d2"
+      ],
+      "title": {
+        "en": "VITIUM Fashion Film",
+        "ru": "VITIUM Fashion Film"
+      },
+      "year": "2026",
+      "categories": [
+        "Motion"
+      ],
+      "summary": {
+        "en": "The Beauty of Vice explores detachment, defiance and obsession through three black T-shirts.",
+        "ru": "The Beauty of Vice — фильм о трёх чёрных футболках и трёх состояниях. Отчуждение, непокорность и одержимость."
+      },
+      "coverRecordId": "439309bba77f81769604f86b6b9b21d2",
+      "format": {
+        "en": "Conceptual fashion film · 39 s · 16:9",
+        "ru": "Концептуальный fashion-фильм · 39 с · 16:9"
+      },
+      "role": {
+        "en": "Art direction, editing and motion design",
+        "ru": "Арт-дирекшн, монтаж и моушн-дизайн"
+      },
+      "tools": {
+        "en": "DaVinci Resolve Studio, Python, OpenCV, FFmpeg",
+        "ru": "DaVinci Resolve Studio, Python, OpenCV, FFmpeg"
+      },
+      "context": {
+        "en": "I designed three oversized T-shirts for VITIUM. For The Beauty of Vice, I wanted to see how differently each one could feel in the same concrete room.",
+        "ru": "Для VITIUM я разработала три принта для оверсайз-футболок. В фильме The Beauty of Vice мне хотелось показать, как по-разному может ощущаться каждая из них в одном и том же бетонном пространстве."
+      },
+      "task": {
+        "en": "Give each print a distinct character through light, movement and camera distance, then bring all three together in the VITIUM wordmark.",
+        "ru": "Передать характер каждого принта через свет, движение и дистанцию до героя. В финале объединить три истории в логотипе VITIUM."
+      },
+      "scope": {
+        "en": "I developed the concept, directed the AI-generated stills and turned them into moving shots. I edited the film, animated the type, composited the layers and graded the colour.",
+        "ru": "Я придумала концепцию, создала серию кадров с помощью ИИ и оживила их. Затем смонтировала фильм, анимировала типографику, выполнила композитинг и цветокоррекцию."
+      },
+      "decisions": [
+        {
+          "title": {
+            "en": "Detachment",
+            "ru": "Detachment · Отчуждение"
+          },
+          "text": {
+            "en": "Cool light traces the shoulders. Hair hides the eyes, and the empty space around the figure keeps us at a distance.",
+            "ru": "Холодный свет очерчивает плечи. Волосы скрывают взгляд, вокруг фигуры много воздуха. Герой держит нас на расстоянии."
+          }
+        },
+        {
+          "title": {
+            "en": "Defiance",
+            "ru": "Defiance · Непокорность"
+          },
+          "text": {
+            "en": "I placed the camera below eye level. The raised chin and a flash of red against grey concrete turn a still pose into a challenge.",
+            "ru": "Я опустила камеру ниже уровня глаз. Поднятый подбородок и вспышка красного на фоне бетона превращают неподвижную позу в вызов."
+          }
+        },
+        {
+          "title": {
+            "en": "Obsession",
+            "ru": "Obsession · Одержимость"
+          },
+          "text": {
+            "en": "As the model turns, a double exposure holds his previous pose for a moment. Glints on the printed stars keep drawing the eye back to the fabric.",
+            "ru": "Герой поворачивает голову, а двойная экспозиция на миг задерживает в кадре его прежнюю позу. Блики на звёздах снова и снова возвращают взгляд к принту."
+          }
+        }
+      ],
+      "detailImages": [
+        {
+          "file": "vitium/film/frame-2.5.webp",
+          "small": "vitium/film/frame-2.5-small.webp",
+          "width": 1920,
+          "height": 1080,
+          "alt": {
+            "en": "Silver snakes and a metal eyelet against black fabric",
+            "ru": "Серебристые змеи и металлический люверс на чёрной ткани"
+          },
+          "caption": {
+            "en": "Four seconds on the fabric before the first kick drum reveals the model.",
+            "ru": "Четыре секунды на фактуру ткани. С первым ударом бочки появляется герой."
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "vitium/film/frame-7.5.webp",
+          "small": "vitium/film/frame-7.5-small.webp",
+          "width": 1920,
+          "height": 1080,
+          "alt": {
+            "en": "The word Detachment appears behind the model",
+            "ru": "За фигурой появляется надпись Detachment"
+          },
+          "caption": {
+            "en": "Blurred copies of the title converge behind the silhouette.",
+            "ru": "Размытые копии букв сходятся в одну строку за силуэтом героя."
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "vitium/film/frame-16.5.webp",
+          "small": "vitium/film/frame-16.5-small.webp",
+          "width": 1920,
+          "height": 1080,
+          "alt": {
+            "en": "Three views of the red Defiance print",
+            "ru": "Три ракурса футболки с красным принтом Defiance"
+          },
+          "caption": {
+            "en": "The panels stay fixed as the poses change on the beat.",
+            "ru": "Границы триптиха неподвижны, позы меняются в такт музыке."
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "vitium/film/frame-24.5.webp",
+          "small": "vitium/film/frame-24.5-small.webp",
+          "width": 1920,
+          "height": 1080,
+          "alt": {
+            "en": "The Obsession title behind the blond model",
+            "ru": "Надпись Obsession за светловолосым героем"
+          },
+          "caption": {
+            "en": "The vertical echo returns for the last chapter.",
+            "ru": "В названии последней главы повторяется вертикальное эхо букв."
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "vitium/film/frame-31.5.webp",
+          "small": "vitium/film/frame-31.5-small.webp",
+          "width": 1920,
+          "height": 1080,
+          "alt": {
+            "en": "Three figures at different levels of focus",
+            "ru": "Три фигуры в разных плоскостях резкости"
+          },
+          "caption": {
+            "en": "A shift in focus guides the eye across the panels.",
+            "ru": "Перевод фокуса ведёт взгляд от одного героя к другому."
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        },
+        {
+          "file": "vitium/film/frame-36.7.webp",
+          "small": "vitium/film/frame-36.7-small.webp",
+          "width": 1920,
+          "height": 1080,
+          "alt": {
+            "en": "Three pairs of letters over the silhouettes",
+            "ru": "Три пары букв на фоне силуэтов"
+          },
+          "caption": {
+            "en": "VI, TI and UM take the place of the chapter titles.",
+            "ru": "На месте названий глав появляются VI, TI и UM."
+          },
+          "kind": "artwork",
+          "fit": "contain"
+        }
+      ],
+      "outcome": {
+        "en": "The opening triptych shows one person from three angles. In the final shot three people share the frame. Their letters meet in the centre and VITIUM slips out of focus on the last sound.",
+        "ru": "В первом триптихе один герой показан с трёх ракурсов. В финале на его месте стоят уже трое. Буквы сходятся в центре, и на последнем звуке логотип VITIUM уходит из фокуса."
+      },
+      "brandSlug": "vitium"
     }
   ],
   "excludedAnchors": [
